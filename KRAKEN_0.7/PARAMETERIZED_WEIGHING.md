@@ -1,45 +1,46 @@
-# Kraken 0.7 — Parameterized Weighing Contract
+# Kraken 0.7 — Parameter-dependent Meduzah Weighing
 
 ## Purpose
 
-This module introduces a transparent reference implementation for parameter-dependent weighing. It does not replace the 48 Meduzah processors or the Global Cortex. It supplies an explicit, inspectable profile contract that can later be used to create reviewed training targets for a learned weighing component.
+This specification describes the task-specific weighting path already represented by `parameter_profiles.py`. It applies explicit coefficients to selected signal groups within each meduzah slice before the 48-node tensor enters the Global Cortex.
 
-## Non-negotiable separation
+It does not introduce one universal weighting rule. A profile is selected for a task and must name exactly the meduzah nodes being processed.
 
-1. The source-boundary auditor supplies the claim state: סמנטיקה / פרשנות / שקר.
-2. The weighing module does not reclassify that claim state.
-3. Each task/domain supplies its own parameter profile. There is no universal weight vector.
-4. Missing required evidence or an unresolved source boundary produces LOCK / אי-ידיעה.
-5. The weighted diagnostic is a profile-relative comparison aid, not truth, certainty, or calibrated confidence.
-6. Source references remain explicit metadata and are not compressed into neural activations.
+## Per-meduzah signal contract
 
-## Input contract
+Each meduzah contributes a 19-value slice:
 
-- claim_id
-- claim_state: exactly one of סמנטיקה / פרשנות / שקר, assigned upstream
-- source_boundary_status: valid / contradicted / unresolved, supplied by source audit
-- evidence: named criteria with values in [0,1]
-- source_refs: stable source locators
+| Signal group | Width | Profile treatment |
+|---|---:|---|
+| Relation signature | 8 | multiplied by that meduzah's relation coefficient |
+| Route signature | 6 | multiplied by that meduzah's route coefficient |
+| Boundary signal | 1 | immutable; never scaled |
+| Evidence signature | 4 | multiplied by that meduzah's evidence coefficient |
 
-A ParameterProfile contains profile_id, domain_id, criterion weights, required criteria, and a minimum evidence-coverage requirement. The profile is chosen for the task; the module does not guess or synthesize it.
+The boundary signal is a hard source constraint, not a preference. It cannot be reduced by a profile or learned weight.
 
-## Output contract
+## Runtime sequence
 
-- unchanged claim_state
-- separate knowledge_status: ידיעה / אי-ידיעה
-- gate_status: PASS / LOCK
-- profile-relative weighted diagnostic and per-criterion contributions
-- missing criteria and source references
-- an explicit explanation
+1. Each registered meduzah produces its own neural output.
+2. `EpistemicSliceCompiler` compiles the selected signals into 19 values.
+3. The caller selects a named task profile.
+4. `ParameterProfileRegistry` validates exact node coverage and finite, non-negative coefficients.
+5. Relation, route and evidence signals are weighted per node; the boundary signal passes through unchanged.
+6. The weighted tensor enters `KrakenGlobalCortex`.
+7. The profile ID, task ID, per-node coefficients and immutable-boundary policy remain in the trace.
 
-PASS is an operational completeness result, not a declaration that a claim is true. LOCK is a stop outcome, not a fourth claim state.
+The smoke-test profile uses equal coefficients only to exercise tensor flow. It is explicitly `synthetic_test_only`; it is not a default, a learned profile, or a semantic judgment.
 
-## Neural module boundary
+## Neural and epistemic boundary
 
-`neural_parameter_weigher.py` adds a PyTorch `ProfileConditionedMeduzahWeigher`. It receives evidence values and a task/domain profile-weight vector as separate inputs, preserves criterion-level states, and emits a profile-conditioned vector plus an explicit weighted diagnostic. The profile is not learned or replaced by a universal vector inside the module.
+The meduzah processors and Global Cortex are neural networks, but their weights remain randomly initialized until source-grounded training and evaluation. The profile registry is a deterministic parameter application layer; it does not itself learn semantic meaning.
 
-The neural module is currently untrained. Its vector is an experimental representation, not an epistemic judgment. The deterministic `parameterized_weigher.py` remains the transparent gate for source references, required criteria, the unchanged three-state claim classification, and LOCK / אי-ידיעה. Neural outputs cannot override that gate.
+The Global Cortex exposes exactly three claim-state outputs — סמנטיקה / פרשנות / שקר — and a separate ידיעה / אי־ידיעה axis. Neural outputs do not override source-boundary validation. A successful smoke test proves tensor flow and shape contracts only, not semantic understanding or epistemic competence.
 
-## Current implementation boundary
+## Open work
 
-These modules establish a reproducible contract and a testable neural shape path. They do not yet provide source-grounded training, calibrated weights, or semantic/epistemic competence. Training requires reviewed examples, domain-specific profiles, held-out evaluation, ablations, and drift tests.
+- Establish source-derived task definitions and the relevant parameters for each domain.
+- Define and review profiles for actual tasks; do not reuse the synthetic smoke profile.
+- Train the per-meduzah processors and Global Cortex on source-grounded examples.
+- Evaluate held-out sources, conflicting passages, missing meduzot, profile changes and adversarial boundary drift.
+- Measure whether profile weighting improves source fidelity and distinction preservation.
