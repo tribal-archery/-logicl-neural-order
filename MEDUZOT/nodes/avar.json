@@ -1,0 +1,51 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "עבור",
+  "slug": "avar",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 21",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "העלמת השגת פנים והעברת משה להשגת אחור לפי התקציר",
+  "logic_gates": [
+    "שערים ח",
+    "יב",
+    "יג",
+    "יד"
+  ],
+  "relations": [
+    {
+      "target": "פנים",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "אחור",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "בא",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "מימרא",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "שכינה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "יש להפריד בין פרפרזה לבין לשון המקור.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
