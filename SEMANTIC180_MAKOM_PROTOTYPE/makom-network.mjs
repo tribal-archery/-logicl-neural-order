@@ -65,7 +65,7 @@ export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 }
   const q = String(query ?? "");
   const isShabbat = /שבת|הוצאה|רשות|אמות|טפחים|ידו|יד האדם|יד של אדם/.test(q);
   const isPerson = !/ידו|יד האדם|יד של אדם/.test(q) && /אדם|יחיד|מקומו|ארבע אמות/.test(q);
-  const isPrivateDomain = /רשות היחיד|מחיצות|טפחים/.test(q);
+  const isPrivateDomain = /רשות היחיד|מחיצות/.test(q);
   const isTransfer = /מעביר|העברה|רשות הרבים|חוץ לארבע אמות|עקירה|הנחה/.test(q);
   const isHand = /ידו|יד האדם|יד של אדם/.test(q);
 
@@ -86,6 +86,7 @@ export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 }
     const next = [];
     for (const active of frontier) {
       for (const edge of edges.filter(e => e.from === active.id)) {
+        if (isHand && (edge.to === "FOUR_AMOT_PERSON" || edge.to === "FOUR_AMOT_TRANSFER" || edge.to === "RESHUT_HAYACHID")) continue;
         const value = active.value * edge.weight * decay;
         if (value < threshold || active.path.includes(edge.to)) continue;
         const prior = scores.get(edge.to) ?? 0;
