@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "KRAKEN_0.7"))
 from MEDUZOT.engine.meduzah_processor import MeduzahProcessorRegistry
 from assembly import EpistemicSliceCompiler
 from global_cortex import KrakenGlobalCortex, MEDUZAH_COUNT, SLICE_WIDTH
+from parameter_profiles import ParameterProfileRegistry, make_smoke_test_profile
 
 
 def main():
@@ -38,9 +39,11 @@ def main():
     }
     compiler = EpistemicSliceCompiler()
     _, slices = compiler.compile_many(outputs)
-    meduzah_slices = torch.stack(
-        [item.values for item in slices], dim=0
-    ).unsqueeze(0)
+    profile = make_smoke_test_profile([item.node_id for item in slices])
+    weighted_slices, profile_trace = ParameterProfileRegistry({
+        profile.profile_id: profile
+    }).apply(profile.profile_id, slices)
+    meduzah_slices = weighted_slices.unsqueeze(0)
 
     if tuple(meduzah_slices.shape) != (1, MEDUZAH_COUNT, SLICE_WIDTH):
         raise RuntimeError(f"Unexpected compiled shape: {tuple(meduzah_slices.shape)}")
@@ -71,6 +74,7 @@ def main():
         "registered_meduzot": len(registered_ids),
         "processed_meduzot": len(outputs),
         "meduzah_ids": registered_ids,
+        "parameter_profile": profile_trace,
         "slice_shape": list(meduzah_slices.shape),
         "global_state_shape": list(result["global_state"].shape),
         "node_states_shape": list(result["node_states"].shape),
@@ -86,7 +90,8 @@ def main():
         "trained": False,
         "semantic_evaluation": False,
         "interpretation": (
-            "All 48 registered meduzot passed through the slice compiler and "
+            "All 48 registered meduzot passed through the slice compiler, an "
+            "explicit synthetic-only parameter profile, and the shared global cortex. "
             "shared global cortex. Synthetic inputs and random weights verify "
             "tensor flow only. Logic, analytics, memory, planning, perception, "
             "and language producers are not connected yet. Neural outputs do "
