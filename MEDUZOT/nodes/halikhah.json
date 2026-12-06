@@ -1,0 +1,51 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "הליכה",
+  "slug": "halikhah",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "חלק א׳, כ״ד; כ״ו",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המקור"
+  },
+  "semantic_candidate": "פעולה/השגחה; נמנית בין פעלי התנועה שנשללים בבורא לפי התקציר",
+  "logic_gates": [
+    "ח",
+    "י",
+    "יב",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "יציאה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "שיבה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "שכון",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "ירד",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "עלה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — נגזר מתקציר המשתמש, לא ציטוט מאומת",
+  "validation_note": "יש לאמת את המונח, ההקשר והקשרים מול המקור המלא.",
+  "activation": {
+    "enabled": false,
+    "reason": "מאגר נתונים; אינו מנוע נוירוני מאומן."
+  }
+}
