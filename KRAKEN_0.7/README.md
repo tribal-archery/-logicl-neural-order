@@ -2,6 +2,10 @@
 
 Status: wired synthetic smoke-test path; untrained architecture scaffold.
 
+## Development record
+
+See [the technical development record](DEVELOPMENT_RECORD_2026-12-06.md) for the integrated 48-meduzah path, parameter-dependent weighing, Global Cortex, verification boundaries and next engineering priorities.
+
 ## Current execution path
 
 The demo now runs every registered meduzah (48) through the existing processor registry, compiles one 19-value slice per node, and passes the complete tensor to the shared Global Cortex.
