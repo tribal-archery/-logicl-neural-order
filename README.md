@@ -95,3 +95,14 @@ For organizations interested in technical or research collaboration, use the pub
 ## Maintainer
 
 The repository is maintained by the `tribal-archery` organization.
+
+
+## Semantic 180 — Cognitive Autonomy Research
+
+This repository also tracks a proposed source-bounded semantic and epistemic architecture. Its social objective is **cognitive autonomy**: people and institutions should be able to inspect sources, distinguish source statements from interpretation, see uncertainty, and retain human decision authority.
+
+- [Semantic 180 strategic proposal](docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md)
+- [Semantic 180 architecture maps](docs/SEMANTIC180_ARCHITECTURE_MAPS.md)
+- [Public Wix demonstration](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
+
+The proposal is a research hypothesis, not a claim of demonstrated AGI or an endorsement by the State of Israel, the United Nations, or any company. Parameter-scale figures discussed as possibilities remain unvalidated until specified and measured. The first gate is a reproducible one-term prototype with source references, typed relations and independent evaluation.
