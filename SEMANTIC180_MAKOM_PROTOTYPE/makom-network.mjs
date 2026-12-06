@@ -53,7 +53,7 @@ export const processors = [
   { id: "P4", name: "Verifier", responsibility: "Separate source statements from interpretation and uncertainty" }
 ];
 
-export function activate(query, { threshold = 0.35, decay = 0.72, maxDepth = 3 } = {}) {
+export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 } = {}) {
   const q = String(query ?? "");
   const isShabbat = /שבת|הוצאה|רשות|אמות|טפחים/.test(q);
   const isPerson = /אדם|יחיד|מקומו|ארבע אמות/.test(q);
