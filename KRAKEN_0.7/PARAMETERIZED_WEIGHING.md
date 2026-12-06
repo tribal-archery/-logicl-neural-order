@@ -34,6 +34,12 @@ A ParameterProfile contains profile_id, domain_id, criterion weights, required c
 
 PASS is an operational completeness result, not a declaration that a claim is true. LOCK is a stop outcome, not a fourth claim state.
 
+## Neural module boundary
+
+`neural_parameter_weigher.py` adds a PyTorch `ProfileConditionedMeduzahWeigher`. It receives evidence values and a task/domain profile-weight vector as separate inputs, preserves criterion-level states, and emits a profile-conditioned vector plus an explicit weighted diagnostic. The profile is not learned or replaced by a universal vector inside the module.
+
+The neural module is currently untrained. Its vector is an experimental representation, not an epistemic judgment. The deterministic `parameterized_weigher.py` remains the transparent gate for source references, required criteria, the unchanged three-state claim classification, and LOCK / אי-ידיעה. Neural outputs cannot override that gate.
+
 ## Current implementation boundary
 
-This is deterministic Python scaffolding. It is not a trained neural weighing network. It gives Kraken 0.7 a reproducible, testable parameter-profile contract before learned weights are introduced. Neural training must use reviewed, source-grounded examples and must remain subordinate to the source-boundary gate.
+These modules establish a reproducible contract and a testable neural shape path. They do not yet provide source-grounded training, calibrated weights, or semantic/epistemic competence. Training requires reviewed examples, domain-specific profiles, held-out evaluation, ablations, and drift tests.
