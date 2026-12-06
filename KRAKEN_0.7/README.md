@@ -75,3 +75,15 @@ Run the focused tests:
 ```bash
 python -m pytest KRAKEN_0.7/test_parameterized_weigher.py -q
 ```
+
+## Task-specific parameter profiles
+
+`parameter_profiles.py` adds explicit per-meduzah signal coefficients selected by task profile. There is no universal fallback: every selected profile must name exactly the meduzot being processed. The source-boundary signal remains immutable and is never attenuated. The demo uses only an explicitly labelled synthetic smoke-test profile; these coefficients are not trained or semantic judgments.
+
+Run the focused profile tests with:
+
+```bash
+python -m unittest discover -s KRAKEN_0.7 -p "test_*.py"
+```
+
+See `KRAKEN_0.7/PARAMETER_PROFILES.md` for the contract and open validation requirements.
