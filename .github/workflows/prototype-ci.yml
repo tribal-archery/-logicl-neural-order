@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "NEURAL_ORCHESTRATION/**"
+      - "KRAKEN_0.7/**"
       - ".github/workflows/prototype-ci.yml"
   pull_request:
     paths:
@@ -22,4 +23,4 @@ jobs:
       - name: Install test dependencies
         run: python -m pip install --upgrade pip pytest
       - name: Run prototype tests
-        run: python -m pytest NEURAL_ORCHESTRATION/tests -q
+        run: python -m pytest NEURAL_ORCHESTRATION/tests KRAKEN_0.7/test_parameterized_weigher.py -q
