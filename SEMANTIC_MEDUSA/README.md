@@ -42,3 +42,11 @@ The PDF contains both a transcription of a passage attributed there to *מורה
 2. Add the relevant primary text from *מילות ההיגיון*, שער י״ג, and preserve its own terminology.
 3. Validate every node and edge with a source locator.
 4. Test the schema on a second concept before generalizing it.
+
+
+## Integrated master diagram
+
+- [Mermaid source](diagrams/makom-master.mmd)
+- [Diagram notes and source boundaries](diagrams/makom-master.md)
+
+The diagram connects the Rambam passage, the classification framework of *Milot ha-Higayon*, and the Abulafia working-transcription units. Dashed cross-source edges are research/interpretive links, not identity claims.
