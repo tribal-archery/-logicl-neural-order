@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "מים",
+  "slug": "mayim",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "חלק א׳, ל׳",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המקור"
+  },
+  "semantic_candidate": "השאלה לחכמה והשגה לפי התקציר",
+  "logic_gates": [
+    "ח",
+    "יג",
+    "יד"
+  ],
+  "relations": [
+    {
+      "target": "אכול",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "רעב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "צמא",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — נגזר מתקציר המשתמש, לא ציטוט מאומת",
+  "validation_note": "יש לאמת את המונח, ההקשר והקשרים מול המקור המלא.",
+  "activation": {
+    "enabled": false,
+    "reason": "מאגר נתונים; אינו מנוע נוירוני מאומן."
+  }
+}
