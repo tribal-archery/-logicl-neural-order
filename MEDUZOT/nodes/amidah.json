@@ -1,0 +1,50 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "עמידה",
+  "slug": "amidah",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 13, 15; ch. 26",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "שלילת תנוחת גוף; קשר ל'עמוד עמדי' לפי התקציר",
+  "logic_gates": [
+    "שערים י",
+    "יא",
+    "יב"
+  ],
+  "relations": [
+    {
+      "target": "נצב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "יצב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "מקום",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "צור",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "קימה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "יש לשמר את ההקשרים הנפרדים.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
