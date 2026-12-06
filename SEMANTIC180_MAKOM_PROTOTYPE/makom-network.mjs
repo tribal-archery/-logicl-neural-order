@@ -11,6 +11,7 @@ export const nodes = [
   { id: "FOUR_AMOT_TRANSFER", label: "העברת ארבע אמות ברשות הרבים", kind: "melacha-measure", layer: "source", status: "source-anchored" },
   { id: "RESHUT_HAYACHID", label: "רשות היחיד", kind: "domain", layer: "source", status: "source-anchored" },
   { id: "FOUR_TEFACHIM", label: "ארבעה על ארבעה טפחים", kind: "area-measure", layer: "source", status: "source-anchored" },
+  { id: "HAND_AS_PLACE", label: "ידו של אדם חשובה לו כארבעה על ארבעה טפחים", kind: "halachic-place-status", layer: "source", status: "source-anchored" },
   { id: "AKIRAH_HANACHAH", label: "עקירה והנחה", kind: "action-structure", layer: "source", status: "source-anchor-needed" },
   { id: "PERSON_DOMAIN_HYPOTHESIS", label: "ארבע אמות כרשותו של האדם", kind: "interpretive-hypothesis", layer: "interpretation", status: "disputed-or-unsettled" },
   { id: "INDEPENDENT_MEASURE_HYPOTHESIS", label: "ארבע אמות כשיעור עצמאי", kind: "interpretive-hypothesis", layer: "interpretation", status: "disputed-or-unsettled" }
@@ -21,6 +22,9 @@ export const edges = [
   { from: "PERSON_SPACE", to: "FOUR_AMOT_PERSON", weight: 0.98, relation: "measure-of-personal-domain" },
   { from: "MAKOM", to: "RESHUT_HAYACHID", weight: 0.82, relation: "halachic-domain" },
   { from: "RESHUT_HAYACHID", to: "FOUR_TEFACHIM", weight: 0.99, relation: "minimum-area-criterion" },
+  { from: "MAKOM", to: "HAND_AS_PLACE", weight: 0.94, relation: "hand-counted-as-significant-place" },
+  { from: "HAND_AS_PLACE", to: "FOUR_TEFACHIM", weight: 0.98, relation: "legal-equivalence-for-place-status-not-physical-size" },
+  { from: "HAND_AS_PLACE", to: "AKIRAH_HANACHAH", weight: 0.88, relation: "place-for-removal-and-placement" },
   { from: "MAKOM", to: "FOUR_AMOT_TRANSFER", weight: 0.88, relation: "transfer-measure" },
   { from: "FOUR_AMOT_TRANSFER", to: "AKIRAH_HANACHAH", weight: 0.62, relation: "melacha-context" },
   { from: "FOUR_AMOT_PERSON", to: "PERSON_DOMAIN_HYPOTHESIS", weight: 0.80, relation: "interpretive-proposal" },
@@ -36,6 +40,10 @@ export const sourceAnchors = {
   ],
   RESHUT_HAYACHID: [
     { source: "שולחן ערוך, אורח חיים, סימן שמ״ה סעיף ב׳", claimType: "source-anchor", note: "הגדרת רשות היחיד ותנאי השטח." }
+  ],
+  HAND_AS_PLACE: [
+    { source: "בבלי שבת ה ע״א", claimType: "source-anchor", note: "ידו של אדם חשובה לו כארבעה על ארבעה טפחים; מעמד היד כמקום חשוב לענייני עקירה והנחה." },
+    { source: "רמב״ם, משנה תורה, הלכות שבת, פרק י״ג הלכה ב׳", claimType: "source-anchor", note: "פוסק שידו של אדם חשובה לו כארבעה על ארבעה; חפץ בידו נחשב כמונח." }
   ],
   FOUR_TEFACHIM: [
     { source: "שולחן ערוך, אורח חיים, סימן שמ״ה סעיף ב׳", claimType: "source-anchor", note: "שיעור ארבעה טפחים על ארבעה טפחים בהקשר רשות היחיד." }
@@ -55,15 +63,17 @@ export const processors = [
 
 export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 } = {}) {
   const q = String(query ?? "");
-  const isShabbat = /שבת|הוצאה|רשות|אמות|טפחים/.test(q);
+  const isShabbat = /שבת|הוצאה|רשות|אמות|טפחים|ידו|יד האדם|יד של אדם/.test(q);
   const isPerson = /אדם|יחיד|מקומו|ארבע אמות/.test(q);
   const isPrivateDomain = /רשות היחיד|מחיצות|טפחים/.test(q);
-  const isTransfer = /הוצאה|מעביר|העברה|רשות הרבים/.test(q);
+  const isTransfer = /הוצאה|מעביר|העברה|רשות הרבים|עקירה|הנחה/.test(q);
+  const isHand = /ידו|יד האדם|יד של אדם/.test(q);
 
   // P1: lexical/domain cue activation.
   const seeds = [{ id: "MAKOM", value: 1 }];
   if (isShabbat) seeds.push({ id: "FOUR_AMOT_PERSON", value: 0.45 });
   if (isPerson) seeds.push({ id: "PERSON_SPACE", value: 0.8 });
+  if (isHand) seeds.push({ id: "HAND_AS_PLACE", value: 0.96 });
   if (isPrivateDomain) seeds.push({ id: "RESHUT_HAYACHID", value: 0.8 });
   if (isTransfer) seeds.push({ id: "FOUR_AMOT_TRANSFER", value: 0.85 });
 
@@ -112,6 +122,7 @@ export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 }
     paths,
     guardrails: [
       "Do not conflate amot with tefachim.",
+      "The hand is treated as a significant 4x4 tefachim place for relevant Shabbat transfer rules; this is legal status, not a claim about its physical dimensions.",
       "Do not equate a person's four cubits with reshut hayachid without a sourced argument.",
       "Treat the domain-as-personal-property account and the independent-measure account as interpretations until the source analysis resolves their status.",
       "Source anchors are not quotations; verify exact text and edition before quoting."
