@@ -41,3 +41,14 @@ flowchart TD
 ```
 
 The compiler preserves the selected outputs separately before concatenation, so each contribution remains inspectable. Later versions should add source IDs, layer IDs, masks, and learned calibration without erasing provenance.
+
+## Neural Bridge (added)
+The demo now compiles selected 19-value slices from three meduzot into a tensor shaped `[1, 3, 19]`. A small shared NeuralBridge encodes each slice, computes cross-meduzah messages, learns softmax connection weights, and emits a 16-value bridge vector. The Super-Meduzah receives this vector and produces the prototype epistemic outputs.
+
+Run from repository root:
+```bash
+pip install -r KRAKEN_0.7/requirements.txt
+python KRAKEN_0.7/run_demo.py
+```
+
+All weights remain randomly initialized. Connection weights are therefore numerical outputs of an untrained network, not meaningful importance scores. The demo proves only that the proposed tensor path executes when run in a compatible PyTorch environment; it does not demonstrate semantic understanding or epistemic competence.
