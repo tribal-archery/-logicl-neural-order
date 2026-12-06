@@ -1,0 +1,107 @@
+{
+  "medusa_id": "medusa.place.prototype.v0_1",
+  "term": "מקום",
+  "validation_state": "source_pending",
+  "claim_states": [
+    "סמנטיקה",
+    "פרשנות",
+    "שקר"
+  ],
+  "operational_stop": "LOCK",
+  "sources": [
+    {
+      "id": "src-guide-1",
+      "work": "מורה הנבוכים",
+      "locator": "חלק א, פרק ח",
+      "status": "referenced_in_project_map_not_loaded"
+    },
+    {
+      "id": "src-guide-2",
+      "work": "מילות ההיגיון",
+      "locator": "שער י״ג",
+      "status": "referenced_in_project_map_not_loaded"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "place",
+      "label": "מקום",
+      "kind": "case_identifier",
+      "claim_state": "LOCK",
+      "source_refs": [],
+      "note": "מזהה מקרה בלבד; אין להציג כהגדרה."
+    },
+    {
+      "id": "sense",
+      "label": "מובן",
+      "kind": "schema_field",
+      "claim_state": "פרשנות",
+      "source_refs": [],
+      "note": "שדה הנדסי; מובן מסוים דורש קטע מקור."
+    },
+    {
+      "id": "scope",
+      "label": "גבול",
+      "kind": "schema_field",
+      "claim_state": "פרשנות",
+      "source_refs": [],
+      "note": "שדה הנדסי לשימור תחולה."
+    },
+    {
+      "id": "evidence",
+      "label": "ראיות",
+      "kind": "evidence_container",
+      "claim_state": "LOCK",
+      "source_refs": [],
+      "note": "טרם הוזנו קטעים ומיקומים."
+    },
+    {
+      "id": "unknown",
+      "label": "אי־ידיעה",
+      "kind": "epistemic_field",
+      "claim_state": "סמנטיקה",
+      "source_refs": [
+        "project-rule-50-50"
+      ],
+      "note": "אי־ידיעה אינה שלילה."
+    }
+  ],
+  "edges": [
+    {
+      "from": "place",
+      "to": "sense",
+      "type": "schema_relation",
+      "direction": "directed",
+      "status": "engineering_proposal",
+      "source_refs": []
+    },
+    {
+      "from": "place",
+      "to": "scope",
+      "type": "schema_relation",
+      "direction": "directed",
+      "status": "engineering_proposal",
+      "source_refs": []
+    },
+    {
+      "from": "evidence",
+      "to": "place",
+      "type": "evidence_anchor",
+      "direction": "directed",
+      "status": "pending_source",
+      "source_refs": []
+    }
+  ],
+  "neural_network": {
+    "type": "feed_forward_mlp",
+    "topology": [
+      3,
+      4,
+      2
+    ],
+    "activation": "tanh",
+    "weights_status": "fixed_demo_weights",
+    "training_status": "not_trained",
+    "semantic_authority": false
+  }
+}
