@@ -35,6 +35,14 @@ class EpistemicGuardTests(unittest.TestCase):
         self.assertIsNone(result.epistemic_class)
         self.assertEqual(result.gate_outcome, "LOCK")
 
+    def test_missing_source_anchor_is_locked_even_if_match_flag_is_false(self):
+        result = assess_claim(
+            claim_id="c5", source_ref=None, boundary_ref=None,
+            source_match=False, boundary_violation=False,
+        )
+        self.assertIsNone(result.epistemic_class)
+        self.assertEqual(result.gate_outcome, "LOCK")
+
     def test_contradiction_is_falsehood(self):
         result = assess_claim(
             claim_id="c4", source_ref="Guide I:8 §2",
