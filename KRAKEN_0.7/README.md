@@ -70,11 +70,13 @@ These are currently interface points only. Their producing systems are not imple
 
 This is not a trained neural weighing model. Its profile-relative diagnostic is not truth or calibrated confidence. It establishes a testable contract for the next learned component while keeping source validation outside neural override.
 
-Run the focused tests:
+Run the Kraken 0.7 tests:
 
 ```bash
-python -m pytest KRAKEN_0.7/test_parameterized_weigher.py -q
+python -m pytest KRAKEN_0.7 -q
 ```
+
+The profile-conditioned neural module is implemented in `neural_parameter_weigher.py`. It consumes an explicit task/domain weight vector; its learned representation remains untrained until source-grounded training and evaluation are completed.
 
 ## Task-specific parameter profiles
 
