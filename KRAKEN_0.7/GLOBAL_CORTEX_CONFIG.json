@@ -1,0 +1,68 @@
+{
+  "schema": "semantic180-kraken-global-cortex/v1",
+  "status": "architecture_scaffold_untrained",
+  "purpose": "Small central integration network connected to all 48 meduzot and optional non-semantic subsystem streams.",
+  "meduzah_input": {
+    "count": 48,
+    "per_node_slice_width": 19,
+    "total_values_per_batch": 912,
+    "source": "KRAKEN_0.7/assembly.py selected relation/route/boundary/evidence slices"
+  },
+  "model": {
+    "type": "global_token_transformer_encoder",
+    "model_dim": 32,
+    "layers": 2,
+    "attention_heads": 4,
+    "feed_forward_dim": 64,
+    "activation": "GELU",
+    "normalization": "LayerNorm",
+    "dropout": 0.1,
+    "global_token": true,
+    "parameter_sharing": "one shared integration network across all nodes"
+  },
+  "optional_system_channels": [
+    "logic",
+    "analytics",
+    "memory",
+    "planning",
+    "perception",
+    "language",
+    "epistemic"
+  ],
+  "system_input_contract": "Each non-semantic subsystem must provide a 32-dimensional token and a channel type id. These producers are extension points; this configuration does not claim they are implemented.",
+  "outputs": {
+    "claim_state_logits": {
+      "width": 3,
+      "labels": [
+        "סמנטיקה",
+        "פרשנות",
+        "שקר"
+      ]
+    },
+    "knowledge_status_logits": {
+      "width": 2,
+      "labels": [
+        "ידיעה",
+        "אי-ידיעה"
+      ],
+      "note": "Separate axis; not a fourth judgment state."
+    },
+    "integration_health": {
+      "width": 1,
+      "note": "Uncalibrated diagnostic output, not confidence or truth."
+    },
+    "routing_scores": {
+      "note": "One score per present node/system token; untrained until trained."
+    }
+  },
+  "constraints": [
+    "All 48 meduzah slots are accepted in one forward pass; absent nodes are masked, not silently dropped.",
+    "Preserve node identity and system-channel identity.",
+    "Keep source identifiers and raw provenance outside the neural vector in the trace record.",
+    "Neural outputs never override deterministic source-boundary validation.",
+    "Do not interpret outputs before source-grounded training, held-out evaluation and calibration."
+  ],
+  "training_status": "not_trained",
+  "weights_status": "random_initialization_only",
+  "integration_status": "new module; existing KRAKEN_0.7/run_demo.py is not yet wired to this module"
+}
