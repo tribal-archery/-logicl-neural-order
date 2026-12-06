@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "מלא",
+  "slug": "male",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 19",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "שלילת גוף הממלא חלל לפי התקציר",
+  "logic_gates": [
+    "שערים י",
+    "יא",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "מקום",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "רם",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "נשא",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "נדרש אימות מול הפרק.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
