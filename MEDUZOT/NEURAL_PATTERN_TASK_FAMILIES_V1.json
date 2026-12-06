@@ -1,0 +1,15 @@
+{
+  "schema": "semantic180-neural-pattern-seeds/v1",
+  "source_boundary": "Only task families visible in the current project context are included. This is not a complete transcript archive.",
+  "purpose": "Provide task stimuli for meduzah processors; do not mine these labels as the neural patterns themselves.",
+  "task_families": [
+    {"id":"source-boundary-analysis","description":"Analyze a term against its primary source and preserve the source's own semantic boundary."},
+    {"id":"tool-vs-source-distinction","description":"Use analytic or logical tools without letting those tools replace the source's semantic system."},
+    {"id":"typed-cross-meduzah-routing","description":"Route a task between meduzot through explicit, typed relations with provenance."},
+    {"id":"internal-pattern-generation","description":"Generate ordered internal activation patterns during processing."},
+    {"id":"neural-pattern-compression","description":"Encode generated internal patterns into compact codes while preserving sequence and provenance."},
+    {"id":"pattern-reactivation-and-composition","description":"Retrieve, reactivate and combine stored generated patterns."},
+    {"id":"central-coordination","description":"Coordinate pattern exchange between individual meduzot and a central epistemic layer."},
+    {"id":"drift-and-unknown-preservation","description":"Preserve unresolved information and stop on unsupported boundary transitions."}
+  ]
+}
