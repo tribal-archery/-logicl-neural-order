@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "תאר",
+  "slug": "toar",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 1",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "תאר — חסום כהחלה גופנית לפי התקציר",
+  "logic_gates": [
+    "שערים י",
+    "יא",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "צלם",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "דמות",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "שלילת הגשמה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "חסימה כפי שנמסרה בסיכום; אין להרחיבה מעבר למקור.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
