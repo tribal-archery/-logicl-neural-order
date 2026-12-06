@@ -64,19 +64,9 @@ These are currently interface points only. Their producing systems are not imple
 - No semantic competence, understanding, truth detection, or epistemic competence is established until source-grounded training, held-out evaluation, and calibration are completed.
 
 
-## Parameter-dependent weighing — first implementation step
+## Parameter-dependent weighing
 
-[Parameterized weighing contract](PARAMETERIZED_WEIGHING.md) and `parameterized_weigher.py` add a deterministic, inspectable reference mechanism for domain/task-specific parameter profiles. There is deliberately no universal weight vector. The source-boundary auditor supplies the three-state claim classification unchanged; the weigher reports a separate knowledge/unknown axis and returns LOCK when required evidence or source anchoring is missing.
-
-This is not a trained neural weighing model. Its profile-relative diagnostic is not truth or calibrated confidence. It establishes a testable contract for the next learned component while keeping source validation outside neural override.
-
-Run the Kraken 0.7 tests:
-
-```bash
-python -m pytest KRAKEN_0.7 -q
-```
-
-The profile-conditioned neural module is implemented in `neural_parameter_weigher.py`. It consumes an explicit task/domain weight vector; its learned representation remains untrained until source-grounded training and evaluation are completed.
+See [the parameterized weighing specification](PARAMETERIZED_WEIGHING.md) and [task-specific meduzah profiles](PARAMETER_PROFILES.md). The demo applies an explicitly synthetic-only profile to each of the 48 meduzot before the Global Cortex. Relation, route and evidence signals receive task-specific coefficients; the source-boundary signal remains immutable. The profile is an engineering input, not a semantic judgment or trained parameter set.
 
 ## Task-specific parameter profiles
 
