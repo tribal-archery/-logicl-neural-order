@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "אמת",
+  "slug": "emet",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 2",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "מושכלות, בניגוד לטוב/רע כמפורסמות לפי התקציר",
+  "logic_gates": [
+    "שערים ז",
+    "ח",
+    "יא"
+  ],
+  "relations": [
+    {
+      "target": "שקר",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "טוב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "רע",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "סיווג לפי התקציר בלבד.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
