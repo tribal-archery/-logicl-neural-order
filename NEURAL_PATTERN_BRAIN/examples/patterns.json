@@ -1,0 +1,103 @@
+[
+  {
+    "pattern_id": "S180-BOUNDARY-001",
+    "version": "0.1.0",
+    "parent_version": null,
+    "label": "Boundary before interpretation",
+    "family": "source-control",
+    "description": "The source boundary is checked before interpretation is introduced.",
+    "claim_state": "semantics",
+    "implementation_status": "schema",
+    "source": {
+      "source_id": "project-instructions",
+      "document": "Semantic 180 project instructions",
+      "edition": null,
+      "page_or_section": "Boundary and source principles",
+      "passage": null,
+      "source_hash": null,
+      "anchor_status": "partial"
+    },
+    "relations": [],
+    "tags": [
+      "source",
+      "boundary",
+      "drift-control"
+    ],
+    "medusa_id": null,
+    "layer": "semantic",
+    "unresolved_questions": []
+  },
+  {
+    "pattern_id": "S180-MEDUSA-PLACE-001",
+    "version": "0.1.0",
+    "parent_version": null,
+    "label": "Place medusa",
+    "family": "medusa",
+    "description": "A source-indexed representation for מקום in Guide I:8; working specification, not a trained neural component.",
+    "claim_state": "interpretation",
+    "implementation_status": "schema",
+    "source": {
+      "source_id": "place-medusa-spec",
+      "document": "PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md",
+      "edition": null,
+      "page_or_section": "Sections 1–4",
+      "passage": null,
+      "source_hash": null,
+      "anchor_status": "partial"
+    },
+    "relations": [
+      {
+        "relation_type": "constrains",
+        "target_id": "S180-BOUNDARY-001",
+        "claim_state": "interpretation",
+        "evidence_anchor": "Specification section 1"
+      }
+    ],
+    "tags": [
+      "makom",
+      "medusa",
+      "source-indexed",
+      "guide-i-8"
+    ],
+    "medusa_id": "MEDUSA-PLACE-I8",
+    "layer": "semantic",
+    "unresolved_questions": [
+      "Verify exact chapter wording against a primary edition."
+    ]
+  },
+  {
+    "pattern_id": "S180-LOCK-001",
+    "version": "0.1.0",
+    "parent_version": null,
+    "label": "LOCK on insufficient source anchor",
+    "family": "verification-gate",
+    "description": "Stop and preserve uncertainty when a claim lacks sufficient source anchoring.",
+    "claim_state": "semantics",
+    "implementation_status": "schema",
+    "source": {
+      "source_id": "semantic180-architecture-maps",
+      "document": "SEMANTIC180_ARCHITECTURE_MAPS.md",
+      "edition": null,
+      "page_or_section": "Map C and validation tests",
+      "passage": null,
+      "source_hash": null,
+      "anchor_status": "verified"
+    },
+    "relations": [
+      {
+        "relation_type": "constrains",
+        "target_id": "S180-MEDUSA-PLACE-001",
+        "claim_state": "interpretation",
+        "evidence_anchor": "Map C: LOCK for insufficient anchoring"
+      }
+    ],
+    "tags": [
+      "lock",
+      "verification",
+      "uncertainty"
+    ],
+    "medusa_id": null,
+    "layer": "epistemic",
+    "unresolved_questions": []
+  }
+]
