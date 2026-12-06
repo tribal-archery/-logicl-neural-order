@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://semantic180.example/schema/medusa.schema.json",
+  "title": "Semantic Medusa",
+  "type": "object",
+  "required": ["medusa_id", "concept", "language", "sources", "layers", "nodes", "relations", "open_questions"],
+  "properties": {
+    "medusa_id": { "type": "string", "minLength": 1 },
+    "concept": { "type": "string", "minLength": 1 },
+    "language": { "type": "string", "minLength": 2 },
+    "version": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "source_kind", "locator"],
+        "properties": {
+          "source_id": { "type": "string" },
+          "source_kind": { "type": "string", "enum": ["primary_text", "working_document", "secondary_source"] },
+          "title": { "type": "string" },
+          "work_cited": { "type": "string" },
+          "locator": { "type": "string" },
+          "verification_note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["layer_id", "label", "order", "basis"],
+        "properties": {
+          "layer_id": { "type": "string" },
+          "label": { "type": "string" },
+          "order": { "type": "integer", "minimum": 1 },
+          "basis": { "type": "string", "enum": ["source_sequence", "projectual_grouping"] },
+          "boundary_note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["node_id", "term", "layer_id", "classification", "source_refs", "boundary_note"],
+        "properties": {
+          "node_id": { "type": "string" },
+          "term": { "type": "string" },
+          "layer_id": { "type": "string" },
+          "quote": { "type": "string" },
+          "claim": { "type": "string" },
+          "classification": { "type": "string", "enum": ["semantic", "interpretation", "lie"] },
+          "source_refs": { "type": "array", "items": { "type": "string" } },
+          "boundary_note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["relation_id", "from", "to", "relation_label", "classification", "evidence", "source_refs"],
+        "properties": {
+          "relation_id": { "type": "string" },
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "relation_label": { "type": "string" },
+          "classification": { "type": "string", "enum": ["semantic", "interpretation", "lie"] },
+          "evidence": { "type": "string" },
+          "source_refs": { "type": "array", "items": { "type": "string" } },
+          "boundary_note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "open_questions": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}
