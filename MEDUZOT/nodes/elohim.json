@@ -1,0 +1,44 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "אלהים",
+  "slug": "elohim",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 2",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "שיתוף השם; כרברביא לפי התקציר",
+  "logic_gates": [
+    "שערים יג",
+    "יד"
+  ],
+  "relations": [
+    {
+      "target": "אמת",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "שקר",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "טוב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "רע",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "התרגום וההקשר מחייבים בדיקת המקור.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
