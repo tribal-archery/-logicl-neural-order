@@ -62,3 +62,16 @@ These are currently interface points only. Their producing systems are not imple
 - `integration_health` is an uncalibrated diagnostic, not confidence or truth.
 - Neural outputs never override deterministic source-boundary validation.
 - No semantic competence, understanding, truth detection, or epistemic competence is established until source-grounded training, held-out evaluation, and calibration are completed.
+
+
+## Parameter-dependent weighing — first implementation step
+
+[Parameterized weighing contract](PARAMETERIZED_WEIGHING.md) and `parameterized_weigher.py` add a deterministic, inspectable reference mechanism for domain/task-specific parameter profiles. There is deliberately no universal weight vector. The source-boundary auditor supplies the three-state claim classification unchanged; the weigher reports a separate knowledge/unknown axis and returns LOCK when required evidence or source anchoring is missing.
+
+This is not a trained neural weighing model. Its profile-relative diagnostic is not truth or calibrated confidence. It establishes a testable contract for the next learned component while keeping source validation outside neural override.
+
+Run the focused tests:
+
+```bash
+python -m pytest KRAKEN_0.7/test_parameterized_weigher.py -q
+```
