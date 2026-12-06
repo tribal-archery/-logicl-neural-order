@@ -4,77 +4,23 @@
   "slug": "makom",
   "source": {
     "work": "מורה נבוכים",
-    "locator": "Part I, ch. 8",
-    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+    "locator": "חלק א׳, פרק ח׳",
+    "source_text_status": "נוסח הקטע נשלף מהקובץ שהועלה; נדרשת השוואה למהדורה ראשונית אם מבקשים אימות נוסח מלא"
   },
-  "semantic_candidate": "שלושה נתיבים: פיזי, מועתק, ושימוש אלוהי/שם בלתי מגיע לפי המיפוי שסופק",
+  "semantic_candidate": "עיקר הנחת השם למקום המיוחד ולכולל; בהמשך הרחבת הלשון למעלת האיש וערכו, כלומר לשלמותו בעניין אחד; ובהקשר האלוהי מדרגת מציאותו יתעלה, שאין ערך לה ולא דומה.",
   "logic_gates": [
-    "שערים י",
-    "יב",
-    "יג"
+    "מילות ההיגיון — כלי עזר לסיווג; אין להחליף באמצעותם את לשון פרק ח׳"
   ],
-  "relations": [
-    {
-      "target": "כסא",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "ירד",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "עלה",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "צור",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "קרוב",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "נגוע",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "נגוש",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "רם",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "נשא",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "עבור",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    },
-    {
-      "target": "בא",
-      "relation_type": "candidate_relation",
-      "status": "requires_source_validation"
-    }
+  "relations": [],
+  "boundaries": [
+    "אין לאחד את המקום המיוחד והכולל עם הרחבת הלשון למעלת האיש וערכו.",
+    "אין להחליף את ביאור הפרק 'מדרגת מציאותו יתעלה' ב'נקודת מוצא להשגה שכלית'.",
+    "הפרק מציב ביחס למדרגת מציאותו יתעלה את הגבול 'אין ערך לה ולא דומה'."
   ],
-  "boundaries": [],
-  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
-  "validation_note": "צומת מרכזי. אין לאחד את הנתיבים; נדרש אימות מילה-במילה מול פרק ח׳ וההפניות.",
+  "epistemic_state": "סמנטיקה — לפי נוסח הקטע המופיע בקובץ שהועלה; פרטי המהדורה לא אומתו כאן.",
+  "validation_note": "נשמר סדר הפרק. הרחבות ארכיטקטוניות מסומנות בנפרד כפרשנות.",
   "activation": {
-    "enabled": false,
-    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+    "enabled": true,
+    "reason": "A separate prototype trace was generated and compressed; processor and codebook remain untrained. See MEDUZOT/patterns/makom_ch8_neural_pattern_v1.json."
   }
 }
