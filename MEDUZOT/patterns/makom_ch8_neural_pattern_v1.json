@@ -55,6 +55,12 @@
       "stage": "limit",
       "phrase": "אשר אין ערך לה ולא דומה",
       "state": "סמנטיקה"
+    },
+    {
+      "stage": "authorial_scope_for_shared_names",
+      "phrase": "ודע כי כל שם שנבאר שתופו בזה המאמר ... אנחנו נפתח שער ונעירך על ענייני השם ההוא, המועילים לפי עניננו; לא לפי ענין מי שידבר בשפת בעלי לשון מן הלשונות ... ואתה תתבונן בספרי הנבואה וזולתם מחבורי בעלי החכמה ותבין השמות המשתמשים בהם כולם",
+      "state": "סמנטיקה",
+      "note": "הפרק מגדיר גם את גבול אופן הביאור של שמות משותפים לאורך המאמר."
     }
   ],
   "prototype_run": {
@@ -86,7 +92,7 @@
   },
   "combined_observation": {
     "state": "פרשנות",
-    "content": "The source-ordered semantic structure is carried as typed transitions rather than flattened into one definition. The configured meduzah supplies the source-bounded concept position; the neural prototype supplies an internal trace and compression path.",
+    "content": "The source-ordered semantic structure is carried as typed transitions rather than flattened into one definition. The configured meduzah supplies the source-bounded concept position; the neural prototype supplies an internal trace and compression path. בנוסף, הפרק עצמו קובע את גבול שיטת הביאור של השמות המשותפים: ענייני השם יוצגו לפי המועיל לעניין המאמר, ולא לפי השימוש הכללי אצל דוברי לשון; הקורא מופנה לבחון את השמות בספרי הנבואה ובחיבורי בעלי החכמה. לכן יש לשמר גם את הוראת הקריאה הזאת כחלק מהדפוס, ולא רק את פירושי המילה.",
     "unknown": "No trained semantic capability or generalization is demonstrated by this untrained run."
   },
   "anti_drift": [
