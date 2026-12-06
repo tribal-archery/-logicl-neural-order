@@ -1,0 +1,45 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "רע",
+  "slug": "ra",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 2",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "מפורסמות; בפרק יז מיוחס גם להעדר לפי מפת העל",
+  "logic_gates": [
+    "שערים ז",
+    "ח",
+    "יא"
+  ],
+  "relations": [
+    {
+      "target": "טוב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "חומר",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "צורה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "העדר",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "יש להפריד בין השימוש בפרק ב׳ לבין הדיון בפרק יז׳.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
