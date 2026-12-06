@@ -1,40 +1,131 @@
-# Kraken Global Cortex — architecture audit and proposed central layer
+# Kraken 0.7 — Global Architecture Audit
 
-## Scope
-This addition is a proposed central integration backbone for the existing 48-node meduzah registry. It does not replace the per-meduzah processors, the source boundary, or a language model.
+**Status:** integrated synthetic prototype; untrained and not epistemically validated.
 
-## Audit findings from the current 0.7 source
-1. `run_demo.py` selects `list(registry.processors)[:3]`: the demo connects only three nodes, although `MEDUZOT/index.json` declares 48.
-2. `NeuralBridge` requires a fixed meduzah count and performs one pooled message pass. This is adequate for a small demonstration, not yet a whole-corpus integration path.
-3. `SuperMedusa` consumes a 16-value bridge vector and emits an 8-value vector, four unspecified state logits, and an integration scalar. The four-state head has no documented mapping and must not be treated as a fourth project judgment state.
-4. Each meduzah processor and both Kraken networks are randomly initialized. The demo has no source-grounded training or evaluation.
-5. Each meduzah processor currently exposes relation, route, boundary, and evidence heads. These are semantic/provenance-oriented signals; they do not represent the whole system's logic, analytics, memory, planning, perception, or language subsystems.
+## 1. Current execution path
 
-## Proposed central network
-`global_cortex.py` adds a small shared Transformer encoder:
-- Input: all 48 meduzah slices, each 19 values (912 values per sample before encoding).
-- Per-node encoder: 19 → 32 dimensions, plus learned node identity.
-- Integration: two Transformer encoder layers, 4 attention heads, feed-forward width 64.
-- Global token: one learned pooled state for the whole assembly.
-- Optional typed subsystem tokens: logic, analytics, memory, planning, perception, language, epistemic. These are interfaces only; producers must be implemented and connected separately.
-- Outputs: 3 claim-state logits (סמנטיקה / פרשנות / שקר), 2 knowledge-status logits (ידיעה / אי־ידיעה, a separate axis), integration diagnostic, and routing scores.
+The current demo runs all 48 registered meduzah processors, compiles one inspectable 19-value slice per meduzah, applies an explicit task profile, and sends the resulting tensor to the shared Global Cortex.
 
-This makes the central layer broader than a semantic-only classifier at the architectural interface. It becomes genuinely cross-system only when the non-semantic producers are connected and supply their own validated representations.
+```text
+48 registered Meduzah processors
+        |
+        v
+EpistemicSliceCompiler
+  relation signature: 8
+  route signature:    6
+  boundary signal:    1
+  evidence signature: 4
+        |
+        v
+Per-meduzah / per-task ParameterProfileRegistry
+  relation, route, evidence: explicit coefficients
+  source boundary: immutable, not weighted
+        |
+        v
+Tensor [batch, 48, 19] = 912 values per sample
+        |
+        v
+KrakenGlobalCortex
+  node encoder: 19 -> 32
+  node identity embeddings
+  shared 2-layer Transformer encoder
+  4 attention heads; feed-forward width 64
+  learned global aggregation token
+        |
+        +--> claim-state logits: 3
+        +--> knowledge-status logits: 2 (separate axis)
+        +--> routing score per node
+        +--> integration-health diagnostic
+```
 
-## Boundary protections
-- Keep source IDs, quotations, locations, and provenance in an external trace object; do not compress them into an opaque neural vector.
-- The neural layer may coordinate and surface candidate relationships. It may not overrule deterministic source-boundary checks.
-- Missing inputs are represented by masks, not fabricated zero-meaning claims.
-- The three judgment states remain exactly three. Knowledge/unknown is an independent epistemic axis, not a fourth judgment state.
-- No logits or routing scores are meaningful until trained and calibrated.
+## 2. Implemented components
 
-## Validation gates
-1. Connect all 48 meduzot and assert the tensor shape [batch, 48, 19].
-2. Connect each non-semantic subsystem through a typed 32-dimensional interface.
-3. Train on source-grounded and task-grounded examples with provenance.
-4. Evaluate held-out terms, contexts, conflicting sources, missing nodes, shuffled nodes, and adversarial boundary drift.
-5. Run ablations for each subsystem and compare against deterministic boundary checks.
-6. Only after these gates, assess whether this can serve as the system's central coordination layer.
+- `MEDUZOT/engine/meduzah_processor.py`: registry and per-meduzah processors.
+- `assembly.py`: compiles the relation, route, boundary and evidence heads into a fixed-width, inspectable slice.
+- `parameter_profiles.py`: explicit task and node-specific signal coefficients, exact node coverage validation, finite/non-negative coefficient validation, and trace output.
+- `global_cortex.py`: shared integration backbone across the 48 meduzah slices, with optional typed interfaces for other system streams.
+- `run_demo.py`: synthetic end-to-end path using all 48 registered meduzot.
+- Tests cover slice assembly, Global Cortex contracts and parameter-profile behavior.
 
-## Current status
-The demo is now wired to pass all 48 registered meduzot through the slice compiler and Global Cortex. The import path was corrected for execution from the repository root. A local smoke-test harness using the same execution path completed, and four corresponding integration/unit tests passed in that harness. The exact repository checkout and GitHub Actions run have not yet been executed in this environment. Non-semantic subsystem producers remain unimplemented and unconnected. All weights remain random; no semantic or general intelligence capability is claimed.
+## 3. Exact signal contract
+
+| Signal | Width | Current representation |
+|---|---:|---|
+| Relation | 8 | pooled activation signature; not decoded semantics |
+| Route | 6 | pooled activation signature; not decoded route |
+| Boundary | 1 | sigmoid boundary-violation activation |
+| Evidence | 4 | softmax activation; not calibrated evidence |
+| Total | 19 | per meduzah |
+
+The 19 values are engineering features. They are not yet human-readable semantic structures or validated epistemic measurements.
+
+## 4. Parameter-dependent weighing
+
+There is no universal weighting profile. A selected task profile must explicitly identify exactly the meduzah IDs being processed. Missing or extra IDs stop execution. Coefficients must be finite and non-negative, and at least one coefficient per node must be positive.
+
+Relation, route and evidence signatures receive their own coefficients for each meduzah. The boundary signal is passed through unchanged. The trace records profile ID, task ID, node coefficients and boundary policy.
+
+The demo profile is explicitly `synthetic_test_only`, with equal coefficients used to exercise the tensor path. It is not a learned profile, semantic importance score, confidence value or truth measure.
+
+## 5. Global Cortex contract
+
+- Meduzah input: `[batch, 48, 19]`.
+- Encoded node representation: 32 dimensions.
+- Integration: two Transformer encoder layers, four attention heads, feed-forward width 64.
+- Global aggregation: one learned global token.
+- Claim-state head: three outputs, corresponding to סמנטיקה / פרשנות / שקר.
+- Knowledge-status head: two outputs, ידיעה / אי־ידיעה, kept separate from the three claim states.
+- Additional outputs: node/system routing scores and an uncalibrated integration diagnostic.
+
+The three and two output heads are architectural interfaces only. Their logits are not validated classifications until trained and evaluated.
+
+## 6. Optional system interfaces — not connected producers
+
+The Global Cortex defines typed 32-dimensional channels for:
+- logic
+- analytics
+- memory
+- planning
+- perception
+- language
+- epistemic processing
+
+These are interface points only. Their producing systems are not implemented or connected in this repository execution path. The current demo integrates the 48 meduzah processors, not the complete AI stack.
+
+## 7. Source and epistemic boundary protections
+
+- Source IDs, quotations, locations and provenance must remain available in an external trace; they must not be compressed into an opaque neural vector.
+- Neural outputs may surface candidate relationships but may not override deterministic source-boundary validation.
+- Missing inputs must be represented explicitly through masks, not fabricated claims.
+- The three claim states remain distinct from the separate knowledge/unknown axis.
+- Integration health, routing scores and logits are uncalibrated and must not be described as truth or confidence.
+
+## 8. Verification achieved
+
+The repository includes tests for:
+- per-meduzah slice assembly;
+- Global Cortex input/output shapes and finite outputs;
+- exact profile coverage;
+- rejection of invalid coefficients;
+- preservation of the unweighted boundary signal;
+- explicit synthetic-only smoke profile behavior;
+- end-to-end execution across all 48 registered meduzot.
+
+A passing synthetic smoke test establishes tensor shapes, code-path execution and finite numerical outputs only. It does not establish semantic competence, source fidelity, contradiction resolution, epistemic judgment or truth detection.
+
+## 9. Open validation gates
+
+1. Define source-grounded semantic feature extraction for each meduzah.
+2. Define task/domain-specific profile parameters from explicit source and task criteria.
+3. Preserve a trace from every feature to its source, quotation and location.
+4. Implement contradiction handling that does not erase unresolved disagreement through averaging.
+5. Define how evidence sufficiency, missing evidence and source conflict are represented.
+6. Connect and validate the non-semantic system producers.
+7. Train on reviewed, source-grounded examples; evaluate on held-out sources and tasks.
+8. Test round-trip preservation: human deep-language source -> neural semantic representation -> epistemic processing -> human-language reconstruction.
+9. Measure semantic boundary preservation, relation preservation, unsupported additions, omissions and uncertainty calibration.
+10. Compare against deterministic baselines and perform ablations for each signal group and meduzah.
+
+## 10. Current conclusion
+
+Kraken 0.7 contains an integrated neural prototype scaffold for 48 meduzah processors, parameter-dependent signal weighting and a shared Global Cortex. It is a concrete starting point for the proposed epistemic architecture. The epistemic weighing mechanism itself remains incomplete: profiles are not trained, feature meanings are not yet source-grounded, non-semantic channels are unconnected, and no truth-detection capability has been demonstrated.
