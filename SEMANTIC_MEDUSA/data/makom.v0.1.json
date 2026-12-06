@@ -1,0 +1,215 @@
+{
+  "medusa_id": "he-makom-v0.1",
+  "concept": "מקום",
+  "language": "he",
+  "version": "0.1",
+  "sources": [
+    {
+      "source_id": "workpdf-makom",
+      "source_kind": "working_document",
+      "title": "בוא ניקח את המילה מקום אצל המורה נבוכים...",
+      "work_cited": "מורה נבוכים, חלק א׳, פרק ח׳",
+      "locator": "ה-PDF שהועלה לפרויקט, עמ׳ 1–2, 6–7",
+      "verification_note": "העמודים כוללים תמלול וניתוח עבודה. התמלול טרם הושווה למהדורה עצמאית; אין להציגו כמהדורה מאומתת."
+    },
+    {
+      "source_id": "logic-terms-reference",
+      "source_kind": "working_document",
+      "title": "הפניה לכלי מילות ההיגיון",
+      "work_cited": "מילות ההיגיון, שער י״ג",
+      "locator": "ה-PDF שהועלה לפרויקט, עמ׳ 1–3",
+      "verification_note": "המסמך מפנה לשער י״ג ככלי סיווג. הטקסט הראשוני של השער עצמו אינו כלול כרגע ברשומת המקור."
+    }
+  ],
+  "layers": [
+    {
+      "layer_id": "L1",
+      "label": "הנחת השם",
+      "order": 1,
+      "basis": "source_sequence",
+      "boundary_note": "החלוקה למיוחד ולכולל נשענת על הניסוח המצוטט; הדוגמאות המרחיבות בעמ׳ 1 הן הסבר במסמך העבודה."
+    },
+    {
+      "layer_id": "L2",
+      "label": "הרחבת הלשון",
+      "order": 2,
+      "basis": "source_sequence",
+      "boundary_note": "המקור המצוטט מתאר הרחבה לשונית למעלת האיש וערכו; אין להמיר זאת אוטומטית לזהות עם מקום פיזי."
+    },
+    {
+      "layer_id": "L3",
+      "label": "השימוש ביחס לאלוהים",
+      "order": 3,
+      "basis": "source_sequence",
+      "boundary_note": "הניסוח על מדרגת מציאותו מופיע בקטע המצוטט. הסבר נוסף על 'נקודת מוצא להשגה' בעמ׳ 2 הוא ניסוח של מסמך העבודה, ומסווג בנפרד."
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "place",
+      "term": "מקום",
+      "layer_id": "L1",
+      "claim": "מונח הניתוח של הפרק.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "צומת שורש. אין בו כשלעצמו הכרעה שכל מופעי המונח זהים."
+    },
+    {
+      "node_id": "special-place",
+      "term": "המקום המיוחד",
+      "layer_id": "L1",
+      "quote": "עיקר הנחתו למקום המיוחד",
+      "claim": "הביטוי מופיע כחלק מהניסוח על עיקר הנחת השם.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הציטוט מובא לפי התמלול במסמך העבודה, עמ׳ 6–7."
+    },
+    {
+      "node_id": "inclusive-place",
+      "term": "המקום הכולל",
+      "layer_id": "L1",
+      "quote": "ולכולל",
+      "claim": "הביטוי מופיע בצמידות ל'מקום המיוחד'.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הפירוט 'מרחב רחב המקיף גוף או קבוצת גופים' מופיע כהסבר במסמך העבודה, עמ׳ 1, ולא כציטוט הישיר שבקטע."
+    },
+    {
+      "node_id": "rank-and-value",
+      "term": "מעלת האיש וערכו",
+      "layer_id": "L2",
+      "quote": "ואחר כך הרחיבו הלשון ושמהו שם למעלת האיש וערכו",
+      "claim": "הקטע מתאר הרחבת לשון לשם מעלת האיש וערכו.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "נשמר סדר הביטוי כפי שמופיע בתמלול."
+    },
+    {
+      "node_id": "completion-in-one-matter",
+      "term": "שלמותו בעניין אחד",
+      "layer_id": "L2",
+      "quote": "ר״ל לשלמותו בעניין אחד",
+      "claim": "הקטע מוסיף את ההבהרה הזאת לאחר 'מעלת האיש וערכו'.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "אין להחליף את הביטוי בהגדרה חיצונית של שלמות."
+    },
+    {
+      "node_id": "usage-example",
+      "term": "פלוני במקום פלוני בעניין הפלוני",
+      "layer_id": "L2",
+      "quote": "עד שיאמר פלוני במקום פלוני בעניין הפלוני",
+      "claim": "הקטע מציג את הביטוי כדוגמה לשימוש המורחב.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הציטוט נשמר לפי התמלול במסמך העבודה."
+    },
+    {
+      "node_id": "divine-phrase",
+      "term": "ברוך כבוד ה׳ ממקומו",
+      "layer_id": "L3",
+      "quote": "ועל זה הצד מן ההשאלה נאמר: ברוך כבוד ה׳ ממקומו",
+      "claim": "הקטע מביא את הפסוק במסגרת 'זה הצד מן ההשאלה'.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הקשר 'מן ההשאלה' נשמר כלשונו; אין להסיק ממנו יחס נוסף מעבר לנאמר."
+    },
+    {
+      "node_id": "existence-degree",
+      "term": "מדרגת מציאותו יתעלה",
+      "layer_id": "L3",
+      "quote": "אמנם הכוונה בו מדרגת מציאותו יתעלה אשר אין ערך לה ולא דומה לה",
+      "claim": "הקטע מציין כך את הכוונה בזכרון 'מקום' הבא באלוהים.",
+      "classification": "semantic",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הניסוח מוצג כציטוט מתומלל; האימות מול מהדורה עדיין פתוח."
+    },
+    {
+      "node_id": "attainment-point",
+      "term": "נקודת המוצא שממנה האדם מתחיל להשיג את מציאות האל",
+      "layer_id": "L3",
+      "claim": "הסבר זה מופיע במסמך העבודה בעמ׳ 2.",
+      "classification": "interpretation",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "זהו ניסוח הסברי במסמך העבודה, לא לשון הקטע המצוטט בעמ׳ 6–7. הוא מופרד מהסמנטיקה הישירה."
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "from": "place",
+      "to": "special-place",
+      "relation_label": "הנחת השם",
+      "classification": "semantic",
+      "evidence": "עיקר הנחתו למקום המיוחד",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הקשר מצטט את סדר הלשון; אינו מוסיף הגדרה."
+    },
+    {
+      "relation_id": "r2",
+      "from": "place",
+      "to": "inclusive-place",
+      "relation_label": "הנחת השם",
+      "classification": "semantic",
+      "evidence": "עיקר הנחתו למקום המיוחד ולכולל",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הקשר מצטט את הצמידות במקור."
+    },
+    {
+      "relation_id": "r3",
+      "from": "place",
+      "to": "rank-and-value",
+      "relation_label": "הרחבת הלשון לאחר מכן",
+      "classification": "semantic",
+      "evidence": "ואחר כך הרחיבו הלשון ושמהו שם למעלת האיש וערכו",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הסדר הזמני/טקסטואלי מסומן במילים 'ואחר כך'."
+    },
+    {
+      "relation_id": "r4",
+      "from": "rank-and-value",
+      "to": "completion-in-one-matter",
+      "relation_label": "הבהרה",
+      "classification": "semantic",
+      "evidence": "ר״ל לשלמותו בעניין אחד",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הקשר נובע מן ההבהרה המופיעה ברצף."
+    },
+    {
+      "relation_id": "r5",
+      "from": "rank-and-value",
+      "to": "usage-example",
+      "relation_label": "דוגמת שימוש",
+      "classification": "semantic",
+      "evidence": "עד שיאמר פלוני במקום פלוני בעניין הפלוני",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הדוגמה מסומנת כדוגמה לפי לשון הקטע."
+    },
+    {
+      "relation_id": "r6",
+      "from": "divine-phrase",
+      "to": "existence-degree",
+      "relation_label": "הכוונה המצוינת בקטע",
+      "classification": "semantic",
+      "evidence": "וכן כל זכרון מקום שבא באלוהים אמנם הכוונה בו מדרגת מציאותו יתעלה",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "הקשר מבוסס על לשון 'אמנם הכוונה בו'."
+    },
+    {
+      "relation_id": "r7",
+      "from": "existence-degree",
+      "to": "attainment-point",
+      "relation_label": "הסבר במסמך העבודה — לא קשר מקור",
+      "classification": "interpretation",
+      "evidence": "הסבר בעמ׳ 2 במסמך העבודה על נקודת מוצא להשגה והתבוננות שכלית",
+      "source_refs": ["workpdf-makom"],
+      "boundary_note": "קשר זה מוצג כפרשנות של מסמך העבודה בלבד ואינו מוצג כקביעת הקטע."
+    }
+  ],
+  "open_questions": [
+    "מהי המהדורה המדויקת שממנה יש לאמת את תמלול מורה נבוכים, חלק א׳, פרק ח׳?",
+    "מהו הנוסח המדויק של מילות ההיגיון, שער י״ג, ומהם גבולות המונחים בו?",
+    "האם החלוקה 'שם מושאל/מועתק' ו'שם משותף' במסמך העבודה נשמרת לפי המקור הראשוני של מילות ההיגיון?",
+    "אילו יחסים נוספים מותרים רק לאחר השוואה מלאה של המקורות, ולא מתוך תרשים ההמחשה?"
+  ]
+}

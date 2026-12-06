@@ -1,0 +1,8 @@
+flowchart TD
+ A["Source / primary text"] --> B["Exact wording and locator"]
+ B --> C{"What does source establish?"}
+ C -->|Explicit| D["Semantic claim"]
+ C -->|Inference| E["Interpretation — label it"]
+ C -->|Contradiction or hidden boundary change| F["False claim"]
+ B --> G["Unresolved / missing evidence"]
+ G --> H["Keep open; do not infer the opposite"]

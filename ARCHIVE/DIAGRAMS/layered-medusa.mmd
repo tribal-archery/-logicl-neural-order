@@ -1,0 +1,15 @@
+flowchart TB
+ subgraph D3["Depth: relations between concepts"]
+  A["Concept medusa A"] <--> B["Concept medusa B"]
+ end
+ subgraph D2["Concept: internal distinctions"]
+  C["Term core"] --> D["Distinction A"]
+  C --> E["Distinction B"]
+ end
+ subgraph D1["Source: evidence"]
+  F["Source passage + locator"] --> C
+  G["Second source passage + locator"] --> C
+ end
+ D1 --> D2
+ D2 --> D3
+ N["Cross-medusa relations require source grounding"] -.-> D3
