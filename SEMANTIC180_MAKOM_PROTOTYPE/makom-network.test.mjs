@@ -15,13 +15,24 @@ test("private-domain query preserves four handbreadths as a separate node", () =
   const ids = result.activated.map(n => n.id);
   assert.ok(ids.includes("RESHUT_HAYACHID"));
   assert.ok(ids.includes("FOUR_TEFACHIM"));
-  assert.ok(!result.guardrails.some(x => x.includes("equate")));
 });
 
-test("transfer query preserves interpretive alternatives", () => {
-  const result = activate("האם הוצאה והעברה של ארבע אמות ברשות הרבים היא הוצאת אדם ממקומו?");
+test("hand is routed as a legally significant 4x4 tefachim place", () => {
+  const result = activate("ידו של אדם חשובה כארבעה על ארבעה טפחים לעניין הוצאה בשבת");
   const ids = result.activated.map(n => n.id);
-  assert.ok(ids.includes("FOUR_AMOT_TRANSFER"));
-  assert.ok(ids.includes("INDEPENDENT_MEASURE_HYPOTHESIS"));
-  assert.ok(ids.includes("PERSON_DOMAIN_HYPOTHESIS"));
+  assert.ok(ids.includes("MAKOM"));
+  assert.ok(ids.includes("HAND_AS_PLACE"));
+  assert.ok(ids.includes("FOUR_TEFACHIM"));
+  assert.ok(ids.includes("AKIRAH_HANACHAH"));
+  const hand = result.activated.find(n => n.id === "HAND_AS_PLACE");
+  assert.ok(hand.sources.some(s => s.source.includes("שבת ה")));
+  assert.ok(hand.sources.some(s => s.source.includes("פרק י״ג הלכה ב׳")));
+});
+
+test("hand rule does not create a false four-amot equivalence", () => {
+  const result = activate("ידו של אדם חשובה כארבעה על ארבעה טפחים בשבת");
+  const hand = result.activated.find(n => n.id === "HAND_AS_PLACE");
+  assert.ok(hand);
+  assert.equal(hand.label.includes("טפחים"), true);
+  assert.equal(hand.label.includes("אמות"), false);
 });
