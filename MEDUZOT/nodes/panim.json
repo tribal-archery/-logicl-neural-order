@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "פנים",
+  "slug": "panim",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 2",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "מגמה לפי התקציר; בפרק כא׳ מובחן מהשגת אחור",
+  "logic_gates": [
+    "שערים יב",
+    "יג",
+    "יד"
+  ],
+  "relations": [
+    {
+      "target": "אחור",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "עבור",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "השגה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "לשמור על הבדלי ההקשר בין הפרקים.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
