@@ -1,5 +1,10 @@
 """Shape and determinism checks for the Kraken 0.7 neural assembly."""
+import sys
+from pathlib import Path
+
 import torch
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from assembly import EpistemicSliceCompiler
 from neural_bridge import NeuralBridge
 from super_medusa import SuperMedusa
