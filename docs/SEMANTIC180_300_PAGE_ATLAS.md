@@ -1,6 +1,6 @@
 # Semantic 180 — 300-page Architecture Atlas
 
-**Structure:** 30 modules × 10 research pages = 300 linked page units. This is an expandable technical research atlas; it is not a claim that all hypotheses are proven or that AGI has been achieved.
+**Structure:** 30 modules × 10 indexed research-page slots = 300 planned content units. The depth and source validation of individual units vary; this is an expandable research atlas, not a claim that 300 fully developed studies already exist, that all hypotheses are proven, or that AGI has been achieved.
 
 ## Architecture map
 ```mermaid
@@ -51,7 +51,7 @@ flowchart TD
 29. [מדינה, או״ם וחברות](atlas/29-public-policy.md)
 30. [מסלול מחקרי ל־AGI](atlas/30-agi-roadmap.md)
 
-Each module contains ten pages with purpose, technical record, input-operation-output, boundary test, drift stop and open research question.
+Each module is indexed into ten planned research-page units. Some units contain initial technical scaffolding and require further source-specific development; do not treat the index count as evidence that every unit is a completed, independently researched page. The target page structure is purpose, technical record, input-operation-output, boundary test, drift stop and open research question.
 
 ## Source basis
 The workbook Semantic_AntiDrift_Compilation_Master.xlsx supplies the seven DRF rules, ML-01…ML-18 mapped distinctions, the 36-secret index, astronomy/calendar and letter/number-operation sheets, and model semantic test gates. The 176-page PDF לוגיקה נוירונית - Google Search(1).PDF provides extended diagrammatic mappings, including שער י״ג distinctions and cross-links. The 34-page PDF on מקום contains a working analysis of מורה הנבוכים א׳:ח׳ and מילות ההיגיון; it is treated as a secondary working map, not the primary text. The primary edition must be checked before declaring its interpretations source-defined.
