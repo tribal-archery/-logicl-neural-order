@@ -64,14 +64,14 @@ export const processors = [
 export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 } = {}) {
   const q = String(query ?? "");
   const isShabbat = /שבת|הוצאה|רשות|אמות|טפחים|ידו|יד האדם|יד של אדם/.test(q);
-  const isPerson = /אדם|יחיד|מקומו|ארבע אמות/.test(q);
+  const isPerson = !/ידו|יד האדם|יד של אדם/.test(q) && /אדם|יחיד|מקומו|ארבע אמות/.test(q);
   const isPrivateDomain = /רשות היחיד|מחיצות|טפחים/.test(q);
-  const isTransfer = /הוצאה|מעביר|העברה|רשות הרבים|עקירה|הנחה/.test(q);
+  const isTransfer = /מעביר|העברה|רשות הרבים|חוץ לארבע אמות|עקירה|הנחה/.test(q);
   const isHand = /ידו|יד האדם|יד של אדם/.test(q);
 
   // P1: lexical/domain cue activation.
   const seeds = [{ id: "MAKOM", value: 1 }];
-  if (isShabbat) seeds.push({ id: "FOUR_AMOT_PERSON", value: 0.45 });
+  if (isShabbat && !isHand && /ארבע אמות|ד[׳'] אמות/.test(q)) seeds.push({ id: "FOUR_AMOT_PERSON", value: 0.45 });
   if (isPerson) seeds.push({ id: "PERSON_SPACE", value: 0.8 });
   if (isHand) seeds.push({ id: "HAND_AS_PLACE", value: 0.96 });
   if (isPrivateDomain) seeds.push({ id: "RESHUT_HAYACHID", value: 0.8 });
@@ -117,6 +117,9 @@ export function activate(query, { threshold = 0.30, decay = 0.72, maxDepth = 3 }
 
   return {
     query: q,
+    unitWarning: isHand && /אמות/.test(q) && !/טפחים/.test(q)
+      ? "נמצא אי-דיוק ביחידה: מקור הדין אומר ארבעה על ארבעה טפחים, לא אמות. אין להמיר את היחידות; יש לנתב לפי דין היד כמקום חשוב."
+      : null,
     processors,
     activated: ranked,
     paths,
