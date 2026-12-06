@@ -1,0 +1,45 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "קימה",
+  "slug": "kimah",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 12",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "שלילת תנוחת גוף ושינוי לפי התקציר",
+  "logic_gates": [
+    "שערים י",
+    "יא",
+    "יב"
+  ],
+  "relations": [
+    {
+      "target": "ישיבה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "עמידה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "נצב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "יצב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "נדרש אימות מול הפרק.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
