@@ -1,0 +1,572 @@
+{
+  "schema": "semantic180-neural-processors/v1",
+  "status": "architecture_scaffold_untrained",
+  "count": 48,
+  "execution_model": "One independently parameterized neural processor instance per meduzah node; shared runtime code; CPU execution supported, optional CUDA acceleration.",
+  "important_limit": "No trained weights or labeled training corpus are present. Initializing random weights does not create semantic competence. Training and evaluation are required before claiming understanding.",
+  "common_network": {
+    "type": "node_specific_mlp",
+    "input_features": [
+      "query_embedding",
+      "source_context_embedding",
+      "logic_gate_features",
+      "relation_context_features",
+      "boundary_features",
+      "epistemic_state_features"
+    ],
+    "hidden_layers": [
+      128,
+      64
+    ],
+    "activation": "GELU",
+    "output_heads": [
+      "candidate_relation_scores",
+      "context_route_scores",
+      "boundary_violation_score",
+      "evidence_status_scores"
+    ],
+    "optimizer": "AdamW",
+    "training_objective": [
+      "supervised relation prediction",
+      "source-grounded contrastive alignment",
+      "boundary classification",
+      "calibrated uncertainty"
+    ],
+    "training_status": "not_trained"
+  },
+  "routing_processor": {
+    "type": "neural_router",
+    "function": "Selects relevant meduzah processors for a query and combines their outputs without erasing source boundaries.",
+    "training_status": "not_trained"
+  },
+  "processors": [
+    {
+      "id": "tzelem",
+      "term_he": "צלם",
+      "model_id": "meduzah-tzelem-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by צלם node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "demut",
+      "term_he": "דמות",
+      "model_id": "meduzah-demut-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by דמות node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "toar",
+      "term_he": "תאר",
+      "model_id": "meduzah-toar-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by תאר node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "elohim",
+      "term_he": "אלהים",
+      "model_id": "meduzah-elohim-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by אלהים node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "emet",
+      "term_he": "אמת",
+      "model_id": "meduzah-emet-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by אמת node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "sheker",
+      "term_he": "שקר",
+      "model_id": "meduzah-sheker-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by שקר node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "tov",
+      "term_he": "טוב",
+      "model_id": "meduzah-tov-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by טוב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "ra",
+      "term_he": "רע",
+      "model_id": "meduzah-ra-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by רע node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "pikuach",
+      "term_he": "פקוח",
+      "model_id": "meduzah-pikuach-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by פקוח node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "panim",
+      "term_he": "פנים",
+      "model_id": "meduzah-panim-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by פנים node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "tavnit",
+      "term_he": "תבנית",
+      "model_id": "meduzah-tavnit-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by תבנית node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "temunah",
+      "term_he": "תמונה",
+      "model_id": "meduzah-temunah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by תמונה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "raah",
+      "term_he": "ראה",
+      "model_id": "meduzah-raah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by ראה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "hibit",
+      "term_he": "הביט",
+      "model_id": "meduzah-hibit-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by הביט node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "chazah",
+      "term_he": "חזה",
+      "model_id": "meduzah-chazah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by חזה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "ish",
+      "term_he": "איש",
+      "model_id": "meduzah-ish-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by איש node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "isha",
+      "term_he": "אשה",
+      "model_id": "meduzah-isha-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by אשה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "yeled",
+      "term_he": "ילד",
+      "model_id": "meduzah-yeled-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by ילד node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "shet",
+      "term_he": "שת",
+      "model_id": "meduzah-shet-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by שת node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "makom",
+      "term_he": "מקום",
+      "model_id": "meduzah-makom-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by מקום node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "kise",
+      "term_he": "כסא",
+      "model_id": "meduzah-kise-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by כסא node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "yarad",
+      "term_he": "ירד",
+      "model_id": "meduzah-yarad-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by ירד node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "alah",
+      "term_he": "עלה",
+      "model_id": "meduzah-alah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by עלה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "yeshivah",
+      "term_he": "ישיבה",
+      "model_id": "meduzah-yeshivah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by ישיבה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "kimah",
+      "term_he": "קימה",
+      "model_id": "meduzah-kimah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by קימה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "amidah",
+      "term_he": "עמידה",
+      "model_id": "meduzah-amidah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by עמידה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "nitzav",
+      "term_he": "נצב",
+      "model_id": "meduzah-nitzav-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by נצב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "yatzav",
+      "term_he": "יצב",
+      "model_id": "meduzah-yatzav-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by יצב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "tzur",
+      "term_he": "צור",
+      "model_id": "meduzah-tzur-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by צור node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "karov",
+      "term_he": "קרוב",
+      "model_id": "meduzah-karov-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by קרוב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "nagua",
+      "term_he": "נגוע",
+      "model_id": "meduzah-nagua-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by נגוע node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "nagush",
+      "term_he": "נגוש",
+      "model_id": "meduzah-nagush-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by נגוש node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "male",
+      "term_he": "מלא",
+      "model_id": "meduzah-male-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by מלא node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "ram",
+      "term_he": "רם",
+      "model_id": "meduzah-ram-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by רם node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "nasa",
+      "term_he": "נשא",
+      "model_id": "meduzah-nasa-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by נשא node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "avar",
+      "term_he": "עבור",
+      "model_id": "meduzah-avar-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by עבור node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "ba",
+      "term_he": "בא",
+      "model_id": "meduzah-ba-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by בא node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "yetziyah",
+      "term_he": "יציאה",
+      "model_id": "meduzah-yetziyah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by יציאה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "shiva",
+      "term_he": "שיבה",
+      "model_id": "meduzah-shiva-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by שיבה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "halikhah",
+      "term_he": "הליכה",
+      "model_id": "meduzah-halikhah-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by הליכה node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "shakhon",
+      "term_he": "שכון",
+      "model_id": "meduzah-shakhon-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by שכון node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "regel",
+      "term_he": "רגל",
+      "model_id": "meduzah-regel-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by רגל node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "livnat-hasapir",
+      "term_he": "לבנת הספיר",
+      "model_id": "meduzah-livnat-hasapir-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by לבנת הספיר node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "etzev",
+      "term_he": "עצב",
+      "model_id": "meduzah-etzev-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by עצב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "akhol",
+      "term_he": "אכול",
+      "model_id": "meduzah-akhol-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by אכול node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "mayim",
+      "term_he": "מים",
+      "model_id": "meduzah-mayim-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by מים node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "raav",
+      "term_he": "רעב",
+      "model_id": "meduzah-raav-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by רעב node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    },
+    {
+      "id": "tzama",
+      "term_he": "צמא",
+      "model_id": "meduzah-tzama-mlp-v1",
+      "parameters": "node-specific; instantiated independently at runtime",
+      "assigned_function": "Process the semantic candidate, source references, logic gates and relations defined by צמא node",
+      "compute_profile": "CPU baseline; optional GPU batching",
+      "weights_status": "not_initialized",
+      "training_status": "not_trained",
+      "evaluation_status": "not_evaluated"
+    }
+  ]
+}
