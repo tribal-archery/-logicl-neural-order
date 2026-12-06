@@ -1,0 +1,97 @@
+{
+  "schema": "semantic180-generated-neural-pattern/v1",
+  "pattern_id": "makom-moreh-nevukhim-I-8-001",
+  "meduzah_id": "makom",
+  "term_he": "מקום",
+  "source": {
+    "work": "מורה נבוכים",
+    "part": "I",
+    "chapter": 8,
+    "basis": "uploaded source file; transcribed wording"
+  },
+  "task_context": "process source-bounded chapter structure for מקום",
+  "source_ordered_semantic_structure": [
+    {
+      "stage": "base_denotation",
+      "phrase": "זה השם עיקר הנחתו למקום המיוחד ולכולל",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "language_extension",
+      "phrase": "ואחר כך הרחיבו הלשון ושמהו שם למעלת האיש וערכו",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "extension_explanation",
+      "phrase": "ר״ל לשלמותו בעניין אחד",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "usage_form",
+      "phrase": "פלוני במקום פלוני בעניין הפלוני",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "examples",
+      "phrase": "ועדיין מחלוקת במקומה עומדת; ממלא מקום אבותיו בחכמה וביראה; ר״ל במדרגתה",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "divine_usage",
+      "phrase": "ברוך כבוד ה׳ ממקומו",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "divine_explanation",
+      "phrase": "ר״ל כפי מעלתו ועוצם חלקו במציאות",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "all_divine_occurrences",
+      "phrase": "וכן כל זכרון מקום שבא באלוהים אמנם הכוונה בו מדרגת מציאותו יתעלה",
+      "state": "סמנטיקה"
+    },
+    {
+      "stage": "limit",
+      "phrase": "אשר אין ערך לה ולא דומה",
+      "state": "סמנטיקה"
+    }
+  ],
+  "prototype_run": {
+    "processor": "MeduzahNetwork prototype",
+    "processor_version": "meduzah-mlp-v2",
+    "processor_training_status": "not_trained",
+    "initialization_seed": 18008,
+    "input": "synthetic 256-dimensional source-structure stimulus; not query text or query logs",
+    "trace_stages": [
+      "input_projection",
+      "hidden_stage_1",
+      "hidden_stage_2"
+    ],
+    "activation_shape": [
+      3,
+      64
+    ],
+    "compressor": "VectorQuantizedPatternCompressor vq-v1",
+    "codebook_size": 256,
+    "codebook_training_status": "not_trained",
+    "codebook_seed": 18009,
+    "compressed_code_indices": [
+      120,
+      209,
+      189
+    ],
+    "reconstruction_mse": 0.17553972,
+    "status": "execution trace captured; codes are technical identifiers, not learned semantic labels"
+  },
+  "combined_observation": {
+    "state": "פרשנות",
+    "content": "The source-ordered semantic structure is carried as typed transitions rather than flattened into one definition. The configured meduzah supplies the source-bounded concept position; the neural prototype supplies an internal trace and compression path.",
+    "unknown": "No trained semantic capability or generalization is demonstrated by this untrained run."
+  },
+  "anti_drift": [
+    "Do not substitute 'point of intellectual apprehension'; it is not stated in the source passage.",
+    "Do not collapse the base denotation, language extension, and divine usage into one undifferentiated meaning.",
+    "Do not present untrained activation codes as semantic judgments."
+  ]
+}
