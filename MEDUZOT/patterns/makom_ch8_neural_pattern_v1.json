@@ -68,7 +68,7 @@
     "processor_version": "meduzah-mlp-v2",
     "processor_training_status": "not_trained",
     "initialization_seed": 18008,
-    "input": "synthetic 256-dimensional source-structure stimulus; not query text or query logs",
+    "input": "synthetic 256-dimensional structured stimulus encoding all ten source-ordered stages, including the author's instruction about shared names; not query text or query logs",
     "trace_stages": [
       "input_projection",
       "hidden_stage_1",
@@ -84,11 +84,24 @@
     "codebook_seed": 18009,
     "compressed_code_indices": [
       120,
-      209,
-      189
+      157,
+      66
     ],
-    "reconstruction_mse": 0.17553972,
-    "status": "execution trace captured; codes are technical identifiers, not learned semantic labels"
+    "reconstruction_mse": 0.18300508,
+    "status": "execution trace captured; codes are technical identifiers, not learned semantic labels",
+    "source_stage_count": 10,
+    "stage_feature_weights": [
+      1,
+      0.9,
+      0.8,
+      0.7,
+      0.65,
+      0.6,
+      0.55,
+      0.5,
+      0.45,
+      0.4
+    ]
   },
   "combined_observation": {
     "state": "פרשנות",
