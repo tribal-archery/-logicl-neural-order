@@ -2,7 +2,7 @@
 set -euo pipefail
 pkg update -y
 pkg install -y python git
-ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
+ROOT="$(cd "$(dirname "$0")/../.. && pwd)"
 mkdir -p "$ROOT/NEURAL_PATTERN_BRAIN/reports"
 touch "$ROOT/NEURAL_PATTERN_BRAIN/reports/.gitkeep"
 echo "Termux setup complete."
