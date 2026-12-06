@@ -37,4 +37,4 @@ This makes the central layer broader than a semantic-only classifier at the arch
 6. Only after these gates, assess whether this can serve as the system's central coordination layer.
 
 ## Current status
-Architecture file and configuration are added as an untrained scaffold. The existing demo is not yet wired to it; no semantic or general intelligence capability is claimed.
+The demo is now wired to pass all 48 registered meduzot through the slice compiler and Global Cortex. The import path was corrected for execution from the repository root. A local smoke-test harness using the same execution path completed, and four corresponding integration/unit tests passed in that harness. The exact repository checkout and GitHub Actions run have not yet been executed in this environment. Non-semantic subsystem producers remain unimplemented and unconnected. All weights remain random; no semantic or general intelligence capability is claimed.
