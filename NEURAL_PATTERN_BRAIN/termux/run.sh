@@ -1,6 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -euo pipefail
-ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
+ROOT="$(cd "$(dirname "$0")/../.. && pwd)"
 INPUT="${1:-$ROOT/NEURAL_PATTERN_BRAIN/examples/patterns.json}"
 ORGANIZER="$ROOT/NEURAL_PATTERN_BRAIN/organizer/organize_patterns.py"
 OUTDIR="$ROOT/NEURAL_PATTERN_BRAIN/reports"
