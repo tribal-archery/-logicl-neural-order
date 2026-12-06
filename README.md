@@ -28,12 +28,24 @@ The M100+ registry is a scaling target for logical machines. It does **not** mea
 ## Repository map
 
 - `NEURAL_ORCHESTRATION/` — executable orchestration kernel, schemas, registry, tests, and architecture.
+- `SEMANTIC_MEDUSA/` — source-grounded, layered semantic knowledge representation; first prototype: מקום.
 - `AGENTS.md` — agent execution contract.
 - `.github/copilot-instructions.md` — repository operating contract.
 - `.github/agents/` — specialized agent profiles.
 - `ORGANIZATION_INDEX.md` — organization-level architecture index.
 - `INVESTOR_BRIEF_V1.md` — research/funding positioning and internal valuation scenarios.
 - `CONTACT_AND_COLLABORATION.md` — public route for technical, research, and partnership inquiries.
+
+## Semantic Medusa prototype
+
+The first medusa prototype is maintained separately from the neural orchestration kernel:
+
+- [Semantic Medusa README](SEMANTIC_MEDUSA/README.md)
+- [Prototype status and verification boundaries](SEMANTIC_MEDUSA/PROTOTYPE_STATUS.md)
+- [Machine-readable record for מקום](SEMANTIC_MEDUSA/data/makom.v0.1.json)
+- [Medusa JSON Schema](SEMANTIC_MEDUSA/schema/medusa.schema.json)
+
+A semantic medusa is a source-grounded knowledge representation, not a neural network. It may later supply structured input to computational systems, but its meanings and source boundaries remain independently governed.
 
 ## Design principles
 
