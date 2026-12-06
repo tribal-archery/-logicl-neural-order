@@ -1,0 +1,40 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "שת",
+  "slug": "shet",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 7",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "עוגן הפסוק 'בדמותו כצלמו' לפי התקציר",
+  "logic_gates": [
+    "שערים ז",
+    "ח",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "ילד",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "צלם",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "דמות",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "הפסוק הוא עוגן; יש לאמת את ההסבר מול המקור.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
