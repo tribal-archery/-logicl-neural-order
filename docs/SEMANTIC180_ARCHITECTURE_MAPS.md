@@ -2,6 +2,8 @@
 
 These maps describe a proposed organization. They are hypotheses for implementation, not evidence that the architecture is already operational. The December 2026 Strategic Position Paper Version 1.1 governs the layer relationships below.
 
+**Place medusa:** [Source-bounded Place specification and halakhic test case](PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md). This chapter-level medusa is kept separate from the deep-language medusot; relations between them are typed and source-anchored.
+
 ## Map A — Non-separable core and emergent layers
 
 The three core functions are not independent engines. The constellation metaphor may help visualize functional distinctions, but the architecture treats them as one non-separable unity.
