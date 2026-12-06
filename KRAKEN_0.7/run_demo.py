@@ -92,7 +92,7 @@ def main():
         "interpretation": (
             "All 48 registered meduzot passed through the slice compiler, an "
             "explicit synthetic-only parameter profile, and the shared global cortex. "
-            "shared global cortex. Synthetic inputs and random weights verify "
+            "Synthetic inputs and random weights verify "
             "tensor flow only. Logic, analytics, memory, planning, perception, "
             "and language producers are not connected yet. Neural outputs do "
             "not override source-boundary validation."
