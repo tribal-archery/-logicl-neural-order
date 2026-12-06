@@ -1,0 +1,43 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "צלם",
+  "slug": "tzelem",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 1",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "צלם; השגה שכלית לפי התקציר שסופק",
+  "logic_gates": [
+    "שערים ז",
+    "ח",
+    "י",
+    "יא",
+    "יב",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "דמות",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "תמונה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "פרקי א–ז",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "יש להיצמד לניסוח המקור בפרק א׳; התקציר אינו תחליף לציטוט מלא.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
