@@ -103,7 +103,9 @@ This repository also tracks a proposed source-bounded semantic and epistemic arc
 
 - [Semantic 180 strategic proposal](docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md)
 - [Semantic 180 architecture maps](docs/SEMANTIC180_ARCHITECTURE_MAPS.md)
-- [Public Wix demonstration](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
+- [Strategic Position Paper — The Semantic Layer v1.1](docs/SEMANTIC_LAYER_STRATEGIC_POSITION_V1_1.md)
+- [Public Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
+- [Strategic architecture page](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com/strategic-layer.html)
 
 The proposal is a research hypothesis, not a claim of demonstrated AGI or an endorsement by the State of Israel, the United Nations, or any company. Parameter-scale figures discussed as possibilities remain unvalidated until specified and measured. The first gate is a reproducible one-term prototype with source references, typed relations and independent evaluation.
 
