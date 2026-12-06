@@ -1,0 +1,35 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "פקוח",
+  "slug": "pikuach",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 2",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "התחדשות ידיעה לפי התקציר",
+  "logic_gates": [
+    "שערים ח",
+    "יב",
+    "יד"
+  ],
+  "relations": [
+    {
+      "target": "פנים",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "השגה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "נדרש עוגן טקסטואלי מדויק.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
