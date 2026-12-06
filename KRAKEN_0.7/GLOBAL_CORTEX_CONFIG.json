@@ -64,5 +64,6 @@
   ],
   "training_status": "not_trained",
   "weights_status": "random_initialization_only",
-  "integration_status": "new module; existing KRAKEN_0.7/run_demo.py is not yet wired to this module"
+  "integration_status": "wired_to_run_demo; repository checkout execution not yet verified",
+  "runtime_verification": "A local runtime-equivalent tensor-flow smoke test passed for 48 meduzah slices and optional subsystem tokens; run_demo.py and repository unittest suite still require execution in a repository checkout."
 }
