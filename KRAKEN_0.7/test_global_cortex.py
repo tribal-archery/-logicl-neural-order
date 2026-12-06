@@ -5,7 +5,9 @@ from pathlib import Path
 import torch
 
 ROOT = Path(__file__).resolve().parents[1]
+KRAKEN_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(KRAKEN_DIR))
 
 from MEDUZOT.engine.meduzah_processor import MeduzahProcessorRegistry
 from assembly import EpistemicSliceCompiler
