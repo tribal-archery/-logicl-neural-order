@@ -46,17 +46,17 @@ def assess_claim(
 
     None means the relevant check is unavailable, not negative evidence.
     """
-    if boundary_violation is True or source_match is False:
-        return ClaimAssessment(
-            claim_id, "falsehood", "FAIL",
-            "Claim contradicts the source or crosses its declared boundary.",
-            source_ref, boundary_ref,
-        )
-
     if not source_ref or not boundary_ref or source_match is None or boundary_violation is None:
         return ClaimAssessment(
             claim_id, None, "LOCK",
             "Required source or boundary evidence is missing or unresolved.",
+            source_ref, boundary_ref,
+        )
+
+    if boundary_violation is True or source_match is False:
+        return ClaimAssessment(
+            claim_id, "falsehood", "FAIL",
+            "Claim contradicts the source or crosses its declared boundary.",
             source_ref, boundary_ref,
         )
 
