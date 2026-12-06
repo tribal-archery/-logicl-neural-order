@@ -58,3 +58,8 @@ The demo generates synthetic cut-vectors and labels from an explicit toy rule, t
 6. Measure macro-F1, calibration, sensitivity to conflict/missing evidence, repeatability, latency, memory and provenance completeness.
 
 Synthetic results must never be reported as semantic performance.
+
+
+## Two-part epistemic architecture
+
+The architecture separates the **Fixed Epistemic Layer (FEK)** from the **Renewing Epistemic Layer (REL)**. The FEK is pinned and immutable during a run; the REL observes runtime events and evaluates them under that fixed version. Runtime discoveries can propose a future FEK revision but cannot rewrite the active rules. See [`TWO_PART_EPISTEMIC_ARCHITECTURE.md`](TWO_PART_EPISTEMIC_ARCHITECTURE.md) for the execution order, interfaces, bootstrap boundary and acceptance tests. This is an architecture specification; live subscription to the orchestrator is not yet implemented.
