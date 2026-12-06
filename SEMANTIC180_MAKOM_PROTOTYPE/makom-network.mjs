@@ -23,7 +23,7 @@ export const edges = [
   { from: "RESHUT_HAYACHID", to: "FOUR_TEFACHIM", weight: 0.99, relation: "minimum-area-criterion" },
   { from: "MAKOM", to: "FOUR_AMOT_TRANSFER", weight: 0.88, relation: "transfer-measure" },
   { from: "FOUR_AMOT_TRANSFER", to: "AKIRAH_HANACHAH", weight: 0.62, relation: "melacha-context" },
-  { from: "FOUR_AMOT_PERSON", to: "PERSON_DOMAIN_HYPOTHESIS", weight: 0.55, relation: "interpretive-proposal" },
+  { from: "FOUR_AMOT_PERSON", to: "PERSON_DOMAIN_HYPOTHESIS", weight: 0.80, relation: "interpretive-proposal" },
   { from: "FOUR_AMOT_TRANSFER", to: "INDEPENDENT_MEASURE_HYPOTHESIS", weight: 0.55, relation: "interpretive-proposal" }
 ];
 
