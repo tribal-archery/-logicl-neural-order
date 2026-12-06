@@ -1,54 +1,64 @@
-# KRAKEN 0.7 — Epistemic Layer Prototype
+# KRAKEN 0.7 — Global Integration Prototype
 
-Status: experimental assembly / synthetic demo. This is not a trained epistemic model.
+Status: wired synthetic smoke-test path; untrained architecture scaffold.
 
-## Design intent
-Kraken 0.7 is a small epistemic layer assembled from selected *slices* of existing meduzah processors, not a full-stack aggregation.
+## Current execution path
 
-For each selected meduzah, the compiler extracts:
-- a compact relation signature (8 pooled values);
-- a compact route signature (6 pooled values);
-- boundary signal (1 value);
-- evidence-state signature (4 values).
+The demo now runs every registered meduzah (48) through the existing processor registry, compiles one 19-value slice per node, and passes the complete tensor to the shared Global Cortex.
 
-That produces a 19-value slice per meduzah. The demo uses three meduzot (57 input values) and a dedicated Super-Meduzah neural network. The super-network has its own parameters and outputs a compact epistemic state vector.
-
-## Important limits
-- Existing meduzah MLPs are randomly initialized unless trained elsewhere. Their outputs are synthetic activations, not semantic judgments.
-- Demo input features are deterministic synthetic tensors.
-- The Super-Meduzah is also randomly initialized. Its outputs demonstrate tensor flow and integration only; they do not establish knowledge, truth, understanding, or epistemic competence.
-- No training is performed by the demo. Training requires source-grounded examples and labels.
+```text
+48 independent Meduzah MLPs
+        │
+        ▼
+19-value slice compiler per node
+        │
+        ▼
+Tensor [batch, 48, 19] — 912 values per sample
+        │
+        ▼
+KrakenGlobalCortex
+  • node identity embeddings
+  • shared 2-layer Transformer encoder
+  • one global aggregation token
+        │
+        ├── claim-state logits: 3 outputs
+        ├── knowledge-status logits: 2 outputs (separate axis)
+        ├── routing scores: one per node / stream
+        └── integration-health diagnostic
+```
 
 ## Run
+
 From repository root:
-```bash
-pip install -r KRAKEN_0.7/requirements.txt
-python -m KRAKEN_0.7.run_demo
-```
 
-## Architecture
-```mermaid
-flowchart TD
-  A[Selected Meduzah A] --> C[Slice compiler: 19 values]
-  B[Selected Meduzah B] --> D[Slice compiler: 19 values]
-  E[Selected Meduzah C] --> F[Slice compiler: 19 values]
-  C --> G[57-value compiled tensor]
-  D --> G
-  F --> G
-  G --> H[Super-Meduzah neural network]
-  H --> I[Epistemic state vector]
-  I --> J[Trace + diagnostics]
-```
-
-The compiler preserves the selected outputs separately before concatenation, so each contribution remains inspectable. Later versions should add source IDs, layer IDs, masks, and learned calibration without erasing provenance.
-
-## Neural Bridge (added)
-The demo now compiles selected 19-value slices from three meduzot into a tensor shaped `[1, 3, 19]`. A small shared NeuralBridge encodes each slice, computes cross-meduzah messages, learns softmax connection weights, and emits a 16-value bridge vector. The Super-Meduzah receives this vector and produces the prototype epistemic outputs.
-
-Run from repository root:
 ```bash
 pip install -r KRAKEN_0.7/requirements.txt
 python KRAKEN_0.7/run_demo.py
+python -m unittest discover -s KRAKEN_0.7 -p "test_*.py"
 ```
 
-All weights remain randomly initialized. Connection weights are therefore numerical outputs of an untrained network, not meaningful importance scores. The demo proves only that the proposed tensor path executes when run in a compatible PyTorch environment; it does not demonstrate semantic understanding or epistemic competence.
+The demo writes `KRAKEN_0.7/demo_output.json`.
+
+## Cross-system boundary
+
+The Global Cortex accepts typed 32-dimensional streams for:
+- logic
+- analytics
+- memory
+- planning
+- perception
+- language
+- epistemic processing
+
+These are currently interface points only. Their producing systems are not implemented or connected in this repository path. The current demo therefore integrates all 48 registered meduzot, not the complete AI stack.
+
+## Interpretation and source boundary
+
+- All per-meduzah and Global Cortex weights are randomly initialized.
+- Inputs are synthetic feature vectors.
+- The demo verifies shape, execution flow, and finite numerical outputs only.
+- The three claim-state outputs correspond to סמנטיקה / פרשנות / שקר.
+- ידיעה / אי־ידיעה is a separate two-value axis, not a fourth judgment state.
+- `integration_health` is an uncalibrated diagnostic, not confidence or truth.
+- Neural outputs never override deterministic source-boundary validation.
+- No semantic competence, understanding, truth detection, or epistemic competence is established until source-grounded training, held-out evaluation, and calibration are completed.
