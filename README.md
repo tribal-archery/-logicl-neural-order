@@ -106,3 +106,13 @@ This repository also tracks a proposed source-bounded semantic and epistemic arc
 - [Public Wix demonstration](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
 
 The proposal is a research hypothesis, not a claim of demonstrated AGI or an endorsement by the State of Israel, the United Nations, or any company. Parameter-scale figures discussed as possibilities remain unvalidated until specified and measured. The first gate is a reproducible one-term prototype with source references, typed relations and independent evaluation.
+
+
+## Semantic 180 — 300-page Architecture Atlas
+
+The expanded atlas contains 30 technical modules and 300 linked research-page units covering source boundaries, the 14 gates of Mילות ההיגיון, analytic/logical/analogical/semantic constellations, cognitive medusa internals, weights and routing, the epistemic super-constellation, cognitive autonomy, public governance, evaluation and the research path toward AGI.
+
+- [Open the 300-page atlas index](docs/SEMANTIC180_300_PAGE_ATLAS.md)
+- [Explore the published Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
+
+All trillion-scale parameter counts remain hypothetical until total/active parameters, training, routing, hardware, communication and benchmark results are specified and measured.
