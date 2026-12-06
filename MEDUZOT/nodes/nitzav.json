@@ -1,0 +1,45 @@
+{
+  "schema": "semantic180-meduzah-node/v1",
+  "term_he": "נצב",
+  "slug": "nitzav",
+  "source": {
+    "work": "מורה נבוכים",
+    "locator": "Part I, ch. 15; ch. 26",
+    "source_text_status": "ממתין לאימות מילה-במילה מול המהדורה/הקובץ המקורי"
+  },
+  "semantic_candidate": "שלילת תנוחת גוף/איחוד פסוקי חורב לפי התקציר",
+  "logic_gates": [
+    "שערים י",
+    "יב",
+    "יג"
+  ],
+  "relations": [
+    {
+      "target": "יצב",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "עמידה",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "מקום",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    },
+    {
+      "target": "צור",
+      "relation_type": "candidate_relation",
+      "status": "requires_source_validation"
+    }
+  ],
+  "boundaries": [],
+  "epistemic_state": "פרשנות — תיאור ראשוני שנגזר מהתקציר שסיפק המשתמש; אינו ציטוט או אימות עצמאי של המקור",
+  "validation_note": "נדרש אימות מדויק של הפסוקים והקשרים.",
+  "activation": {
+    "enabled": false,
+    "reason": "Node data scaffold only; no neural inference engine is implemented by this file."
+  }
+}
