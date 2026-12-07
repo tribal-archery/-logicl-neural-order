@@ -1,0 +1,27 @@
+flowchart TD
+  FEK["FEK vN — pinned per run"]
+  REL["REL — runtime evidence state"]
+  EV["Event envelope / append-only audit"]
+  SRC["source_refs + boundary_refs"]
+  GUARD["Deterministic claim guard"]
+  GATE["PASS / FAIL / LOCK"]
+  MED["MEDUZOT processors — random/untrained"]
+  CUT["Kraken 0.7 cut compiler"]
+  SUPER["Super-Meduzah — synthetic auxiliary signal"]
+  CONV["Convolution lineage — variable fan-in/depth"]
+  ORCH["NEURAL_ORCHESTRATION/orchestrator.py"]
+  UNKNOWN["UNKNOWN: live REL subscription/interface"]
+  CAND["CANDIDATE: end-to-end event wiring"]
+
+  FEK --> REL
+  REL --> EV
+  SRC --> GUARD
+  FEK --> GUARD
+  GUARD --> GATE
+  MED --> CUT
+  CUT --> SUPER
+  SUPER --> EV
+  CONV --> EV
+  ORCH --> UNKNOWN
+  UNKNOWN -.-> CAND
+  REL -.-> CAND
