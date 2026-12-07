@@ -1,0 +1,15 @@
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED"]
+  FND["docs/atlas/01-foundation.md — VERIFIED"]
+  REG["docs/atlas/02-source-registry.md — VERIFIED"]
+  MAK["docs/atlas/22-case-makom.md — VERIFIED"]
+  PLACE["docs/PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md — VERIFIED as working specification"]
+  GUIDE["Moreh Nevukhim I:8 primary passage — UNKNOWN / not inspected"]
+  LOGIC["Words of Logic Gate XIII primary passage — UNKNOWN / not inspected"]
+  ATLAS -->|indexes modules 01, 02, 22| FND
+  ATLAS --> REG
+  ATLAS --> MAK
+  MAK -->|topic-specific research unit| PLACE
+  PLACE -. "CANDIDATE analytical cross-reference; primary passage not verified" .-> GUIDE
+  PLACE -. "CANDIDATE tool-domain cross-reference; primary passage not verified" .-> LOGIC
+  WIX["Five supplied Wix URLs — UNKNOWN content/page trees"]
