@@ -1,0 +1,33 @@
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED: 30 modules × 10 planned slots"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — VERIFIED: proposal / not runtime proof"]
+  FND["docs/atlas/01-foundation.md — VERIFIED as repository artifact"]
+  REG["docs/atlas/02-source-registry.md — VERIFIED as repository artifact"]
+  MAK["docs/atlas/22-case-makom.md — VERIFIED as repository artifact"]
+  PLACE["docs/PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md — VERIFIED as working specification"]
+  CH14["MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md — VERIFIED: 14 IDs reserved; labels/boundaries pending"]
+  U175["MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv — VERIFIED: 175 rows; source fields empty"]
+  NMED["MEDUZOT/NEURAL_MEDUSA_NETWORK_SPEC_V1.md — VERIFIED: engineering scaffold; source payloads pending"]
+  GUIDE["Moreh Nevukhim I:8 primary passage — UNKNOWN"]
+  LOGIC["Words of Logic Gate XIII primary passage — UNKNOWN"]
+  WIXLIST["Wix account inventory — VERIFIED: 70 records returned; no exact five-name match"]
+  PORTAL["Portal URL — UNKNOWN: site identity/page tree"]
+  ARCH["Architecture URL — UNKNOWN: site identity/page tree"]
+  COG["Cognitive URL — UNKNOWN: site identity/page tree"]
+  DEEP["Deep URL — UNKNOWN: site identity/page tree"]
+  MAKOM["Makom URL — UNKNOWN: site identity/page tree"]
+  ATLAS --> FND
+  ATLAS --> REG
+  ATLAS --> MAK
+  MAPS --> PLACE
+  MAK --> PLACE
+  PLACE -. "CANDIDATE cross-reference; primary text not checked" .-> GUIDE
+  PLACE -. "CANDIDATE cross-reference; primary text not checked" .-> LOGIC
+  ATLAS -. "planned index only; not 300 completed studies" .-> U175
+  CH14 -. "chapter assignment pending authoritative map" .-> U175
+  NMED -. "engineering target; not trained network evidence" .-> U175
+  WIXLIST -. "no URL-to-site-ID match established" .-> PORTAL
+  WIXLIST -. "no URL-to-site-ID match established" .-> ARCH
+  WIXLIST -. "no URL-to-site-ID match established" .-> COG
+  WIXLIST -. "no URL-to-site-ID match established" .-> DEEP
+  WIXLIST -. "no URL-to-site-ID match established" .-> MAKOM
