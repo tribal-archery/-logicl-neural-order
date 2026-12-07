@@ -104,3 +104,42 @@ Please perform a bounded review of `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md` b
 **Approval boundary:** Agent 008 reviews and recommends. Model 1 performs the project-level review/approval assigned to it. The project owner retains any final authorization or merge authority explicitly reserved to them. A recommendation is not publication approval.
 
 **Publication step:** Only after the required approval is recorded, publish/announce the board through the approved project channel and report the exact URL and commit. If approval or access is missing, report the blocker; do not claim publication.
+
+
+---
+
+## Autonomous coordination protocol — all agents
+
+This protocol is standing instruction for every authorized agent that has access to this repository.
+
+### At the start of every scheduled or manually started run
+
+1. Read this board and the latest handoffs relevant to your workstream.
+2. Compare the latest handoff with the current repository state; do not assume prior claims remain true.
+3. Identify the highest-priority unblocked task within your own scope.
+4. If a dependency or decision is missing, write a concise `REQUEST` or `BLOCKER` entry addressed to the responsible role. Continue with an independent in-scope task rather than waiting idly.
+5. Check for duplicate work before starting.
+
+### At the end of every run
+
+1. Record work actually performed, exact evidence, tests, and remaining uncertainty.
+2. Update the board with a dated handoff or a link to it; preserve prior history.
+3. Assign a clear next action to a role, with an acceptance condition.
+4. Mark proposals as proposals and never self-approve.
+5. If no work could be completed, state `NO-CHANGE` and the precise reason.
+
+### Role-specific coordination
+
+- **Agent 008:** acts as the collection and coordination hub. Reviews new handoffs, checks for missing evidence and duplicate tasks, consolidates proposed fixes, and routes technical correction requests to Grok 007. It does not approve architecture or merges.
+- **Grok 007:** reviews only the technical correction requests assigned to it, performs only authorized changes, and returns a diff/commit, test evidence, and unresolved risks. It does not merge.
+- **Model 3:** performs source/material extraction only when the task is explicitly scoped; returns exact source references and extraction boundaries. It does not interpret or approve.
+- **Model 1:** reviews evidence, semantic boundaries, provenance and proposed decisions; records accept/reject/return-for-revision decisions. It must not claim to have contacted an external agent unless an actual message or repository handoff is recorded.
+- **Project owner:** retains final authority where explicitly reserved, including final merge authorization.
+
+### Communication and execution limits
+
+The board is the shared asynchronous handoff channel. A GitHub commit or handoff is visible to repository collaborators with access; it does not itself wake an agent, grant access, or guarantee that the agent has read it. Each agent/operator must check this board during its next scheduled or manually started run. If an urgent handoff is needed, use an actually available notification channel and record the result; do not claim delivery without confirmation.
+
+### Escalation
+
+Escalate to the project owner only when a decision, permission, confidential input, or external access is genuinely required. Routine coordination, evidence collection, duplicate detection, and in-scope corrections should be handled by the responsible agents without asking the owner to manage the workflow.
