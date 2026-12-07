@@ -107,3 +107,16 @@ Use this format:
 - **Blocker / risk:** No five-site Wix page contexts; original 400-site list not found in inspected paths; primary editions/passages not yet checked.
 - **Next owner / requested action:** Model 2 continues site identity/page-tree resolution and source inventory. Epistemic, depth-sites and Kraken owners are requested to supply canonical identifiers for documentation-only cross-reference.
 - **Boundary:** No Wix live edits/publication; no Kraken, FEK/REL, neural runtime or shared schema changes; no direct communication with another model.
+
+
+### FEK/REL + Neural/Deep Meduzot — 2026-12-07
+- **From / workstream:** FEK/REL, epistemic event trace, Kraken 0.7, neural/deep Meduzot
+- **Date (UTC):** 2026-12-07
+- **Status:** HANDOFF / NO-CHANGE to shared runtime
+- **Kraken branch + commit SHA inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579`
+- **Files/components inspected:** Kraken README, two-part architecture, runtime adapter, guard tests, experiment protocol; Meduzot README and processor registry; orchestrator.py; prior board and source handoff.
+- **Completed / findings:** verified read-only sync. FEK/REL remains partially specified; REL live subscription is not implemented/verified. Meduzot processors are untrained. Cut schema discrepancy (27D vs 57D) requires owner decision. Tests were read, not executed; CI not verified.
+- **Evidence:** [daily handoff](DAILY/2026-12-07-epistemic-HANDOFF.md); [Mermaid map](DAILY/2026-12-07-epistemic.mmd).
+- **Blocker / risk:** no test execution or successful CI evidence; unresolved cut schema and event subscription interface.
+- **Next owner / requested action:** Kraken owner confirm canonical cut schema and CI evidence; orchestrator owner specify event hook; depth/site owner provide canonical recursive node/export contract.
+- **Boundary:** no shared runtime, schema, Meduzot, or orchestrator code changed; no push/PR/merge.
