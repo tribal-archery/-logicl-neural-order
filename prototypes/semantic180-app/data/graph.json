@@ -1,0 +1,72 @@
+{
+  "status": "illustrative-demo-only",
+  "notice": "All records below are synthetic UI demonstration records, not source-verified Semantic 180 corpus entries.",
+  "layers": [
+    "PRIMARY",
+    "SECONDARY"
+  ],
+  "nodes": [
+    {
+      "id": "demo-term-001",
+      "type": "term",
+      "label": "מונח לדוגמה",
+      "layer": "PRIMARY",
+      "chapterId": "demo-chapter-01",
+      "sourceId": "demo-source-01",
+      "description": "רשומת הדגמה בלבד. יש להחליף בנתון שיובא מהאתר הקיים.",
+      "status": "demo"
+    },
+    {
+      "id": "demo-term-002",
+      "type": "term",
+      "label": "מונח קשור לדוגמה",
+      "layer": "PRIMARY",
+      "chapterId": "demo-chapter-01",
+      "sourceId": "demo-source-01",
+      "description": "צומת הדגמה נוסף.",
+      "status": "demo"
+    },
+    {
+      "id": "demo-concept-003",
+      "type": "concept",
+      "label": "קישור חוצה־פרקים",
+      "layer": "SECONDARY",
+      "chapterId": null,
+      "sourceId": null,
+      "description": "קשר המחשה משני; אינו מיוחס למקור.",
+      "status": "hypothesis"
+    }
+  ],
+  "edges": [
+    {
+      "id": "demo-rel-001",
+      "from": "demo-term-001",
+      "to": "demo-term-002",
+      "type": "source_relation",
+      "layer": "PRIMARY",
+      "label": "יחס בדוגמה",
+      "evidence": "demo-source-01",
+      "status": "demo"
+    },
+    {
+      "id": "demo-rel-002",
+      "from": "demo-term-001",
+      "to": "demo-concept-003",
+      "type": "cross_chapter_link",
+      "layer": "SECONDARY",
+      "label": "קישור משוער",
+      "evidence": null,
+      "status": "hypothesis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "demo-source-01",
+      "title": "מקור להמחשה בלבד",
+      "kind": "placeholder",
+      "locator": "לא הוזן מראה מקום",
+      "status": "demo"
+    }
+  ],
+  "medusot": []
+}
