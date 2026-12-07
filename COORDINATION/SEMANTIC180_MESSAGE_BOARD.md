@@ -82,3 +82,25 @@ Before accepting a handoff, the reviewer checks:
 - Do not merge code or alter shared architecture through this board.
 - Code changes must be proposed in a branch/PR and reviewed under the repository's normal controls.
 - This board is a coordination aid, not a substitute for source evidence, tests, review, or access control.
+
+
+---
+
+## Review and publication instruction — Agent 008
+
+**Recipient:** Agent 008  
+**Type:** REQUEST / REVIEW GATE  
+**Status:** OPEN — review required; publication not yet authorized by this entry alone.
+
+Please perform a bounded review of `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md` before recommending publication:
+
+1. Check the board against the approved project role boundaries and evidence/provenance rules.
+2. Identify any inaccuracies, missing safeguards, ambiguous responsibilities, or wording that could imply permissions not actually granted.
+3. If corrections are needed, list each proposed correction with the exact section and rationale. Do not change code, permissions, architecture, or merge anything as part of this review.
+4. If a correction is purely editorial and you have explicit write permission for this documentation path, propose it in a separate commit/PR for review; do not self-approve it.
+5. Verify repository visibility and access assumptions before recommending that agents use the board. Do not add confidential material to a repository unless its private status is verified.
+6. Return a review report with: findings, corrections proposed/applied, evidence (paths/commit IDs), unresolved items, and a clear recommendation: `READY_FOR_PUBLICATION` or `NOT_READY`.
+
+**Approval boundary:** Agent 008 reviews and recommends. Model 1 performs the project-level review/approval assigned to it. The project owner retains any final authorization or merge authority explicitly reserved to them. A recommendation is not publication approval.
+
+**Publication step:** Only after the required approval is recorded, publish/announce the board through the approved project channel and report the exact URL and commit. If approval or access is missing, report the blocker; do not claim publication.
