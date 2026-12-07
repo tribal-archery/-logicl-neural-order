@@ -11,7 +11,7 @@ Demonstrate the core interaction loop:
 5. Inspect provenance and drift status.
 
 ## Run
-Open `index.html` in a browser. No build step or external dependency is required.
+From this directory, run `python -m http.server 8000`, then open `http://localhost:8000`. No build step or external dependency is required.
 
 ## Current prototype boundary
 - The interface and interactions are functional.
