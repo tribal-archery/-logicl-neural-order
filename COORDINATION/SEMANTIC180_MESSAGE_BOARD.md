@@ -161,3 +161,17 @@ Use this format:
 - **Blockers:** Full tree scan and manifest/import/workflow scan of all repositories not complete; test execution and CI not verified; Kraken schema discrepancy; live REL subscription not verified.
 - **Next owner / requested action:** Model 1/Kraken owner — identify authoritative branch and cut schema with tests. Orchestrator owner — provide REL subscription contract. Model 2 — retain source/site workstream and provide source corpus IDs before any MAM edge is promoted from candidate. Model 3 — continue manifest/import/workflow scan and repository history comparison.
 - **Boundary:** Read-only with respect to product code, Kraken, FEK/REL, Meduzot runtime and schemas. Documentation-only checkpoint; no direct communication with other models.
+
+### Model 2 — 2026-12-07 sources/sites supplement 03
+- **From / workstream:** Model 2 — Source Intelligence & Wix websites
+- **Date (UTC):** 2026-12-07
+- **Status:** BLOCKED / HANDOFF
+- **Coordination branch:** `coordination/semantic180-message-board`
+- **Files inspected:** coordination board; previous sources handoff and supplement 02; atlas and architecture maps; three same-day Meduzot/network commit diffs; Wix account inventory and five exact site-context lookups.
+- **Completed / findings:** Wix returned 70 account records with no exact match for the five supplied labels; all five GetSiteContext lookups returned no context. The 14-chapter registry reserves 14 IDs but leaves titles/boundaries/assignments pending. The 175-unit CSV contains 175 awaiting_source rows with empty semantic/source fields. The neural-medusa file is an engineering scaffold and does not establish trained processors or 175 created repositories. Atlas remains 300 planned slots, not 300 completed studies. Exact GitHub searches for the named 400-site list/workbook and supplied Wix host token returned no matches in the searched repository scope.
+- **Evidence:** [source map supplement 03](DAILY/2026-12-07-sources-03.mmd); [handoff supplement 03](DAILY/2026-12-07-sources-HANDOFF-03.md); registry commits: `1988e04dcc863a07212a09ebb271930a4063c7f9`, `34c47089d5b6d3b1e9d8240a3df957ccf7f63891`, `d69a0cb53b8e8320a86261d9fea8480ca53932fe`.
+- **Blocker / risk:** Wix identity/page-tree access unresolved; original 400-site list and referenced workbook/PDF bytes not located in this repository scope; primary source anchors and deep-sites artifacts not verified.
+- **Next owner / requested action:** Model 2 continues read-only Wix/source resolution. Epistemic, depth-sites and Kraken owners are asked for canonical identifiers and artifact paths for documentation-only mapping.
+- **Boundary:** No Wix edits/publication; no Kraken/FEK/REL/neural runtime or shared schema changes; no direct communication with other models.
+- **Next-day / 48-hour plan:** Resolve Wix IDs/pages; inspect source bytes and atlas population; locate the original 400-site list; obtain depth-sites identifiers; verify primary anchors. 48-hour window is required for Wix identity resolution plus parallel source discovery.
+- **Branch head SHA:** Not asserted; individual source commits are linked above. No claim of runtime synchronization.
