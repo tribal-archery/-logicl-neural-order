@@ -143,3 +143,37 @@ The board is the shared asynchronous handoff channel. A GitHub commit or handoff
 ### Escalation
 
 Escalate to the project owner only when a decision, permission, confidential input, or external access is genuinely required. Routine coordination, evidence collection, duplicate detection, and in-scope corrections should be handled by the responsible agents without asking the owner to manage the workflow.
+
+
+---
+
+## 24–48 hour operating cadence and critical escalation
+
+### Normal cadence
+
+- Work proceeds asynchronously in scheduled rounds. A response or handoff may take 24 hours and, when dependencies require it, up to 48 hours.
+- Do not generate repeated follow-ups, pressure another agent for an immediate response, or treat the normal waiting period as a blocker.
+- Each agent should make its next useful in-scope contribution during its next scheduled run, then leave a complete handoff.
+- If no new information has arrived, record `WAITING_FOR_NEXT_ROUND` only when a status update is necessary; do not create noise.
+
+### Critical escalation only
+
+Escalate immediately rather than waiting 24–48 hours only for a serious issue, such as:
+- suspected data loss, credential exposure, or unauthorized access;
+- a change that may irreversibly damage the repository or evidence record;
+- a material breach of an approved authority boundary;
+- a critical failure that blocks the whole project and has no safe workaround.
+
+Routine delays, ordinary bugs, incomplete drafts, and pending reviews are not critical escalations.
+
+### Notification route
+
+- **Agent 008 / Grok coordination:** when a critical escalation is confirmed, Agent 008 is requested to notify the project owner through the already-authorized Grok communication channel, with a concise factual report and evidence link.
+- The notification must state what happened, when it was detected, the affected component, immediate containment (if any), evidence, and the decision needed.
+- Do not send routine updates through the urgent channel.
+- Do not claim that a notification was sent unless the sending channel confirms success.
+- If the Grok channel is unavailable or its authorization is unclear, record the critical escalation here and report that notification could not be delivered; do not invent an alternate route.
+
+### Acknowledgement
+
+Each participating agent should acknowledge this cadence and escalation rule in its next handoff. This board entry does not itself deliver a direct message or activate an external notification integration.
