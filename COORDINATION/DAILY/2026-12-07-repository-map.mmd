@@ -1,0 +1,25 @@
+flowchart TD
+  subgraph CORE["tribal-archery/-logicl-neural-order — master"]
+    SRC["Source corpus / registered locators"]
+    MED["MEDUZOT: 48 node records + processor registry"]
+    ENG["MEDUZOT/engine: per-node MLP scaffold"]
+    KRAKEN["KRAKEN 0.7: selected meduzah slices"]
+    NTM["NEURAL_ORCHESTRATION: task routing + adapters"]
+    AUDIT["Audit / provenance / verification gate"]
+    SRC --> MED
+    MED --> ENG
+    MED --> KRAKEN
+    NTM --> AUDIT
+    KRAKEN -. "No verified live interface to NTM/REL" .-> NTM
+  end
+  MAM["MAM-parsed / MAM-parse"]
+  QD["Qdprojects / Nanomathematics"]
+  MER["mermaid monorepo"]
+  CLI["copilot-cli"]
+  AI["AI231.meta.io"]
+  U["unetbootin"]
+  AZ["vscode-azure-blockchain-ethereum"]
+  MAM -. "candidate source corpus; no code dependency found" .-> SRC
+  QD -. "candidate research association only" .-> SRC
+  MER -. "possible diagram tooling; no import/integration found" .-> AUDIT
+  CLI -. "possible developer tooling; no runtime dependency found" .-> NTM
