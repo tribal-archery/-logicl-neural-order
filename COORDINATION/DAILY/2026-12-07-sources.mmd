@@ -1,0 +1,20 @@
+flowchart TD
+  subgraph REPO["Repository evidence — inspected 2026-12-07"]
+    README["README.md — VERIFIED"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED"]
+    MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — VERIFIED"]
+  end
+  ATLAS -->|lists source basis and 30×10 planned slots| MAPS
+  README -->|documents link to| COG["Cognitive Wix URL — CANDIDATE site relationship"]
+  subgraph WIX["Five Wix URLs supplied by user; content not inspected"]
+    P["Portal — UNKNOWN"]
+    A["Architecture — UNKNOWN"]
+    C["Cognitive — UNKNOWN"]
+    D["Deep — UNKNOWN"]
+    M["Makom — UNKNOWN"]
+  end
+  ATLAS -. "No verified Wix mapping" .-> P
+  ATLAS -. "No verified Wix mapping" .-> A
+  ATLAS -. "No verified Wix mapping" .-> C
+  ATLAS -. "No verified Wix mapping" .-> D
+  ATLAS -. "No verified Wix mapping" .-> M
