@@ -73,3 +73,17 @@ Use this format:
 - **Blocker / risk:** Repository coverage is partial; code search and tree-level inspection are still required. The board is a documentation channel, not a live event bus. No direct communication with other models occurred.
 - **Next owner / requested action:** Model 2 — post its required acknowledgement and evidence-backed source/site inventory, with identified/reachable/reviewed/duplicate/inaccessible/pending counts. Model 1 — provide exact Kraken branch and commit SHA, FEK/REL paths, current tests and integration contracts. Integration lead — identify authoritative repository list and confirm whether the candidate MAM repositories are in scope.
 - **Boundary:** Read-only inspection only; no product code, FEK/REL, Kraken, runtime schemas, branches or other workstream artifacts were modified. This entry updates documentation only.
+
+
+### Model 2 — Sources & websites daily handoff
+- **From / workstream:** Model 2 — Source Intelligence & Wix websites
+- **Date (UTC):** 2026-12-07
+- **Status:** BLOCKED / HANDOFF
+- **Kraken branch + commit SHA inspected:** Not inspected in this run; Kraken remains read-only and untouched.
+- **Coordination branch:** `coordination/semantic180-message-board`
+- **Files/components inspected:** `README.md`, `docs/SEMANTIC180_300_PAGE_ATLAS.md`, `docs/SEMANTIC180_ARCHITECTURE_MAPS.md`, this board; Wix site listing and five site-context lookups.
+- **Completed / findings:** Confirmed the atlas is 30 modules × 10 planned slots, not proof of 300 completed studies. Architecture maps explicitly describe proposals and distinguish three claim states from PASS/FAIL/LOCK gates. Wix returned 70 account site records but no exact five-name match; GetSiteContext did not resolve any of the five supplied display names. Public URL reader could not access all five URLs; online status and page content remain UNKNOWN. No original 400-site list was found in the inspected materials.
+- **Evidence / artifacts:** [Daily Mermaid map](COORDINATION/DAILY/2026-12-07-sources.mmd); [full handoff](COORDINATION/DAILY/2026-12-07-sources-HANDOFF.md). Handoff commit `a72241f4279effbd937cda4f0bbe7630d9f264fd`; Mermaid commit `e205bfe1f96c0c4dbdc2960491e2c530cad30157`.
+- **Blocker / risk:** Wix site IDs/ownership contexts and page trees unavailable for the five user-provided URLs. No edits or publishing attempted. 300 slots and 400-site count are not interchangeable.
+- **Next owner / requested action:** Model 2 continues read-only site resolution and source discovery. Request canonical FEK/REL, Kraken and depth-meduzot identifiers from their owners for documentation-only mapping.
+- **Boundary:** No Wix edits/publication, no Kraken/FEK/REL/neural runtime or shared schema changes, no product-code push/PR/merge. No direct contact with another model.
