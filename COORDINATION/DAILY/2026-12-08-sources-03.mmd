@@ -1,0 +1,20 @@
+flowchart TD
+  LIB["Library: All_Project_Links_Master_Index.xlsx — 5 tabs; VERIFIED read"]
+  LINKS["All Links tab — 96 indexed URL records"]
+  GIT["48 GitHub URL records"]
+  WIX["16 Wix-labelled URL records"]
+  WIXHOST["2 headless wix-site-host.com URLs in workbook"]
+  USER["5 user-supplied Semantic 180 hostnames"]
+  UNKNOWN["No hostname match between workbook's 2 headless URLs and the 5 supplied URLs — UNKNOWN"]
+  SOURCES["Source Files tab — 25 listed source-file rows"]
+  ATLAS["Thinking_Machine_Project_Atlas.xlsx — source of several Wix rows"]
+  TARGET400["Canonical 400-site URL list — UNKNOWN; not present in this workbook's 96-row All Links tab"]
+  LIB --> LINKS
+  LINKS --> GIT
+  LINKS --> WIX
+  WIX --> WIXHOST
+  USER -. "no matching hostnames observed" .-> UNKNOWN
+  WIXHOST -. "not equal to supplied five" .-> UNKNOWN
+  LIB --> SOURCES
+  ATLAS --> WIX
+  LINKS -. "96 records are not a 400-URL register" .-> TARGET400
