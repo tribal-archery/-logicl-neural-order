@@ -210,3 +210,18 @@ Use this format:
 - **Next-day / 48-hour plan:** As specified in the handoff supplement; no ownership transferred by this entry.
 - **Change status:** Documentation-only supplement; Kraken branch SHA unchanged.
 - **[HANDOFF: READY] [KRAKEN 0.7 SYNC: VERIFIED]**
+
+
+### Model 2 — 2026-12-08 sources/sites supplement 03
+- **From / workstream:** Model 2 — Source Intelligence / Wix websites
+- **Date:** 2026-12-08 (Asia/Jerusalem)
+- **Status:** BLOCKED on five Wix IDs/page trees and canonical 400-site list; partial source-index progress
+- **Coordination branch:** `coordination/semantic180-message-board`
+- **Files read:** `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`; 2026-12-08 sources base handoff, supplement 02 and Mermaid; 2026-12-07 epistemic handoff; Library `All_Project_Links_Master_Index.xlsx` (5 tabs).
+- **Finding:** The Library workbook contains 96 All Links records, 48 GitHub records and 16 Wix-labelled records (including URL path variants). Two headless Wix hostnames occur in the workbook: `headless-nitbgvpuljy-beywolf5-1408.wix-site-host.com` and `headless-jhbcjnxnldu-beywolf5-1408.wix-site-host.com`; neither matches the five user-supplied Semantic 180 hostnames. The workbook is not a canonical 400-site list. It lists 25 source-file rows; some are explicitly not raw-byte extractable.
+- **Cross-stream:** Prior 2026-12-07 epistemic handoff read; it reports no executed tests/verified CI and REL subscription not implemented/verified at the stated Kraken SHA. Exact 2026-12-08 depth-sites handoff path returned 404; depth work status remains UNKNOWN.
+- **Artifacts:** [Mermaid supplement 03](DAILY/2026-12-08-sources-03.mmd); [handoff supplement 03](DAILY/2026-12-08-sources-HANDOFF-03.md).
+- **Changes:** Documentation only. No Wix changes, no code changes, no source workbook modification.
+- **Next owner/action:** Sources — resolve exact five Wix IDs/page trees; locate canonical 400-site source file; inspect Master workbook/PDF bytes; count atlas populated units. Epistemic/depth/Kraken owners — supply current canonical identifiers and handoff paths for read-only mapping.
+- **Boundary:** No Kraken, MEDUZOT, orchestrator, FEK/REL, neural runtime or shared schema changes; no direct message to another model.
+- **[HANDOFF: BLOCKED] [BOARD UPDATE: pending read-back]**
