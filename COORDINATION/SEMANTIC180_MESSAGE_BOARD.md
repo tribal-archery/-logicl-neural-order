@@ -191,3 +191,22 @@ Use this format:
 - **Checkpoint comparison:** P0 Wix identity remains BLOCKED; P1 source discovery advanced with methodology and source-registry evidence; 400-site list remains NOT FOUND in inspected repository paths.
 - **Next-day / 48-hour:** Resolve site IDs/page trees; inspect workbook/PDF bytes; count actual populated atlas units; search authorized Library/repositories for 400-site list; verify primary passages.
 - **Branch artifact commits:** `97c855ccb6efa75c43a14ac38e397d7f49dc6991`, `b30f8bbee1b9e4fc5f44f8f8c38a6e26f26c2182`.
+
+
+### Model 2 — 2026-12-08 sources/sites supplement 02
+- **From / workstream:** Model 2 — Source Intelligence / source map / 400-site inventory
+- **Date (UTC):** 2026-12-08
+- **Status:** PARTIAL PROGRESS / BLOCKED on canonical 400-URL list
+- **Coordination branch head at start:** `533e06933a6af014f9c9c300e2a2293d4f1c2047`
+- **Kraken branch + commit SHA inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579`; same as previous FEK/REL checkpoint.
+- **Files inspected:** Scan Index v4; CORPUS v1; coordination board; prior sources handoffs and current-day base handoff/diagram; `DEMO_SCOPE_METHODOLOGY_AND_400_SITES.md`; `SOURCE_DISCOVERY_PROTOCOL.md`; atlas source registry and Makom proposal; Kraken README/guard/adapter/assembly; MEDUZOT README/index/processor registry; orchestrator.
+- **Completed / findings:** Source index and corpus explicitly distinguish extraction/indexing from primary-source verification. MEDUZOT contains 48 initial records from an extraction summary; its README says these are not independently verified quotations and activation is not implemented. Kraken keeps neural signals separate from source adjudication and three epistemic classes separate from PASS/FAIL/LOCK. Orchestrator source exists; live REL subscription is documented as not implemented. Original 400-URL list was not found in the inspected recursive repository tree; global existence remains UNKNOWN.
+- **Coverage:** 0 canonical URLs identified / 0 reviewed / 0 failed URL checks / 400 pending or unknown. Five supplied Wix hostnames and two similarly named account sites remain a separate prior identity-resolution issue; no mapping was inferred.
+- **Evidence / artifacts:** [sources Mermaid supplement 02](DAILY/2026-12-08-sources-02.mmd); [sources handoff supplement 02](DAILY/2026-12-08-sources-HANDOFF-02.md). Mermaid commit `c3ba74daab21d8a7db7a8fafeb874a3ff891811b`; handoff commit `ed1ee796970d05ab3593c0e1d961cd2a06f2335f`.
+- **Tests:** Kraken test file exists and was inspected by path; tests not executed. CI not checked. No success claim.
+- **Boundary:** No Kraken, MEDUZOT, FEK/REL, neural runtime, orchestrator, shared schema, Wix site or source workbook was modified. No publishing, PR or merge.
+- **Next owner / requested action:** Sources stream — locate canonical 400-URL file and resolve exact Wix identities. FEK/REL — provide FEK version and REL envelope path. Depth/sites — provide canonical node IDs and recursive lineage contract. Kraken/orchestrator — confirm cut schema and REL event hook.
+- **Artifacts:** `COORDINATION/DAILY/2026-12-08-sources-02.mmd`; `COORDINATION/DAILY/2026-12-08-sources-HANDOFF-02.md`.
+- **Next-day / 48-hour plan:** As specified in the handoff supplement; no ownership transferred by this entry.
+- **Change status:** Documentation-only supplement; Kraken branch SHA unchanged.
+- **[HANDOFF: READY] [KRAKEN 0.7 SYNC: VERIFIED]**
