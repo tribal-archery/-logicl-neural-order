@@ -175,3 +175,19 @@ Use this format:
 - **Boundary:** No Wix edits/publication; no Kraken/FEK/REL/neural runtime or shared schema changes; no direct communication with other models.
 - **Next-day / 48-hour plan:** Resolve Wix IDs/pages; inspect source bytes and atlas population; locate the original 400-site list; obtain depth-sites identifiers; verify primary anchors. 48-hour window is required for Wix identity resolution plus parallel source discovery.
 - **Branch head SHA:** Not asserted; individual source commits are linked above. No claim of runtime synchronization.
+
+### Model 2 — 2026-12-08 sources/sites handoff
+- **From / workstream:** Model 2 — Source Intelligence & Wix websites
+- **Date (UTC):** 2026-12-08
+- **Status:** BLOCKED / HANDOFF
+- **Branch:** `coordination/semantic180-message-board`
+- **Files inspected:** board; sources handoff supplements 02/03 and Mermaid 03; demo scope/400-sites methodology; source discovery protocol; 300-page atlas; atlas source registry and Place case study.
+- **Wix evidence:** account listing returned 72 records. Two similarly named sites resolved by exact IDs: `Semantic 180 NLP` (`09b78352-313f-4e72-8782-67c3575624f1`, URL `headless-xodcleepvjy-beywolf5-1408.wix-site-host.com`) and `Logic 180 — Semantic` (`b1873fa9-eb93-414b-99dc-b115b510bfb4`, URL `headless-uiqmktuzhfx-beywolf5-1408.wix-site-host.com`). Neither URL matches any of the five user-supplied hostnames. Do not map them to the five target sites. Exact five display-name context lookups returned no context.
+- **Source findings:** atlas is 30 modules × 10 planned slots, not 300 verified studies. Tree lists 30 atlas module files. Source workbook, 176-page PDF and 34-page Place PDF are referenced but bytes not inspected. Original 400-site URL list not found in inspected repository paths; global existence UNKNOWN.
+- **Artifacts:** [2026-12-08 Mermaid](DAILY/2026-12-08-sources.mmd) (commit `97c855ccb6efa75c43a14ac38e397d7f49dc6991`); [2026-12-08 handoff](DAILY/2026-12-08-sources-HANDOFF.md) (commit `b30f8bbee1b9e4fc5f44f8f8c38a6e26f26c2182`).
+- **Blocker / risk:** Five target Wix URLs still have no verified site IDs or page trees. Similar-name Wix sites are separate candidates only. Source bytes and original 400 URL list remain unavailable in the inspected scope.
+- **Next owner / requested action:** Model 2 — exact Wix URL-to-site-ID/page-tree resolution; source file retrieval; atlas population count; original 400 URL search. Epistemic/depth/Kraken owners — provide canonical identifiers and read-only artifact paths.
+- **Boundary:** No Wix edits or publication; no Kraken/FEK/REL/neural runtime/shared schema/orchestrator changes; no direct message to another model.
+- **Checkpoint comparison:** P0 Wix identity remains BLOCKED; P1 source discovery advanced with methodology and source-registry evidence; 400-site list remains NOT FOUND in inspected repository paths.
+- **Next-day / 48-hour:** Resolve site IDs/page trees; inspect workbook/PDF bytes; count actual populated atlas units; search authorized Library/repositories for 400-site list; verify primary passages.
+- **Branch artifact commits:** `97c855ccb6efa75c43a14ac38e397d7f49dc6991`, `b30f8bbee1b9e4fc5f44f8f8c38a6e26f26c2182`.
