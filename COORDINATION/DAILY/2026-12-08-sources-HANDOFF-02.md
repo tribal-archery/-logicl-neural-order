@@ -40,7 +40,7 @@
 - `MEDUZOT/index.json`
 - `MEDUZOT/processor_registry.json`
 - `NEURAL_ORCHESTRATION/orchestrator.py`
-- `KRAKEN_0.7/test_epistemic_guard.py` was present in the branch tree; it was not executed.
+- `KRAKEN_0.7/test_epistemic_guard.py` was present in the recursive tree listing; its contents were not fetched and it was not executed.
 
 ## 3. Source → boundary → concept → node → relation → action → check
 | Layer | Evidence from this run | Status |
@@ -76,7 +76,7 @@ These counts do not negate the five previously supplied Wix hostnames or the two
 - KRAKEN, MEDUZOT and orchestrator files above were fetched in this run. Kraken README says nine values per selected meduzah and a 27D summary; its neural labels are prototype signals, not the three epistemic classes. The deterministic guard keeps `semantics / interpretation / falsehood` distinct from `PASS / FAIL / LOCK`.
 - MEDUZOT README and processor registry identify 48 corpus records and untrained processors; this is not a depth cap or trained neural competence.
 - Orchestrator source exists, but Kraken README explicitly says live REL subscription is not implemented.
-- Tests: source file/tree inspected only; no unit, integration or regression tests were run. CI was not checked and no successful CI evidence is claimed.
+- Tests: test path presence was confirmed from the recursive tree only; test source was not fetched and no unit, integration or regression tests were run. CI was not checked and no successful CI evidence is claimed.
 - Changes since checkpoint: **NO-CHANGE** at the Kraken branch SHA. No Kraken, Meduzot, orchestrator, FEK/REL, neural or shared schema files were changed.
 
 ## 6. Changes performed
