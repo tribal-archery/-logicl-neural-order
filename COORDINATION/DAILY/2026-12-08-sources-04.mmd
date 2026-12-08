@@ -1,0 +1,25 @@
+flowchart TD
+  WIX["Wix account listing — VERIFIED: 72 sites"]
+  TARGETS["Five user-supplied target hostnames"]
+  A["Semantic 180 NLP — ID 09b78352…"]
+  B["Logic 180 — Semantic — ID b1873fa9…"]
+  AURL["xodcleepvjy-beywolf5-1408.wix-site-host.com"]
+  BURL["uiqmktuzhfx-beywolf5-1408.wix-site-host.com"]
+  AFILES["1 file: index.html"]
+  BFILES["221 files; manifest declares 207 mapping pages"]
+  MANIFEST["175 terms; 14 gates; 13 diagrams; 4 meta maps; 1 network; 96 known titles / 79 placeholders"]
+  TERMS["TERM-001/096/097 sampled: INDEXED; quotations unverified"]
+  GATES["Gate 01/09 sampled: ranges mapped; extraction partial"]
+  SRC["Source PDFs/XLSX listed; bytes not inspected"]
+  UNKNOWN["Target URL → site ID mapping: UNKNOWN for all five"]
+  WIX --> A
+  WIX --> B
+  A --> AURL
+  B --> BURL
+  A --> AFILES
+  B --> BFILES
+  BFILES --> MANIFEST
+  BFILES --> TERMS
+  BFILES --> GATES
+  BFILES --> SRC
+  TARGETS -. "no hostname match to either candidate" .-> UNKNOWN
