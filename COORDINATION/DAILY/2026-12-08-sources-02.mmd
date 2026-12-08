@@ -1,0 +1,17 @@
+flowchart TD
+  S1["Source: Semantic180_Scan_Index_2026-12-02_v4.xlsx<br/>13 tabs; extraction and source inventory"] --> B1["Boundary: index records extraction status and cited locators;<br/>it explicitly does not make cited references primary-source verification"]
+  S2["Source: CORPUS.md<br/>corpus v1 and raw-source inventory"] --> B2["Boundary: extraction is not verification;<br/>original images preserved, OCR limitations recorded"]
+  S3["Source: COORDINATION/SOURCE_DISCOVERY_PROTOCOL.md"] --> B3["Boundary: original text, transcription, translation,<br/>commentary and inference stay distinct"]
+  B1 --> C1["Concepts: place, chair, צור, עמידה,<br/>logic gates, shared / transferred / metaphorical names"]
+  B2 --> C1
+  B3 --> C2["Concepts: source, edition, locator,<br/>quotation, checksum, version"]
+  C1 --> N1["Repository corpus: MEDUZOT/index.json<br/>48 records; scope Moreh I 1–30"]
+  C2 --> N2["Repository proposal: docs/atlas/02-source-registry.md<br/>source registry architecture"]
+  N1 --> R1["Relation status: CANDIDATE until each node<br/>is checked against exact source passage"]
+  N2 --> R2["Relation status: PROPOSED schema,<br/>not verified runtime wiring"]
+  R1 --> A1["Action: retain source refs and boundaries;<br/>do not promote candidate edges"]
+  R2 --> A1
+  A1 --> T1["Check: exact locator + edition + quotation;<br/>independent source comparison"]
+  U["UNKNOWN: original list of 400 site URLs"]:::unknown
+  U --> T2["Coverage: 0 identified from list / 0 reviewed /<br/>0 failed / 400 pending; no URL list found in scanned repo tree"]:::unknown
+  classDef unknown fill:#fff3cd,stroke:#9a6700,color:#5c4300;
