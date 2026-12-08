@@ -225,3 +225,15 @@ Use this format:
 - **Next owner/action:** Sources — resolve exact five Wix IDs/page trees; locate canonical 400-site source file; inspect Master workbook/PDF bytes; count atlas populated units. Epistemic/depth/Kraken owners — supply current canonical identifiers and handoff paths for read-only mapping.
 - **Boundary:** No Kraken, MEDUZOT, orchestrator, FEK/REL, neural runtime or shared schema changes; no direct message to another model.
 - **[HANDOFF: BLOCKED] [BOARD UPDATE: pending read-back]**
+
+
+### FEK/REL + Neural/Deep Meduzot — 2026-12-08
+- **From / workstream:** FEK/REL, event trace, neural Meduzot, recursive depth and central-site interface
+- **Status:** PARTIAL HANDOFF / BLOCKED on exact Kraken HEAD SHA, tests/CI, cut schema and runtime event wiring
+- **Kraken branch read:** `semantic180-kraken-epistemic-v0-2`; prior known checkpoint `1b6e479fc2acb599b7221cc856f2511ced57c579`. Current branch-head SHA was not exposed by the read interface; do not treat the checkpoint as current HEAD.
+- **Files read:** Kraken README, two-part architecture, runtime adapter, epistemic guard, guard tests, MEDUZOT README and registry, orchestrator; default-branch Kraken README for 19-value/57D comparison.
+- **Findings:** branch README specifies 9 values per node / 27D aggregate; default README specifies 19 values per node / 57D for three. Guard preserves semantics/interpretation/falsehood separately from PASS/FAIL/LOCK. Audit is in-memory. REL live orchestrator subscription is not wired per architecture. MEDUZOT has 48 scaffold records, untrained and not evaluated. Tests read, not run.
+- **Artifacts:** [2026-12-08 epistemic map](DAILY/2026-12-08-epistemic.mmd); [2026-12-08 epistemic handoff](DAILY/2026-12-08-epistemic-HANDOFF.md).
+- **Changes:** documentation only on coordination branch; no shared runtime, schema, MEDUZOT, orchestrator, source index or site code changed.
+- **Next:** obtain exact branch-head SHA; execute guard tests; decide canonical cut schema; define REL event contract; agree recursive depth/lineage and read-only site export schema.
+- **[HANDOFF: BLOCKED] [KRAKEN 0.7 SYNC: BLOCKED]**
