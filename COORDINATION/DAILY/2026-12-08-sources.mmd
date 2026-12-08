@@ -1,0 +1,22 @@
+flowchart TD
+  USERURLS["Five user-supplied Wix URLs — VERIFIED as supplied identifiers"]
+  WIXLIST["Wix account listing — VERIFIED: 72 records; no pagination"]
+  CAND1["Semantic 180 NLP — Wix site ID 09b78352…; published context"]
+  CAND2["Logic 180 — Semantic — Wix site ID b1873fa9…; published context"]
+  PORTAL["Portal URL — UNKNOWN site-ID match"]
+  ARCH["Architecture URL — UNKNOWN site-ID match"]
+  COG["Cognitive URL — UNKNOWN site-ID match"]
+  DEEP["Deep URL — UNKNOWN site-ID match"]
+  MAKOM["Makom URL — UNKNOWN site-ID match"]
+  ATLAS["300-page atlas — 30 modules × 10 planned slots"]
+  SOURCES["Workbook / 176-page PDF / 34-page Place PDF — referenced, bytes not inspected"]
+  LIST400["Original 400-site URL list — UNKNOWN / not located in inspected repo paths"]
+  WIXLIST --> CAND1
+  WIXLIST --> CAND2
+  USERURLS -. "no hostname or site-ID correspondence verified" .-> PORTAL
+  USERURLS -. "no hostname or site-ID correspondence verified" .-> ARCH
+  USERURLS -. "no hostname or site-ID correspondence verified" .-> COG
+  USERURLS -. "no hostname or site-ID correspondence verified" .-> DEEP
+  USERURLS -. "no hostname or site-ID correspondence verified" .-> MAKOM
+  ATLAS -. "planned slots; not proof of 300 completed pages" .-> SOURCES
+  LIST400 -. "not found in inspected repository paths" .-> ATLAS
