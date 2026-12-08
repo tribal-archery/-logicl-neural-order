@@ -1,0 +1,19 @@
+flowchart TD
+  FEK["FEK: pinned per run (architecture specification)"]
+  REL["REL: runtime evaluator (partial adapter)"]
+  GUARD["Deterministic epistemic guard"]
+  AUDIT["Append-only in-memory audit trace"]
+  NEURAL["Kraken neural cut: auxiliary signal only"]
+  MED["MEDUZOT registry: 48 records; processors untrained"]
+  ORCH["Orchestrator V1: task/result envelopes and audit recorder"]
+  DEPTH["Recursive depth interface: UNKNOWN / proposal only"]
+  SITE["Central-site export contract: CANDIDATE"]
+
+  FEK -->|fixed rules specified| GUARD
+  REL -->|adapter invokes| GUARD
+  REL -->|records| AUDIT
+  MED -->|processor outputs| NEURAL
+  NEURAL -->|non-authoritative input| REL
+  ORCH -.->|REL event subscription not implemented/verified| REL
+  MED -.->|recursive depth contract not found| DEPTH
+  DEPTH -.->|export fields proposed, API unverified| SITE
