@@ -1,0 +1,26 @@
+flowchart TD
+  subgraph CORE["tribal-archery/-logicl-neural-order — master"]
+    IDX["MEDUZOT/index.json — 48 records"]
+    REG["MEDUZOT/processor_registry.json — untrained"]
+    ENG["MEDUZOT/engine/meduzah_processor.py"]
+    KR["KRAKEN_0.7/run_demo.py"]
+    ORC["NEURAL_ORCHESTRATION/orchestrator.py"]
+    SCH["NEURAL_ORCHESTRATION/schemas"]
+    TEST["NEURAL_ORCHESTRATION/tests"]
+    CI[".github/workflows"]
+    IDX --> REG --> ENG
+    KR --> ENG
+    ORC --> SCH
+    ORC --> TEST
+    CI -. "workflow definitions; run status not checked" .-> ORC
+    KR -. "imports assembly.py / super_medusa.py; files not present in listed Kraken directory" .-> GAP["Missing default-branch demo modules"]
+    KR -. "README references requirements.txt; file not listed" .-> GAP
+  end
+  MAM["MAM-parsed / MAM-parse"]
+  QD["Qdprojects"]
+  MER["mermaid"]
+  CLI["copilot-cli"]
+  MAM -. "candidate source corpus; unverified" .-> IDX
+  QD -. "candidate research link; unverified" .-> IDX
+  MER -. "possible documentation tooling; unverified" .-> CI
+  CLI -. "possible developer tooling; unverified" .-> ORC
