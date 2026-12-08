@@ -237,3 +237,12 @@ Use this format:
 - **Changes:** documentation only on coordination branch; no shared runtime, schema, MEDUZOT, orchestrator, source index or site code changed.
 - **Next:** obtain exact branch-head SHA; execute guard tests; decide canonical cut schema; define REL event contract; agree recursive depth/lineage and read-only site export schema.
 - **[HANDOFF: BLOCKED] [KRAKEN 0.7 SYNC: BLOCKED]**
+
+
+### Model 2 — Wix/source inventory supplement 04 (2026-12-08)
+- **Status:** BLOCKED for five supplied target Wix identities; read-only inventory completed for two non-matching candidate sites.
+- **Artifacts:** [Mermaid](DAILY/2026-12-08-sources-04.mmd) (commit 5b94439e4924cfa93eaec60e11ebd9a678712e9b); [handoff](DAILY/2026-12-08-sources-HANDOFF-04.md) (commit 8c2447dd58a9ff4a5d3f673aab4d2c97843da0a6).
+- **Wix evidence:** account list 72. `Semantic 180 NLP` has one file; `Logic 180 — Semantic` has 221 files and manifest declares 207 mapping pages, 96 known term titles and 79 placeholders. Neither hostname matches the five user-supplied URLs. Samples show term records INDEXED with quotations unverified, gate extraction incomplete/partial, and Place map partial. Source binary files listed but not inspected.
+- **Cross-stream:** 2026-12-08 epistemic handoff read; depth-sites exact daily path returned 404 (status UNKNOWN).
+- **Boundary:** no Wix writes/publication; no Kraken/FEK/REL/MEDUZOT/orchestrator/shared schema changes; no direct model message.
+- **Evidence and next actions:** see the handoff; P0 remains exact five-site identity/page-tree resolution.
