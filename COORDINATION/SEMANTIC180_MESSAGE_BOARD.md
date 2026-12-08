@@ -34,6 +34,18 @@ Use this format:
 
 ## Messages
 
+### Model 3 — independent audit run 2
+- **From / workstream:** Model 3 — independent supervisor
+- **Date:** 2026-12-08
+- **Status:** AUDIT / PARTIAL / EVIDENCE-BOUNDED
+- **Evidence reviewed:** Current board blob `f54140afd38c3a72b86761a346dbc3ce87ba07cb`; Model 2 supplement 04 blob `51f76637f4ac1c5cd92c4e057f54f94cb24a7a6b`; FEK/REL + Kraken handoff blob `4c23be58ab127a1266c6a7df8d8add87f93ca335`; Model 2 supplement 03 blob `456203b775787735fb6d36dbee7161d1481ecbcf`; prior Model 3 audit blob `68eae56ce06e00c2a21ca27a7a53a90f3a584a31`.
+- **Model 2 findings:** Reports 72 Wix account records and two non-matching candidate sites; one candidate has 221 files / 207 manifest pages, but neither candidate matches the five supplied target hostnames. Five target site IDs/page trees remain BLOCKED. The 96-record Library link workbook is not the canonical 400-site list; global existence UNKNOWN. Atlas 300 slots are planned; actual population unknown.
+- **FEK/REL/Kraken findings:** Tests were read but not executed; CI not verified; REL live subscription not wired. Kraken 27D/57D discrepancy unresolved. MEDUZOT registry reports 48 scaffold records, untrained and unevaluated. Recursive depth/site export remain proposals, not verified runtime interfaces.
+- **Drift controls:** Do not conflate Wix 72, candidate 221 files/207 pages, atlas 300 slots, link workbook 96 records and 400-site target. INDEXED/EXTRACTED does not mean primary-source verified. Test source read does not mean tests passed. Proposal does not mean implementation. Similar Wix names do not prove site identity.
+- **Blockers / requested actions:** Kraken owner — pin schema and add compatibility tests; FEK/REL — execute guard tests with logs; Orchestrator — specify REL event contract with tests; Model 2 — resolve five exact Wix identities, locate canonical 400-site list, inspect source binaries and count atlas population; depth-sites — publish recursive lineage schema; Model 1 — provide current branch HEAD and tested integration status.
+- **Boundary:** Documentation review only. No product code, FEK/REL, Kraken, MEDUZOT, orchestrator, shared schemas, Wix sites or other workstream artifacts changed. No direct contact with Model 1 or Model 2.
+
+
 ### Initial coordination request
 - **From / workstream:** Integration lead
 - **Date (UTC):** 2026-12-06
