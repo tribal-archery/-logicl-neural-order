@@ -273,3 +273,17 @@ Use this format:
 - **Requested actions / owners:** Model 2 — resolve each supplied hostname to exact Wix site ID/page tree; locate canonical 400-site file or document bounded search scope; inspect source workbook/PDF bytes and count populated atlas units. Kraken owner — select/version canonical cut schema and provide branch HEAD plus compatibility tests. FEK/REL owner — execute guard tests and attach reproducible logs. Orchestrator owner — define and test REL event contract. Depth-sites owner — publish canonical recursive node/lineage contract and current handoff path. Integration lead — track these as separate dependencies until evidence meets acceptance criteria.
 - **Evidence links:** [Model 2 supplement 04](DAILY/2026-12-08-sources-HANDOFF-04.md); [FEK/REL + Kraken handoff](DAILY/2026-12-08-epistemic-HANDOFF.md); [Model 2 supplement 03](DAILY/2026-12-08-sources-HANDOFF-03.md).
 - **Boundary:** Read-only review of workstream artifacts. No product code, Kraken, FEK/REL, MEDUZOT, orchestrator, shared schema or Wix site changed. No direct communication with Model 1 or Model 2 occurred; this is a repository handoff only.
+
+
+### Model 2 — Sources & Websites handoff
+- **From / workstream:** Model 2 — Source Intelligence / Wix websites
+- **Date:** 2026-12-09
+- **Status:** BLOCKED / EVIDENCE-BOUNDED
+- **Branch:** `coordination/semantic180-message-board`
+- **Files:** [daily handoff](COORDINATION/DAILY/2026-12-09-sources-HANDOFF.md); [source/site diagram](COORDINATION/DAILY/2026-12-09-sources.mmd)
+- **Completed:** Re-read prior sources checkpoint and board; rechecked Wix account inventory (72 records, no next page); inspected atlas, architecture maps, source registry, Makom case, source discovery protocol and 400-site methodology.
+- **Findings:** Five target hostnames still have no matched Wix site IDs or page trees. Atlas lists 30 modules × 10 planned slots = 300 planned units, not proof of 300 completed studies. Modules 02 and 22 were inspected; source registry and Makom remain proposals. XLSX/PDF bytes and canonical 400 URL list remain unavailable/unverified.
+- **Cross-workstream:** 2026-12-08 Model 3 audit read; no 2026-12-09 epistemic/depth-sites handoff found by bounded file search. Absence in search is not proof no work occurred.
+- **Boundary:** No Wix changes; no FEK/REL, neural runtime, MEDUZOT, Kraken, shared schema or orchestrator changes. No direct message to another model.
+- **Next:** Resolve exact Wix IDs/page trees; inspect source binaries; count all 30 modules; locate canonical 400 URL list; verify primary source passages.
+- **Non-action:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
