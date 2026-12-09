@@ -1,6 +1,6 @@
-# Semantic 180 — 300-page Architecture Atlas
+# Semantic 180 — Architecture Atlas
 
-**Structure:** 30 modules × 10 indexed research-page slots = 300 planned content units. The depth and source validation of individual units vary; this is an expandable research atlas, not a claim that 300 fully developed studies already exist, that all hypotheses are proven, or that AGI has been achieved.
+**Structure:** 31 modules × 10 indexed research-page slots = 310 planned content units. The depth and source validation of individual units vary; this is an expandable research atlas, not a claim that 300 fully developed studies already exist, that all hypotheses are proven, or that AGI has been achieved.
 
 ## Architecture map
 ```mermaid
@@ -50,6 +50,7 @@ flowchart TD
 28. [אוטונומיה קוגניטיבית](atlas/28-human-autonomy.md)
 29. [מדינה, או״ם וחברות](atlas/29-public-policy.md)
 30. [מסלול מחקרי ל־AGI](atlas/30-agi-roadmap.md)
+31. [העין הדיגיטלית כמכוננת פרסונה](atlas/31-digital-eye-persona.md) — [תוכנית אימות](atlas/31-digital-eye-persona-validation.md)
 
 Each module is indexed into ten planned research-page units. Some units contain initial technical scaffolding and require further source-specific development; do not treat the index count as evidence that every unit is a completed, independently researched page. The target page structure is purpose, technical record, input-operation-output, boundary test, drift stop and open research question.
 
