@@ -1,0 +1,33 @@
+flowchart TD
+  W["Wix account inventory — VERIFIED: 72 records; no pagination"]
+  T["Five user-supplied target hostnames"]
+  P["Portal target — UNKNOWN site ID/page tree"]
+  A["Architecture target — UNKNOWN site ID/page tree"]
+  C["Cognitive target — UNKNOWN site ID/page tree"]
+  D["Deep target — UNKNOWN site ID/page tree"]
+  M["Makom target — UNKNOWN site ID/page tree"]
+  S1["Semantic 180 NLP — VERIFIED Wix context; hostname differs"]
+  S2["Logic 180 — Semantic — VERIFIED Wix context; hostname differs"]
+  S3["AI231 Logic Neuron Architecture — VERIFIED Wix context; hostname differs"]
+  S4["Deep Reasoning Logic Principle — VERIFIED Wix context; hostname differs"]
+  AT["Atlas index — VERIFIED: 30 modules × 10 slots = 300 indexed units"]
+  MOD["30 module files — VERIFIED retrieved"]
+  ID["Modules 01–28: 280 Page ID records"]
+  NOID["Modules 29–30: 20 numbered sections; no Page ID fields"]
+  LIB["Library search — VERIFIED: related PDFs and project notes found"]
+  BIN["XLSX/PDF byte inspection — UNKNOWN / pending"]
+  L400["Canonical 400-URL list — UNKNOWN"]
+  W --> S1
+  W --> S2
+  W --> S3
+  W --> S4
+  T -. "no exact hostname match" .-> P
+  T -. "no exact hostname match" .-> A
+  T -. "no exact hostname match" .-> C
+  T -. "no exact hostname match" .-> D
+  T -. "no exact hostname match" .-> M
+  AT --> MOD
+  MOD --> ID
+  MOD --> NOID
+  LIB -. "candidate source materials located" .-> BIN
+  LIB -. "search did not establish canonical register" .-> L400
