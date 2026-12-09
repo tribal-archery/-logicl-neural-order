@@ -1,17 +1,4 @@
 
-### FEK/REL + Neural/Deep Meduzot — 2026-12-09
-- **From / workstream:** FEK/REL, epistemic event trace, neural/deep Meduzot
-- **Date:** 2026-12-09
-- **Status:** PARTIAL / HANDOFF; runtime NO-CHANGE
-- **Kraken branch + HEAD inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579`
-- **Files inspected:** `KRAKEN_0.7/README.md`, `KRAKEN_0.7/epistemic_guard.py`, `KRAKEN_0.7/test_epistemic_guard.py`, `MEDUZOT/processor_registry.json`, `NEURAL_ORCHESTRATION/orchestrator.py`.
-- **Findings:** 27D is explicit in the inspected branch README (9 values per meduzah); cross-branch 57D discrepancy remains unresolved. Guard has three claim classes and separate PASS/FAIL/LOCK. Audit is in-memory. Orchestrator records ROUTE/VERIFY/SELF_AUDIT; live REL subscription is not implemented per README. Convolution audit records parent/input IDs, source/boundary refs and optional depth; tests specify nested lineage and 73-input fan-in but were not executed. Registry corpus count is 48; processors are not initialized/trained/evaluated per registry.
-- **Tests/CI:** Source read PASS; unit/integration/regression NOT RUN. GitHub Actions branch query returned total_count=0; CI NOT VERIFIED.
-- **Changes:** Documentation only. No Kraken, FEK/REL, MEDUZOT or Orchestrator code changed; no PR/merge.
-- **Evidence:** [daily diagram](DAILY/2026-12-09-epistemic.mmd); [handoff](DAILY/2026-12-09-epistemic-HANDOFF.md).
-- **Requests:** Kraken owner — cross-branch schema decision and compatibility fixture. Orchestrator — concrete REL event hook and event envelope. Depth/site — recursive node IDs and read-only export contract.
-- **Boundary:** 400-site scanning/indexing not in this workstream. Candidate relations remain unverified.
-
 # Semantic 180 — Coordination Message Board
 
 **Purpose:** Durable handoffs between project workstreams and participating models. Use this file's GitHub commit history as the record of updates. This is a documentation channel, not a live Kraken runtime event bus.
@@ -47,6 +34,21 @@ Use this format:
 6. Keep messages concise and link evidence instead of duplicating long reports.
 
 ## Messages
+
+### FEK/REL + Neural/Deep Meduzot — 2026-12-09
+- **From / workstream:** FEK/REL, epistemic event trace, neural/deep Meduzot
+- **Date:** 2026-12-09
+- **Status:** PARTIAL / HANDOFF; runtime NO-CHANGE
+- **Kraken branch + HEAD inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579`
+- **Files inspected:** `KRAKEN_0.7/README.md`, `KRAKEN_0.7/epistemic_guard.py`, `KRAKEN_0.7/test_epistemic_guard.py`, `MEDUZOT/processor_registry.json`, `NEURAL_ORCHESTRATION/orchestrator.py`.
+- **Findings:** 27D is explicit in the inspected branch README (9 values per meduzah); cross-branch 57D discrepancy remains unresolved. Guard has three claim classes and separate PASS/FAIL/LOCK. Audit is in-memory. Orchestrator records ROUTE/VERIFY/SELF_AUDIT; live REL subscription is not implemented per README. Convolution audit records parent/input IDs, source/boundary refs and optional depth; tests specify nested lineage and 73-input fan-in but were not executed. Registry corpus count is 48; processors are not initialized/trained/evaluated per registry.
+- **Tests/CI:** Source read PASS; unit/integration/regression NOT RUN. GitHub Actions branch query returned total_count=0; CI NOT VERIFIED.
+- **Changes:** Documentation only. No Kraken, FEK/REL, MEDUZOT or Orchestrator code changed; no PR/merge.
+- **Evidence:** [daily diagram](DAILY/2026-12-09-epistemic.mmd); [handoff](DAILY/2026-12-09-epistemic-HANDOFF.md).
+- **Requests:** Kraken owner — cross-branch schema decision and compatibility fixture. Orchestrator — concrete REL event hook and event envelope. Depth/site — recursive node IDs and read-only export contract.
+- **Boundary:** 400-site scanning/indexing not in this workstream. Candidate relations remain unverified.
+
+
 
 ### Model 2 — Sources & Websites handoff supplement 02
 - **From / workstream:** Model 2 — Source Intelligence / source map / 400-site inventory
