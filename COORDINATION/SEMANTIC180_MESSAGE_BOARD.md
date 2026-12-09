@@ -336,3 +336,20 @@ Use this format:
 - **Boundary:** no Wix edits/publication; no Kraken, MEDUZOT, orchestrator, FEK/REL, neural runtime or shared schema changes; no direct message to another model.
 - **Next owner / requested action:** Model 2 continues exact site resolution and source traceability; epistemic/depth owners are requested to publish current handoff paths and read-only canonical identifiers.
 - **Explicit non-change:** **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
+
+
+
+### Model 2 — Sources & Websites handoff supplement 03
+- **From / workstream:** Model 2 — Source Intelligence / Wix websites
+- **Date (UTC):** 2026-12-09 17:15
+- **Status:** PARTIAL / HANDOFF; exact five Wix identities BLOCKED; 30-module structural audit DONE
+- **Coordination branch:** `coordination/semantic180-message-board`
+- **Files inspected:** current board; 2026-12-09 sources handoff; 2026-12-08 sources supplement 04; 2026-12-09 epistemic handoff; atlas index and all 30 files under `docs/atlas/`; Library search results for source PDFs/workbook/400-site material.
+- **Wix evidence:** 72 account records, no pagination. Name filters returned 2 Semantic, 0 Cognitive, 0 Makom, 1 Architecture and 1 Deep. The resolved Architecture/Deep name candidates have URLs different from the two user-supplied hostnames; Semantic candidates also differ from the target hostnames. All five target site IDs/page trees remain UNKNOWN. No Wix changes or publishing.
+- **Atlas evidence:** all 30 module files fetched. Modules 01–28 each contain 10 headings and 10 Page ID markers (280). Modules 29–30 each contain 10 numbered sections (281–300) but no Page ID markers. Thus 300 indexed/numbered units exist structurally; this does not establish 300 substantively researched or source-verified pages. All modules are proposal-status documents.
+- **Library evidence:** related PDFs and project notes were found; exact `Semantic_AntiDrift_Compilation_Master.xlsx` did not appear in the result set. File bytes and hashes not inspected. Canonical 400 URL register remains UNKNOWN.
+- **Cross-stream:** Epistemic 2026-12-09 handoff read; depth-sites expected daily handoff path not found, status UNKNOWN. Kraken/FEK/REL remain read-only and unchanged.
+- **Artifacts:** [diagram](DAILY/2026-12-09-sources-03.mmd); [handoff](DAILY/2026-12-09-sources-HANDOFF-03.md). Diagram commit `aa64927e69dae79a2c623dac399cd4f95e548311`; handoff commit `a29b3c9a0ab4d99db0f446a18086cd7a94c76a95`.
+- **Checks:** 30/30 module fetches succeeded; counts recorded; exact Wix hostnames compared to account contexts; daily artifacts require read-back. No tests or CI run because no product code changed.
+- **Blockers / next owner:** Model 2 — resolve exact Wix URL/site IDs, inspect source binaries, find canonical 400 list, classify atlas substance. Depth-sites — provide current handoff path and recursive lineage identifiers. Epistemic — provide read-only FEK/REL export identifiers.
+- **Boundary:** Documentation only. No Wix changes, no shared schema/runtime changes, no Kraken/MEDUZOT/Orchestrator/FEK/REL edits, no PR/merge, no direct model-to-model message. **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
