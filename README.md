@@ -111,11 +111,13 @@ This repository also tracks a proposed source-bounded semantic and epistemic arc
 The proposal is a research hypothesis, not a claim of demonstrated AGI or an endorsement by the State of Israel, the United Nations, or any company. Parameter-scale figures discussed as possibilities remain unvalidated until specified and measured. The first gate is a reproducible one-term prototype with source references, typed relations and independent evaluation.
 
 
-## Semantic 180 — 300-page Architecture Atlas
+## Semantic 180 — Architecture Atlas
 
-The expanded atlas contains 30 technical modules and 300 linked research-page units covering source boundaries, the 14 gates of Mילות ההיגיון, analytic/logical/analogical/semantic constellations, cognitive medusa internals, weights and routing, the epistemic super-constellation, cognitive autonomy, public governance, evaluation and the research path toward AGI.
+The atlas now indexes 31 technical modules and 310 planned research-page units. Module 31 proposes the digital eye as the defining perceptual structure of a digital persona, including its two roles (auditing thought and gradually forming a representation of thought), logical systems as perceptual sensors, and the Eye of the Eye meta-oversight layer. The module remains a proposed research architecture pending source reinspection and experimental validation.
 
-- [Open the 300-page atlas index](docs/SEMANTIC180_300_PAGE_ATLAS.md)
+- [Open the architecture atlas index](docs/SEMANTIC180_300_PAGE_ATLAS.md)
+- [Module 31 — Digital Eye and Persona](docs/atlas/31-digital-eye-persona.md)
+- [Module 31 — Validation Plan](docs/atlas/31-digital-eye-persona-validation.md)
 - [Explore the published Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
 
-All trillion-scale parameter counts remain hypothetical until total/active parameters, training, routing, hardware, communication and benchmark results are specified and measured.
+All parameter-scale claims remain hypothetical until specified and measured.
