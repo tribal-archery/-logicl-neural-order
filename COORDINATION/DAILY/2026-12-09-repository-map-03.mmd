@@ -1,0 +1,22 @@
+flowchart TD
+  SRC["Source corpus / exact passages"]
+  CORE["Non-separable analytic + logical + semantic core"]
+  SL["Semantic Layer"]
+  EL["Epistemic Layer"]
+  GATE{"PASS / FAIL / LOCK"}
+  CTRL["Semantic Controller / controlled stop"]
+  MODELS["Authorized replaceable models"]
+  TRACE["Traceability / provenance"]
+  HUMAN["Human review"]
+  SRC --> CORE --> SL --> EL --> GATE
+  GATE -->|PASS| CTRL
+  GATE -->|FAIL or LOCK| HUMAN
+  CTRL --> MODELS --> TRACE --> HUMAN
+  IDX["MEDUZOT/index.json — 48 entries"]
+  ENGINE["Meduzot processor registry / engine"]
+  KRAKEN["Kraken 0.7 synthetic assembly demo"]
+  IDX --> ENGINE --> KRAKEN
+  MAM["MAM-parsed / MAM-parse"]
+  QD["Qdprojects"]
+  IDX -. "possible source-corpus input — unverified" .-> MAM
+  CORE -. "possible research relation — unverified" .-> QD
