@@ -1,0 +1,33 @@
+# Semantic 180 — Sources & Portfolio Map
+# 2026-12-09 · run 2 · evidence-bounded
+
+flowchart TD
+  M["DEMO_SCOPE_METHODOLOGY_AND_400_SITES.md<br/>Portfolio target: 400 sites"] -->|target only| U["Canonical URL register<br/>UNKNOWN / NOT FOUND in inspected tree"]
+  U -. "no list; no site checks" .-> P["400 records pending identity resolution"]
+
+  PR["SEMANTIC180_PORTAL_REPORT.md<br/>dated 2026-12-06"] --> R1["Cognitive portal role<br/>documented role"]
+  PR --> R2["Makom portal role<br/>documented role"]
+  PR --> R3["Architecture portal role<br/>documented role"]
+  PR -. "does not prove live publication" .-> LIVE["Live URLs / deployment status<br/>UNKNOWN"]
+
+  AT["SEMANTIC180_300_PAGE_ATLAS.md"] --> A["30 modules × 10 planned slots"]
+  A -. "planned count ≠ completed research" .-> Q["Actual populated/researched count<br/>UNKNOWN"]
+  SR["atlas/02-source-registry.md<br/>Research architecture proposal"] -. "proposed mapping" .-> S["Source → boundary → concept"]
+  MK["atlas/22-case-makom.md<br/>Research proposal; validation pending"] -. "candidate case mapping" .-> K["Makom concepts / nodes<br/>primary-source validation pending"]
+
+  KR["Kraken 0.7 branch<br/>1b6e479fc2acb599b7221cc856f2511ced57c579"] --> CUT["9D cut per Meduzah"]
+  CUT --> COMP["27D mean / max / population-SD compilation"]
+  COMP -. "auxiliary signal only" .-> GUARD["Deterministic source/boundary guard"]
+  GUARD --> C["3 claim classes<br/>semantics / interpretation / falsehood"]
+  GUARD --> G["Operational gates<br/>PASS / FAIL / LOCK"]
+  MED["MEDUZOT index<br/>48 scaffold records"] -. "source validation pending" .-> N["Candidate nodes / relations"]
+  N -. "not verified" .-> S
+
+  ORC["NEURAL_ORCHESTRATION/orchestrator.py"] -. "no REL subscription found in inspected file" .-> REL["Live REL integration<br/>UNKNOWN / not demonstrated"]
+
+  classDef verified fill:#e8f4ea,stroke:#39834a,color:#173b20;
+  classDef candidate fill:#fff5dc,stroke:#b88926,color:#523b08;
+  classDef unknown fill:#f5e9e9,stroke:#a44b4b,color:#4a1d1d;
+  class M,PR,AT,SR,MK,KR,MED,ORC verified;
+  class U,P,LIVE,Q,REL unknown;
+  class R1,R2,R3,A,S,K,C,G,CUT,COMP,GUARD,N candidate;
