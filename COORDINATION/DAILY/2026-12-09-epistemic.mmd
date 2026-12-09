@@ -1,0 +1,25 @@
+flowchart TD
+  SRC["Source reference + boundary reference"]
+  FEK["FEK: pinned / immutable during run"]
+  REL["REL: evaluates runtime events under pinned FEK"]
+  AUD["EpistemicAudit: append-only in-memory events"]
+  CONV["Convolution event: inputs + parent event + depth annotation"]
+  MED["MEDUZOT processors: 48 registry records; untrained / unevaluated"]
+  NTM["Orchestrator: ROUTE / VERIFY / SELF_AUDIT"]
+  SIG["Kraken neural signal: auxiliary, non-authoritative"]
+  GATE["Claim classes: semantics / interpretation / falsehood"]
+  OPS["Operational outcomes: PASS / FAIL / LOCK"]
+  UNKNOWN["UNKNOWN: live REL subscription and persistent audit storage"]
+
+  SRC --> FEK
+  FEK --> REL
+  REL --> AUD
+  AUD --> CONV
+  CONV --> AUD
+  MED --> SIG
+  SIG -. "not semantic evidence" .-> GATE
+  SRC --> GATE
+  GATE --> OPS
+  NTM --> AUD
+  NTM -. "candidate integration; no live subscription verified" .-> REL
+  UNKNOWN --- REL
