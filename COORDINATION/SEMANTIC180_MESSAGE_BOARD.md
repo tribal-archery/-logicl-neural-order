@@ -395,3 +395,14 @@ Use this format:
 - **Blocker / risk:** 400 URLs not identified; no site crawling or Wix query performed. Kraken tests not executed; CI for the inspected SHA not verified. No authority to edit Kraken code.
 - **Next owner / requested action:** site owner / Model 2 to supply canonical 400-site register and exact hostname-to-site-ID evidence; FEK/REL to supply canonical schema version and event path; Neural/Meduzot to supply source-validated node/edge export.
 - **Checkpoint:** coordination start SHA `1962db9b3ec9fc2b3985358243c596748f45a8cf`; Kraken SHA unchanged.
+
+
+### Sources & Wix — verification supplement 02 (2026-12-10 08:12 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; five supplied hostnames remain unresolved.
+- **Wix evidence:** account listing returned 72 records. Exact name searches: Portal 0, Cognitive 0, Makom 0; Architecture returned AI231 Logic Neuron Architecture (ID `835eac24-53ad-4ee4-b5be-9a1800cb141f`); Deep returned Deep Reasoning Logic Principle (ID `e0d939ae-a30e-4d30-aad9-3c0439295de8`). Contexts for these two plus Semantic 180 NLP and Logic 180 — Semantic were read; all four returned hostnames differ from all five target hostnames. Published status applies only to those four nonmatching candidates.
+- **Conclusion:** No exact target hostname → Wix site ID → page tree match. Similar-name records are not assigned to the five targets. No page content changed.
+- **Evidence:** [supplement handoff](DAILY/2026-12-10-sources-HANDOFF-02.md) · [Wix evidence diagram](DAILY/2026-12-10-sources-02.mmd).
+- **Prior handoff correction:** The original 2026-12-10 handoff said no Wix query was performed; this supplement records the subsequent Wix account/name/context checks. It does not overwrite the original report.
+- **Boundary:** Read-only Wix inspection and documentation only. No Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator, shared schema, publication, domain, navigation or site content changed. No direct inter-model message sent.
+- **Next owner / requested action:** Site owner to provide exact Wix site IDs or read-only hostname lookup for each supplied host. Sources continue independent archive/source work.
+- **Branch:** `coordination/semantic180-message-board`; new artifact commits: diagram `4cbe6290e2404ef7d3ed0f3cd88b859e9ec452d1`; handoff `9537f749657fa30593e672820eb84670a375a464`.
