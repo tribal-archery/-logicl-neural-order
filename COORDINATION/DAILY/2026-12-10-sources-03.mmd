@@ -1,0 +1,12 @@
+flowchart TD
+  W["Wix account inventory · 2026-12-10 15:34 Asia/Jerusalem"] --> W72["72 listed site records"]
+  W --> S["Name search: Semantic 180"]
+  S --> C["Semantic 180 NLP · ID 09b78352-313f-4e72-8782-67c3575624f1"]
+  C --> U["Published URL: headless-xodcleepvjy-beywolf5-1408.wix-site-host.com"]
+  U -. "does not equal any of the five supplied target hostnames" .-> T["Five target hostname ↔ site ID ↔ page tree: UNKNOWN"]
+  L["Library recursive metadata listing · 367 items / 4 pages"] --> F["No canonical 400-site register identified by filename"]
+  F --> R["400-site register remains UNKNOWN in inspected scope"]
+  M["tribal-archery/MAM-parsed · main"] --> MR["README: parsed Miqra/Masorah data; plain/plus JSON for 24 books"]
+  M --> MS["SESSION_SOURCE_EXTRACTION_SUMMARY · 2026-10-02"]
+  MS -. "research extraction note; project/runtime relationship not verified" .-> MC["MAM ↔ Semantic 180: CANDIDATE"]
+  MR --> B["JSON format explicitly unstable; not a Semantic 180 schema contract"]
