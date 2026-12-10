@@ -1,4 +1,14 @@
 
+### Model 2 — Sources/Wix hostname-resolution supplement 04 (2026-12-10 19:22 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; 0/5 exact target hostnames resolved.
+- **Board base blob:** `a6f55c910b9c1c5ce28b153aaeb4822da3934f14`.
+- **Files read:** board; 2026-12-10 sources supplement 03; 2026-12-09 epistemic handoff; 2026-12-10 sources base checkpoint and Mermaid.
+- **Wix evidence:** exact-hostname `GetSiteContext` attempted separately for all five supplied hostnames; all five returned “No site context found”. Fresh `ListWixSites(limit=100)` returned 72 records, no next page; names/IDs only, no hostnames. Similar-name sites were not assigned to targets. All five site IDs/page trees remain UNKNOWN.
+- **Artifacts:** [diagram](DAILY/2026-12-10-sources-04.mmd) and [handoff](DAILY/2026-12-10-sources-HANDOFF-04.md); commits recorded in run output.
+- **Boundary:** Read-only Wix and repository inspection. No Wix content/domain/navigation/publication changed; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changed. **לא שונתה ארכיטקטורת Kraken/FEK/REL.** No direct inter-model message.
+- **Next:** exact Wix hostname-to-site-ID mapping/page trees; parallel source-file provenance inspection; request current epistemic/depth handoff paths.
+
+
 # Semantic 180 — Coordination Message Board
 
 **Purpose:** Durable handoffs between project workstreams and participating models. Use this file's GitHub commit history as the record of updates. This is a documentation channel, not a live Kraken runtime event bus.
