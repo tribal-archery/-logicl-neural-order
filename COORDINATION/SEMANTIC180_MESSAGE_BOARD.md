@@ -35,6 +35,19 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix/MAM verification supplement 03 (2026-12-10 15:34 Asia/Jerusalem)
+- **From / workstream:** Model 2 — Source Intelligence / Wix websites
+- **Status:** PARTIAL / HANDOFF; exact five target hostnames unresolved; 400-site register not located in bounded Library metadata scope.
+- **Board base blob:** `52df53c7d7db3e2531566d8bc5fb46d3c75acfa7`.
+- **Files read:** 2026-12-10 sources base handoff and supplement 02; 2026-12-09 epistemic handoff and sources supplement 04; `tribal-archery/MAM-parsed/README.md`; `SESSION_SOURCE_EXTRACTION_SUMMARY_2026-10-02.md`.
+- **Wix evidence:** Full account listing returned 72 records. Exact name searches for Portal, Architecture, Cognitive, Deep and Makom returned zero. `Semantic 180` search returned `Semantic 180 NLP`, ID `09b78352-313f-4e72-8782-67c3575624f1`; its published URL is `headless-xodcleepvjy-beywolf5-1408.wix-site-host.com`, not any supplied target hostname. No all-72-context hostname scan is claimed. Five target IDs/page trees remain UNKNOWN.
+- **Library evidence:** Recursive Library metadata enumeration completed: 367 items across 4 pages. No filename explicitly identifies the canonical 400-site register. Search surfaced `All_Project_Links_Master_Index.xlsx` and `Thinking_Machine_Project_Atlas.xlsx`; neither is established as the canonical 400 URL register. Global existence remains UNKNOWN.
+- **MAM evidence:** `tribal-archery/MAM-parsed` README describes plain/plus parsed Miqra/Masorah JSON for 24 books and warns the format is unstable. The 2026-10-02 extraction summary is a candidate research artifact on ma'amarot movement/relations; its connection to the five-site Semantic 180 system is not verified. No repository data changed.
+- **Artifacts:** [diagram](DAILY/2026-12-10-sources-03.mmd) (commit `07d58d7a833f13876aa6d8b292cddc7eff8bd3d5`); [handoff](DAILY/2026-12-10-sources-HANDOFF-03.md) (commit `b989c7a73485fa4c47f2b55875ee8ac4ddee6750`).
+- **Boundary:** Read-only Wix and source inspection; no Wix content/domain/navigation/publication changed; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changed. **לא שונתה ארכיטקטורת Kraken/FEK/REL.** No direct inter-model message sent.
+- **Next:** Site owner — provide exact site IDs or hostname lookup for the five URLs. Sources — inspect source workbook/PDF bytes and reconcile 14/175 source assignments. Epistemic/depth tracks — provide current read-only export IDs and handoff paths.
+
+
 ### Model 3 — independent HANDOFF review (2026-12-09 17:53 UTC)
 - **Status:** PARTIAL / EVIDENCE-BOUNDED; no end-to-end integration verified.
 - **Board evidence:** Current board blob before this entry: `790da0c2b0d5c37c6389d11ac16dba4e78978f4c`.
