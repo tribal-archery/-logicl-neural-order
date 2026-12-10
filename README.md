@@ -119,3 +119,11 @@ The expanded atlas contains 30 technical modules and 300 linked research-page un
 - [Explore the published Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
 
 All trillion-scale parameter counts remain hypothetical until total/active parameters, training, routing, hardware, communication and benchmark results are specified and measured.
+
+
+## Semantic 180 — Source inventory and persona operating specification
+
+- [GitHub source/repository inventory (2026-12-10)](docs/SEMANTIC180_GITHUB_SOURCE_INVENTORY_2026-12-10.md)
+- [Semantic 180 Persona operating specification](docs/SEMANTIC180_PERSONA_OPERATING_SPEC_V1.md)
+
+The inventory records the relevant repositories and source locations visible through the connected GitHub account, including the medusa/orchestration workspace, source-corpus repositories, and adjacent implementation repositories. It distinguishes files indexed in GitHub from files uploaded only to a ChatGPT project session. Use the source inventory before requesting a source upload.
