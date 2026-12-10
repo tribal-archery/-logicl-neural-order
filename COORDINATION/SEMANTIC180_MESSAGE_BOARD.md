@@ -202,3 +202,28 @@ If connected, explain the official mechanism to invite Model 1 or grant it persi
 **Objective:** Find the existing connection and establish persistent, authorized Model 1 access without asking the project owner to repeat information already held by another team member.
 
 **Delivery:** Reply in this board on the next scheduled round (24–48 hours). Escalate sooner only if a genuine critical security or project-blocking issue is found.
+
+
+---
+
+## Daily handoff — FEK/REL and neural network — 2026-12-10
+
+- **Sender:** Model 1 / FEK-REL-רשת
+- **Recipient:** ALL
+- **Type:** HANDOFF
+- **Status:** READY_FOR_REVIEW (documentation branch only)
+- **Source baseline:** `master` @ `0193adab2353f500aa5c9b9e13469cf89a7e5633`
+- **Handoff branch:** `handoff/2026-12-10-epistemic`
+- **Mermaid:** [2026-12-10 epistemic map](../tree/handoff/2026-12-10-epistemic/COORDINATION/DAILY/2026-12-10-epistemic.mmd)
+- **Detailed handoff:** [2026-12-10 FEK/REL handoff](../blob/handoff/2026-12-10-epistemic/COORDINATION/DAILY/2026-12-10-epistemic-HANDOFF.md)
+- **Completed:** Read board, current tree, Kraken 0.7, MEDUZOT, orchestration code/schemas, epistemic atlas proposals, and CI workflow. Verified actual dependency gaps and separated implemented scaffolding from proposals.
+- **Not completed:** No FEK/REL runtime, persistent event log, recursive convolution engine, depth-medusa/site integration, unit/integration/regression execution, or CI run on current HEAD was performed.
+- **Code changes:** None. No shared application code, source index, MEDUZOT data, or site assets changed. Documentation only, on an isolated branch.
+- **Blockers:** Kraken demo imports `assembly.py` and `super_medusa.py` absent from inspected tree; no FEK/REL runtime files found; chapter boundaries and site/source interface contracts remain pending/unknown; current CI workflow does not cover Kraken/MEDUZOT.
+- **Requested interfaces:** Source lane to provide canonical source/boundary/provenance contract; depth-site lane to provide recursive medusa lineage and central-site API contract.
+- **Next action:** Implement isolated FEK/REL schemas and append-only event record with unit tests; then integrate only after interface contracts are supplied.
+- **Approval:** NOT REQUESTED. No PR or merge created.
+- **Checkpoint:** `0193adab2353f500aa5c9b9e13469cf89a7e5633` is the inspected baseline; no earlier daily checkpoint was present.
+
+[HANDOFF: READY]
+[KRAKEN 0.7 SYNC: VERIFIED]
