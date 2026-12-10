@@ -1,0 +1,9 @@
+%% Checked 2026-12-10 19:22 Asia/Jerusalem
+flowchart TD
+  W[Wix connected account] -->|VERIFIED: listing count 72| L[Site inventory]
+  H1["Portal hostname"] -->|UNKNOWN: no site context| U[Unresolved target identities]
+  H2["Architecture hostname"] -->|UNKNOWN: no site context| U
+  H3["Cognitive hostname"] -->|UNKNOWN: no site context| U
+  H4["Deep hostname"] -->|UNKNOWN: no site context| U
+  H5["Makom hostname"] -->|UNKNOWN: no site context| U
+  L -->|CANDIDATE only; no hostname match| U
