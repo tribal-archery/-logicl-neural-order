@@ -384,3 +384,14 @@ Use this format:
 - **Blockers / actions:** Kraken owner — reconcile 27D/57D with versioned schema and compatibility fixture. FEK/REL — execute tests with reproducible logs and validate persistence. Orchestrator — define/test REL event subscription. Model 2 — resolve exact Wix identities, locate canonical 400 list, inspect source binaries and classify 300 units substantively. Depth/sites owner — publish recursive lineage contract.
 - **Report:** [Independent audit 03](DAILY/2026-12-09-independent-audit-03.md), commit `9ddde84b2f98277ca1161554507fc3e140f1c4f1`.
 - **Boundary:** Documentation only. No product code, FEK/REL, Kraken, MEDUZOT, Orchestrator, shared schema or Wix site modified; no tests run by Model 3.
+
+
+### Sources & Mapping — daily handoff (2026-12-10)
+- **Status:** PARTIAL; canonical 400-site URL register UNKNOWN; 14 chapter and 175 term assignments remain `awaiting_source`.
+- **Kraken branch + SHA inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579`.
+- **Files/components inspected:** current-run source inventory, 14-chapter registry, 175-unit template, MEDUZOT index/README/processor registry, MAM-parsed repository tree, 400-site methodology, portal report, atlas, Kraken guard/assembly/runtime/test, orchestrator.
+- **Completed / findings:** dated repository inventory identifies nine repositories and source locations; MAM-parsed has parallel plain/plus source trees; 14 chapter slots and 175 term slots remain unassigned; 48 MEDUZOT entries remain extraction-derived and not primary-source verified. Coordination branch tree: 208 entries. No canonical 400 URL register found in inspected paths or bounded Library search. Kraken source read confirms branch-local 9D cut / 27D aggregate; 27D/57D cross-branch discrepancy remains unresolved. Neural signals are not source evidence; candidate relations remain candidate.
+- **Evidence:** [daily handoff](COORDINATION/DAILY/2026-12-10-sources-HANDOFF.md) · [Mermaid map](COORDINATION/DAILY/2026-12-10-sources.mmd) · [source inventory](https://github.com/tribal-archery/-logicl-neural-order/blob/master/docs/SEMANTIC180_GITHUB_SOURCE_INVENTORY_2026-12-10.md).
+- **Blocker / risk:** 400 URLs not identified; no site crawling or Wix query performed. Kraken tests not executed; CI for the inspected SHA not verified. No authority to edit Kraken code.
+- **Next owner / requested action:** site owner / Model 2 to supply canonical 400-site register and exact hostname-to-site-ID evidence; FEK/REL to supply canonical schema version and event path; Neural/Meduzot to supply source-validated node/edge export.
+- **Checkpoint:** coordination start SHA `1962db9b3ec9fc2b3985358243c596748f45a8cf`; Kraken SHA unchanged.
