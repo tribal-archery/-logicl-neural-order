@@ -1,0 +1,21 @@
+%% Semantic 180 — FEK/REL epistemic lane
+%% Evidence scope: repository master inspected at 0193adab2353f500aa5c9b9e13469cf89a7e5633 on 2026-12-10.
+flowchart TD
+  SRC["Source records / MEDUZOT nodes"] -->|verified file dependency| IDX["MEDUZOT/index.json"]
+  IDX -->|loaded by| REG["MeduzahProcessorRegistry"]
+  REG -->|instantiates independent untrained MLPs| MLP["Per-node MeduzahNetwork"]
+  MLP -->|synthetic outputs in demo| KIN["KRAKEN 0.7 demo entry"]
+  KIN -->|imports absent in inspected tree| MISS["assembly.py / super_medusa.py / requirements.txt: UNKNOWN / MISSING"]
+  ORCH["NEURAL_ORCHESTRATION/orchestrator.py"] -->|uses| AUD["In-memory AuditRecorder"]
+  ORCH -->|checks evidence refs and status| VG["VerificationGate"]
+  TS["task_envelope.schema.json"] -->|schema contract| ORCH
+  RS["result_envelope.schema.json"] -->|schema contract| ORCH
+  EPI["docs/atlas/18-epistemic-state.md"] -.->|CANDIDATE: conceptual relation only| FEK["FEK immutable runtime boundary"]
+  SUP["docs/atlas/19-epistemic-super.md"] -.->|CANDIDATE: conceptual relation only| REL["REL renewable relation layer"]
+  FEK -->|UNKNOWN: no runtime implementation found| EVT["Persistent event log"]
+  REL -->|UNKNOWN: no runtime implementation found| EVT
+  EVT -->|UNKNOWN: no implemented interface found| TRACE["Source/boundary provenance"]
+  TRACE -->|UNKNOWN: no integrated path found| CONFLICT["Contradiction engine"]
+  CONFLICT -->|UNKNOWN: no integrated path found| DEPTH["Recursive depth Meduzot"]
+  DEPTH -->|UNKNOWN: no integrated path found| NET["Integrated neural network"]
+  NET -->|UNKNOWN: no site interface found| SITE["Central-site interface"]
