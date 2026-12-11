@@ -1,0 +1,40 @@
+flowchart TD
+  subgraph SRC["מקורות שנקראו בריצה זו"]
+    P175["PDF דיאגרמות 14/175 — עמ׳ 1–4 מתוך 61"]
+    PM["Semantic180_SN001_Mermaid_Maps.md"]
+    PS["PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md"]
+    PA["Production Architecture v0.9 — 10.12.2026"]
+    PORT["SEMANTIC180_PORTAL_REPORT.md"]
+    ATLAS["300-page Atlas"]
+    R14["14_CHAPTER_MEDUSOT_REGISTRY.md"]
+    R175["175_UNIT_REGISTRY_TEMPLATE.csv"]
+  end
+  subgraph BND["גבולות שנבדקו"]
+    B1["PDF 14/175: תוצר חילוץ/דיאגרמות; אינו מהדורת מקור ראשונית"]
+    B2["14 פרקים: PENDING / awaiting_source"]
+    B3["175 מזהים: שדות term/source/chapter ריקים"]
+    B4["מקום: שתי מדוזות נפרדות — מורה נבוכים / שפה-לוגיקה"]
+    B5["Production v0.9: הצעת ארכיטקטורה, לא מערכת פרוסה"]
+    B6["400 URLs: UNKNOWN — מרשם קנוני לא אותר"]
+  end
+  subgraph CON["מושגים ורשומות"]
+    C1["G01–G03: 23 מזהי מונחים המופיעים ב-PDF"]
+    C2["SN-001: מקום"]
+    C3["FEK קבועה בזמן ריצה"]
+    C4["REL: קשר ייצוגי מוקצה, לא תכונה מובנית"]
+    C5["6 planes / 3 website roles"]
+  end
+  P175 --> B1
+  P175 --> C1
+  R14 --> B2
+  R175 --> B3
+  PM --> C2
+  PS --> B4
+  PA --> B5
+  PA --> C3
+  PA --> C4
+  PORT --> C5
+  ATLAS --> B6
+  B1 -. "CANDIDATE: התאמת מזהי PDF לרישום 175" .-> B3
+  B4 -. "CANDIDATE: cross-link בין עומקים" .-> C2
+  B6 -->|UNKNOWN| C5
