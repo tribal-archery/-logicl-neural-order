@@ -1,0 +1,31 @@
+flowchart TD
+  subgraph S180["tribal-archery/-logicl-neural-order"]
+    SRC["Source registry"]
+    MED["MEDUZOT: 48 records"]
+    ENG["Meduzot PyTorch MLP engine"]
+    KRAKEN["Kraken 0.7 demo"]
+    ORCH["Neural Orchestration V1"]
+    SCHEMA["Task / Result schemas"]
+    VERIFY["Verification Gate"]
+    AUDIT["Audit Recorder"]
+    SRC --> MED --> ENG
+    KRAKEN --> ENG
+    ORCH --> SCHEMA
+    ORCH --> VERIFY --> AUDIT
+  end
+  subgraph OTHER["Additional repositories inspected"]
+    ALO["AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS"]
+    WANGA["Quadruple.../WANGA-LAB"]
+    ARK["Quadruple.../ARK-KERNEL-OVERSIGHT"]
+    AX["AmbassadorOv/SEMANTIC_AXIOM.md"]
+    GUARD["AmbassadorOv/deterministic-source-guard"]
+    AGENT["AmbassadorOv/agent-orchestrator"]
+    MAM["tribal-archery/MAM-parsed"]
+  end
+  ALO -. "candidate orchestrator overlap; separate implementation" .-> ORCH
+  WANGA -. "architecture registry names research execution fabric" .-> S180
+  ARK -. "shared governance gates in handoff docs; runtime link unverified" .-> VERIFY
+  AX -. "not a Semantic Axiom artifact: README identifies GitHub platform-samples" .-> SRC
+  GUARD -. "README stub only; implementation relation unknown" .-> VERIFY
+  AGENT -. "unrelated upstream Orchestrator.inc product; git submodule ao-cloud" .-> ORCH
+  MAM -. "possible source corpus; no runtime import found" .-> MED
