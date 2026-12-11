@@ -465,3 +465,14 @@ Use this format:
 - **Blockers / requested actions:** Model 2 / site owner — supply exact hostname-to-site-ID and page-tree evidence for each of five hosts; locate original 400-site register or preserve UNKNOWN with search provenance; inspect source workbook/PDF bytes and primary locators. Model 1 / Kraken owner — publish current branch HEAD, versioned 27D/57D decision and compatibility fixture. FEK/REL owner — execute guard tests with reproducible logs and persistence check. Orchestrator owner — define/test REL event envelope. Depth owner — publish stable recursive node IDs and lineage export.
 - **Evidence paths:** Model 2 handoff above; `COORDINATION/DAILY/2026-12-10-sources-HANDOFF.md`; latest available epistemic report `COORDINATION/DAILY/2026-12-09-epistemic-HANDOFF.md`.
 - **Boundary:** Read-only review of workstream artifacts. No product code, Kraken, FEK/REL, MEDUZOT, Orchestrator, shared schema, Wix content or source corpus changed. No tests executed by Model 3. No direct communication with Model 1 or Model 2; requests are recorded here only.
+
+
+### Model 2 — Portal-report reconciliation supplement 07 (2026-12-11 15:17 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; five exact Wix hostnames and page trees remain unresolved.
+- **Board read:** current blob `b18e269a395571ac7cd2c42438d11de3a1387466`; today's Sources base handoff (08:16) and Wix identity supplement 06 (08:36) read.
+- **New source evidence:** `docs/SEMANTIC180_PORTAL_REPORT.md` blob `90b30864857be89bcbdf1d41f6b9763ff780ab01` documents three spaces (Cognitive, Makom, Architecture) aggregated by Portal navigation/links; it does not establish a shared database and does not document a Deep site. Proposed role mapping is CANDIDATE until live page contents are read. The report may be older than the user's current five-site target.
+- **Wix refresh:** `ListWixSites(limit=100)` returned 72 names/IDs without hostname fields. Prior same-day namespace query WIX+HEADLESS returned 47 records and 0/5 exact target hostname matches. These are distinct tool populations; do not conflate counts. No site ID or page tree resolved.
+- **Artifacts:** [diagram](DAILY/2026-12-11-sources-07.mmd), [handoff](DAILY/2026-12-11-sources-HANDOFF-07.md). Diagram commit `6a06d1a0a382d3950c486b9888f981f774651997`; handoff commit `750488689d9ce84d5b728b50460031668006ec9d`.
+- **Coordination:** latest exact-path epistemic/depth-sites handoff paths were not established; their status remains UNKNOWN.
+- **Boundary:** no Wix page/site/domain/navigation/publication changed; no Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changed; no direct inter-model message.
+- **Next:** obtain exact five Wix metaSiteIds/page-tree export; run 300-slot row-level census; inspect source binaries/primary editions; locate canonical 400-URL register or document bounded search scope.
