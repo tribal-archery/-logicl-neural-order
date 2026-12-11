@@ -1,0 +1,21 @@
+%% Semantic 180 — FEK/REL and depth integration status
+%% Evidence: master 6e286c1639b158a7b7b135f0408a0b4d823f2a2e; isolated prototype 95c5f4326465bc358798dc7f29c2fb81be632b1d
+flowchart TD
+  FEK["FEKSnapshot: canonical payload + digest"] -->|"captured at start"| RUN["RuntimeSession: fixed snapshot"]
+  REL["RELRelation: immutable lifecycle"] -->|"candidate → verified/rejected gates"| JOURNAL["InMemoryEventJournal: append-only in process"]
+  RUN -->|"run identity available"| JOURNAL
+  SRC["Source locator / boundary contract"] -.->|"UNKNOWN: external contract not received"| REL
+  JOURNAL -->|"hash-chain integrity check"| AUDIT["Journal integrity result"]
+  AUDIT -->|"does not establish source truth"| LIMIT["Prototype boundary"]
+  LIMIT -->|"NOT IMPLEMENTED"| CONFLICT["Contradiction detection"]
+  LIMIT -->|"NOT IMPLEMENTED"| CONV["Recursive convolution"]
+  IDX["MEDUZOT/index.json"] -->|"loaded by"| REG["MeduzahProcessorRegistry"]
+  REG -->|"independent, untrained MLPs"| MED["Neural Meduzot"]
+  MED -.->|"CANDIDATE only; no verified relation promotion"| REL
+  KRAKEN["KRAKEN_0.7/run_demo.py"] -->|"imports"| MISS["assembly.py / super_medusa.py"]
+  MISS -->|"UNKNOWN / absent in inspected master tree"| KRAKEN
+  ORCH["NEURAL_ORCHESTRATION/orchestrator.py"] -->|"uses"| MEMAUD["In-memory AuditRecorder"]
+  REL -.->|"no production caller"| ORCH
+  DEPTH["Recursive depth-Medusa interface"] -.->|"CANDIDATE contract; no implementation"| CONV
+  CONV -.->|"UNKNOWN"| SITE["Central-site integration API"]
+  JOURNAL -.->|"UNKNOWN: no production event interface"| SITE
