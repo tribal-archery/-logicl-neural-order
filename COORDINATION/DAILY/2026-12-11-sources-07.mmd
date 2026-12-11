@@ -1,0 +1,12 @@
+flowchart TD
+  PR["docs/SEMANTIC180_PORTAL_REPORT.md · 2026-12-06 · read 2026-12-11 15:17"] --> ROLE["Portal report: Cognitive + Makom + Architecture roles"]
+  ROLE --> NAV["Portal aggregates the three spaces via navigation/links"]
+  ROLE -. "CANDIDATE: report's three-site model vs user's five-site target" .-> FIVE["Five supplied Wix hostnames"]
+  FIVE --> ID["Exact Wix site IDs: UNKNOWN"]
+  ID --> TREE["Page trees/content: UNKNOWN"]
+  WIX["Wix ListWixSites · 72 names/IDs · 2026-12-11 15:17"] -. "CANDIDATE: account listing lacks hostname mapping" .-> ID
+  Q["Prior account Query Sites · WIX + HEADLESS · 47 records · 2026-12-11 08:36"] --> MATCH["0/5 exact viewUrl matches"]
+  MATCH --> ID
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md · prior inspected index"] --> UNITS["300 planned slots; completion not established"]
+  REG14["14-chapter registry / 175-unit template · prior handoff"] --> PEND["Source assignments pending"]
+  FIVE -. "UNKNOWN: role assignment and inter-site links" .-> ROLE
