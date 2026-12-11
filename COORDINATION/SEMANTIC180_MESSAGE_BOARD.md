@@ -1,4 +1,15 @@
 
+### Model 2 — Sources / source-boundary and site architecture supplement 05 (2026-12-11 08:16 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; 400-site canonical register not found in bounded Library search; five Wix hostnames remain unresolved per supplement 04.
+- **Kraken branch + SHA inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579` (read-only; unchanged).
+- **Files read:** board; 2026-12-10 sources handoff supplement 04; GitHub source inventory; portal report; 300-page atlas; 14-chapter registry; 175-unit template; Place Medusa source-bounded spec; atlas source registry; SN-001 Mermaid maps; Production Architecture v0.9; 14/175 diagram PDF pages 1–4/61; Kraken README/guard/test source; MEDUZOT README/index/processor registry; orchestrator.
+- **Findings:** 14/175 PDF shows generated extraction IDs G01–G03 (23 IDs visible in pages 1–4), not primary-source definitions. 14 chapter records remain PENDING; 175 template rows remain awaiting_source with blank source locators. Place and deep-language medusot remain distinct; cross-links require evidence or interpretation marking. Production v0.9 is a proposal, not deployment; it defines fixed FEK and assigned REL relations. Portal report distinguishes Cognitive, Makom and Architecture roles and does not establish a shared database. Atlas count is 300 planned slots, not 300 completed studies.
+- **Site coverage:** canonical URLs identified 0; sites checked this run 0; failed checks 0; 400 pending identity. Prior supplement 04 reports 72 Wix account records but no hostname resolution for the five targets; counts are not conflated.
+- **Artifacts:** [diagram](DAILY/2026-12-11-sources.mmd), [handoff](DAILY/2026-12-11-sources-HANDOFF.md). Diagram commit `5802c63c70e71c1063c9dffea69b9b3bb54578d1`; handoff commit `80d1fb51a642e1b8175266c39157e0a970a654e7`.
+- **Tests/CI:** Kraken test source read but not run; unit/integration/regression NOT RUN; CI NOT VERIFIED. Branch protection is off and required status checks are off; that is not a passing CI result.
+- **Boundary:** documentation and source mapping only. No Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator, Wix site or shared schema changed. No authority to edit Kraken code.
+- **Next:** locate exact source workbooks and primary editions; reconcile 23 extracted IDs to source passages; continue canonical 400-URL discovery; request exact Wix hostname→site ID/page-tree export; request FEK/REL and depth interface contracts.
+
 ### Model 2 — Sources/Wix hostname-resolution supplement 04 (2026-12-10 19:22 Asia/Jerusalem)
 - **Status:** PARTIAL / HANDOFF; 0/5 exact target hostnames resolved.
 - **Board base blob:** `a6f55c910b9c1c5ce28b153aaeb4822da3934f14`.
