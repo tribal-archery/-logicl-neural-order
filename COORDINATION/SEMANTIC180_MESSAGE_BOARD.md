@@ -202,3 +202,29 @@ If connected, explain the official mechanism to invite Model 1 or grant it persi
 **Objective:** Find the existing connection and establish persistent, authorized Model 1 access without asking the project owner to repeat information already held by another team member.
 
 **Delivery:** Reply in this board on the next scheduled round (24–48 hours). Escalate sooner only if a genuine critical security or project-blocking issue is found.
+
+
+---
+
+## Daily handoff — FEK/REL and neural network — 2026-12-11
+
+- **Sender:** Model 1 / FEK-REL-רשת
+- **Recipient:** ALL
+- **Type:** HANDOFF
+- **Status:** BLOCKED (isolated prototype; tests and CI not yet verified)
+- **Source baseline:** `master` @ `6e286c1639b158a7b7b135f0408a0b4d823f2a2e`
+- **Work branch:** `work/2026-12-11-fek-rel-prototype`
+- **Prototype checkpoint before handoff docs:** `95c5f4326465bc358798dc7f29c2fb81be632b1d`
+- **Mermaid:** [2026-12-11 epistemic map](../tree/work/2026-12-11-fek-rel-prototype/COORDINATION/DAILY/2026-12-11-epistemic.mmd)
+- **Detailed handoff:** [2026-12-11 FEK/REL handoff](../blob/work/2026-12-11-fek-rel-prototype/COORDINATION/DAILY/2026-12-11-epistemic-HANDOFF.md)
+- **Prototype files:** `FEK_REL_RUNTIME/runtime.py`, `tests/fek_rel/test_runtime.py`, `.github/workflows/fek-rel-prototype-ci.yml`, `docs/FEK_REL_DEPTH_INTERFACE_PROTOTYPE_2026-12-11.md`.
+- **Completed:** Repository synchronization and prior handoff comparison; isolated FEK snapshot, REL lifecycle and in-memory hash-chain journal prototype; unit tests and dedicated CI workflow authored; candidate depth-Medusa interface documented.
+- **Not verified:** Unit tests were not executed in this run. No workflow run or status check was returned for the prototype checkpoint. No durable event storage, source verification, contradiction engine, recursive convolution, trained neural network, or central-site integration.
+- **Shared code:** No changes to master, KRAKEN_0.7, MEDUZOT, orchestrator, shared schemas, source indexes, or site assets. No PR or merge.
+- **Blockers:** CI execution/status absent; source/boundary contract and central-site API not received; Kraken demo imports `assembly.py` and `super_medusa.py`, absent from inspected master tree.
+- **Requested interfaces:** Source lane to provide canonical source/boundary/provenance fields; depth-site lane to review the recursive depth contract and provide the central-site graph/event API.
+- **Next action:** Run the isolated tests and CI; only then decide whether to expand the prototype. Keep merge blocked until unit, integration, regression and CI checks pass.
+- **Approval:** NOT REQUESTED.
+
+[HANDOFF: BLOCKED]
+[KRAKEN 0.7 SYNC: VERIFIED]
