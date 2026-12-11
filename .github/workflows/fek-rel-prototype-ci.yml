@@ -1,0 +1,25 @@
+name: FEK REL Prototype CI
+
+on:
+  push:
+    paths:
+      - "FEK_REL_RUNTIME/**"
+      - "tests/fek_rel/**"
+      - ".github/workflows/fek-rel-prototype-ci.yml"
+  pull_request:
+    paths:
+      - "FEK_REL_RUNTIME/**"
+      - "tests/fek_rel/**"
+      - ".github/workflows/fek-rel-prototype-ci.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run FEK/REL prototype tests
+        run: python -m unittest discover -s tests/fek_rel -v
