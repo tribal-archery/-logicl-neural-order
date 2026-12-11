@@ -1,0 +1,16 @@
+%% Checked 2026-12-11 19:48 Asia/Jerusalem
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md · VERIFIED · read this run"] --> MODS["30 indexed module documents · VERIFIED · fetched this run"]
+  MODS --> PROPOSAL["All 30 module headers identify research proposal / validation pending"]
+  ATLAS --> SLOTS["300 planned content slots · not 300 completed studies"]
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md · VERIFIED · read this run"] --> THREE["Cognitive / Makom / Architecture spaces documented"]
+  THREE --> NAV["Portal navigation and links documented"]
+  THREE -. "CANDIDATE: report is dated 2026-12-06 and live site roles not verified" .-> FIVE["Five user-supplied Wix hostnames"]
+  FIVE --> ID["Exact Wix IDs: UNKNOWN"]
+  ID --> PAGES["Page trees and live content: UNKNOWN"]
+  WIX["WIX + HEADLESS account query · 47 records · 2026-12-11 08:36"] --> MATCH["0/5 exact hostname matches"]
+  MATCH --> ID
+  SOURCE["docs/atlas/02-source-registry.md · VERIFIED"] --> BOUNDARY["Source / edition / page / paragraph / quote / version / usage boundary fields proposed"]
+  BOUNDARY -. "CANDIDATE: proposal, not deployed source database" .-> MAP["MASTER WEBSITE MAP implementation"]
+  DEPTH["Depth-sites handoff at expected path: UNKNOWN"] --> MAP
+  EPI["Latest available epistemic handoff: 2026-12-09"] --> EPISTATUS["27D / 57D discrepancy unresolved in that report"]
