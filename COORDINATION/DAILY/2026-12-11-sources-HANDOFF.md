@@ -48,9 +48,9 @@ Five exact Wix hostnames remain unresolved per 2026-12-10 supplement 04. That ha
 ## Change log
 | Change performed | Evidence/file | Check | Cross-track impact |
 |---|---|---|---|
-| Daily source map created | `2026-12-11-sources.mmd` | read-back pending | mapping only |
-| Daily handoff created | this file | read-back pending | source boundaries for other tracks |
-| Board entry planned | board | not yet updated | handoff pointer only |
+| Daily source map created | `2026-12-11-sources.mmd` | read-back verified; blob `a210c5fb72519ee21810ec284d0697b9208961c8` | mapping only |
+| Daily handoff created | this file | read-back verified; blob `d2500fe9a97cd2481a3b3585f0312e4fa9144acc` before this final note | source boundaries for other tracks |
+| Board entry added | `SEMANTIC180_MESSAGE_BOARD.md` | read-back verified; blob `568c20c7bb24cd3f526ef7a214bf58f75c5ba36f` | handoff pointer only |
 
 ## Tomorrow
 1. **P0 — Sources:** locate original workbook candidates by exact Library filename/title; return file ID, version, hash and sheet names. Acceptance: actual workbook bytes read; no filename inference.
