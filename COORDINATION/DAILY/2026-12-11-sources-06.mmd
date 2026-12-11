@@ -1,0 +1,14 @@
+flowchart TD
+  A["Wix account-level Sites API query · 2026-12-11 08:36 Asia/Jerusalem"] --> B["47 sites returned · WIX + HEADLESS namespaces"]
+  B --> C["Exact hostname comparison"]
+  C --> D["0 matches for five supplied hostnames"]
+  D --> E["Portal · UNKNOWN site ID / page tree"]
+  D --> F["Architecture · UNKNOWN site ID / page tree"]
+  D --> G["Cognitive · UNKNOWN site ID / page tree"]
+  D --> H["Deep · UNKNOWN site ID / page tree"]
+  D --> I["Makom · UNKNOWN site ID / page tree"]
+  J["User-provided five hostnames"] --> C
+  K["Prior ListWixSites result · 72 records"] -. "CANDIDATE: earlier listing did not establish HEADLESS completeness" .-> B
+  L["2026-12-11 source handoff 08:16"] --> M["14/175 assignments pending; 300 atlas slots planned; 400 URL register UNKNOWN"]
+  N["Account-level query docs: namespace WIX + HEADLESS"] --> B
+  O["Exact Wix site identity"] --> P["Page tree not inspected · BLOCKED"]
