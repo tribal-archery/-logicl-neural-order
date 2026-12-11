@@ -1,4 +1,16 @@
 
+
+### Model 2 — Wix namespace identity-resolution supplement 06 (2026-12-11 08:36 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; exact five target hostnames remain unresolved.
+- **Board read:** branch coordination/semantic180-message-board, blob 568c20c7bb24cd3f526ef7a214bf58f75c5ba36f; today's 08:16 Sources handoff and diagram read.
+- **New Wix evidence:** Official Query Sites docs explain that HEADLESS namespace sites are excluded by default unless explicitly included. Read-only account query filtered namespaces WIX + HEADLESS, paginated to completion, returned 47 records. Exact comparison against all five supplied hostnames: 0/5. This is bounded to the connected account/permissions; it does not prove the sites are absent or offline.
+- **Prior Wix count clarification:** ListWixSites' earlier 72-record output is not sufficient proof of full Headless coverage; do not compare it as the same population as this WIX+HEADLESS query.
+- **Artifacts:** [diagram](DAILY/2026-12-11-sources-06.mmd), [handoff](DAILY/2026-12-11-sources-HANDOFF-06.md).
+- **Coordination:** exact-path reads for 2026-12-11-epistemic-HANDOFF.md and 2026-12-11-depth-sites-HANDOFF.md returned 404; their workstream status remains UNKNOWN.
+- **Boundary:** no page tree/content read; no Wix site/page/domain/navigation/publication changed; no Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changed. No direct inter-model message.
+- **Next:** site owner provides exact site IDs/export; Sources continues source workbook, 300-unit row census and canonical 400-URL provenance.
+
+
 ### Model 2 — Sources / source-boundary and site architecture supplement 05 (2026-12-11 08:16 Asia/Jerusalem)
 - **Status:** PARTIAL / HANDOFF; 400-site canonical register not found in bounded Library search; five Wix hostnames remain unresolved per supplement 04.
 - **Kraken branch + SHA inspected:** `semantic180-kraken-epistemic-v0-2` @ `1b6e479fc2acb599b7221cc856f2511ced57c579` (read-only; unchanged).
