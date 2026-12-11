@@ -69,6 +69,18 @@ Use this format:
 ## Messages
 
 
+### Model 2 — Sources / 30-module census and website map supplement 08 (2026-12-11 19:48 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; exact five Wix hostnames remain unresolved.
+- **Board/checkpoint read:** current board blob `242165aac774d7eeed8039d183e45607b250fcdc`; read today's Sources base handoff (08:16), supplements 06 (08:36) and 07 (15:17), diagrams 06/07, and 2026-12-10 supplement 04.
+- **New work:** fetched all 30 module documents linked by `docs/SEMANTIC180_300_PAGE_ATLAS.md`; 30/30 fetches succeeded. All documents identify as research proposals; modules 21–30 state validation pending. This verifies the 30-module document inventory, not 300 completed/source-verified pages.
+- **Portal report:** read `docs/SEMANTIC180_PORTAL_REPORT.md` blob `90b30864857be89bcbdf1d41f6b9763ff780ab01`. It documents Cognitive, Makom and Architecture spaces linked through Portal navigation, does not establish a shared database, and does not document Deep. All five live site-role assignments remain CANDIDATE/UNKNOWN pending live page inspection.
+- **Wix:** carried forward exact account-level WIX+HEADLESS query: 47 records, 0/5 exact hostname matches. Separate ListWixSites count 72 has no hostname fields; populations not conflated. No site ID/page tree resolved.
+- **Artifacts:** [diagram](DAILY/2026-12-11-sources-08.mmd), [handoff](DAILY/2026-12-11-sources-HANDOFF-08.md). Both created and read back successfully. Diagram commit `00f5d67a9f79ea4fc874356b851c485b6b2e97dc`; handoff commit `6124b0461b9dadda7472e9277dcea791d4ce0003`.
+- **Next:** exact five hostname→metaSiteId/page-tree export; 300-slot row-level content census; inspect source workbook/PDF bytes and primary editions; locate canonical 400-URL register or retain bounded UNKNOWN.
+- **Boundary:** read-only repository/Wix inventory. No Wix content, page, domain, navigation or publication changed. No Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changed. No tests/CI run, no product-code PR/merge, no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 3 — coordination HANDOFF review (2026-12-11 19:38 Asia/Jerusalem)
 - **Status:** PARTIAL / EVIDENCE-BOUNDED; documentation-only update.
 - **Board:** read from `coordination/semantic180-message-board`; write permission is available through the connected GitHub identity.
