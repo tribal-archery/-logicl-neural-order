@@ -17,7 +17,7 @@ Earlier repository artifacts `lexicon/terms.v0.1.yaml`, the former README, forme
 The Daat edition's contents and preface identify five gates and fourteen chapters:
 - שער ראשון — 3 chapters: ordering and composition of Mishnah/Gemara; generations; unnamed/alias attributions.
 - שער שני — 2 chapters: Talmudic terminology; questions, dialectic, argument and resolution.
-- שער שלישי — 2 chapters: interpretive patterns and rules of Mishnah.
+- שער שלישי — 2 chapters: contents pages identify chapters 1 and 2, but their chapter headings and full content still require extraction.
 - שער רביעי — 4 chapters: hermeneutic measures, roots and methods of derash.
 - שער חמישי — 3 chapters: halakhic decision rules for Tannaim, Amoraim and general pesak.
 
@@ -33,22 +33,35 @@ The Daat edition's contents and preface identify five gates and fourteen chapter
 
 See `lexicon/terms.primary-scan.v0.1.yaml` for term-level locators and summaries.
 
+## Chapter-page status
+Fourteen chapter pages exist under `wiki/chapters/`. They are working pages, not a declaration of complete extraction. Every page remains open until its full chapter has been checked paragraph by paragraph against the Daat text. Chapters whose headings or boundaries are not explicitly given in the contents are marked unknown rather than guessed.
+
+## Isolated neural graph
+- File: `graph/halichot-olam.neural-graph.v0.1.yaml`.
+- Status: `EXTRACTION_IN_PROGRESS`.
+- This graph represents only the internal structure of הליכות עולם.
+- Allowed edges are limited to book-structural relations such as `CONTAINS`, `PRECEDES`, and `SOURCE_LOCATES`.
+- Semantic merging, cross-corpus edges, Kabbalah links, and Gemara corpus links are prohibited at this stage.
+- Node records must preserve exact source text, source locator, extraction status, and separately labelled notes.
+- The earlier epistemic-eye integration contract is not an instruction to merge corpora; no integration is authorized or being performed.
+
 ## Coverage not yet achieved
 - Paragraph-by-paragraph review of all 89 pages.
-- Full inventory of terms, rules, exceptions, and cross-references in all fourteen chapters.
+- Full inventory of terms, rules, exceptions, examples, and cross-references in all fourteen chapters.
 - Complete extraction of all three chapters of Gate 5 and both chapters of Gate 3, including all sub-rules.
 - Cross-check against another print edition or manuscript witness.
 - Review of every rule's scope, trigger, operation, result, exception, and dependencies.
-- Johnson schema/compiler validation and executable implementation.
-- Instantiation of Gemara integration slots with exact tractate/daf/text locators.
+- Validation of the isolated graph against a Johnson runtime/schema.
+- Instantiation of Gemara links; this remains outside the current extraction stage.
 
 ## Verification states
 - `SOURCE_TOPIC`: a subject named by the book structure.
 - `PRIMARY_TEXT_LAYER_CHECKED`: checked against the Daat PDF text layer; not cross-witness verified.
 - `CROSS_WITNESS_VERIFIED`: compared against at least one additional textual witness.
-- `INTEGRATION_SLOT`: a typed place for future Gemara linking; no tractate passage is asserted.
-- `SOURCE_LINKED`: exact Gemara passage located and linked with evidence.
-- `JOHNSON_RULE`: source-backed rule serialized with explicit scope, operation, outcome, exceptions, and provenance.
+- `EXTRACTION_IN_PROGRESS`: partial extraction exists; completeness not established.
+- `EXTRACTED_CHAPTER`: every paragraph in a chapter has been segmented and represented.
+- `REVIEWED_CHAPTER`: extraction reviewed for omissions and locator accuracy against the primary text.
+- `JOHNSON_NODE`: source-backed node serialized with explicit provenance; not a semantic merge.
 
 ## Stop condition
-Do not begin extraction from a tractate until the complete Halichot Olam work has been segmented, its terms and rules extracted across all five gates, and coverage reviewed against the Daat edition. The current 33-record lexicon does not satisfy this condition.
+Do not begin tractate extraction or cross-corpus integration until the complete Halichot Olam work has been segmented, its terms and rules extracted across all five gates, and coverage reviewed against the Daat edition. The current 33-record lexicon does not satisfy this condition.
