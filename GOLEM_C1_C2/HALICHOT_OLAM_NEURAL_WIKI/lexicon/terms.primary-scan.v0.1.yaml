@@ -323,3 +323,64 @@ boundaries:
   - "PRIMARY_TEXT_LAYER_CHECKED פירושו שהקטע נבדק בשכבת הטקסט של מהדורת דעת; אין בכך עדיין קולציה מול צילום כתב-יד או מהדורה אחרת."
   - "יש לשמר את הניסוח המקורי ואת ההקשר לפני המרה לאופרטור Johnson."
   - "אין להשתמש בוויקיטקסט כמקור."
+
+  - id: HO1-012
+    term: "דורות חכמי המשנה"
+    gate: 1
+    chapter: 2
+    source_pages: [9]
+    source_lines: "215-231"
+    source_definition: "המחבר מונה ארבעה עשר דורות של חכמי המשנה, מן שמעון הצדיק ועד רבי יהודה הנשיא וחכמים נוספים."
+    semantic_role: "סיווג דורִי של חכמי המשנה לפי סדר המחבר"
+    constraints: ["אין להסיק יחסי רב ותלמיד מהשתייכות לאותו דור", "שמות קבוצתיים כגון אנשי דורם וזולתם נשארים פתוחים"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-013
+    term: "דורות חכמי הגמרא"
+    gate: 1
+    chapter: 2
+    source_pages: [9, 10]
+    source_lines: "232-241"
+    source_definition: "המחבר מונה שבעה דורות של חכמי הגמרא ומסיים את הדור השביעי ברב כהנא, רפרם בר פפא, אמימר, מר זוטרא, רב אשי ורבינא."
+    semantic_role: "סיווג דורִי של חכמי הגמרא לפי סדר המחבר"
+    constraints: ["אין להוסיף תאריכים או יחסי רב ותלמיד שאינם מפורשים בפרק"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-014
+    term: "סוף הוראה"
+    gate: 1
+    chapter: 2
+    source_pages: [10]
+    source_lines: "239-241"
+    source_definition: "המחבר מכנה את חכמי הדור השביעי של חכמי הגמרא סוף הוראה."
+    semantic_role: "תיחום שכבת חכמי הגמרא לפי לשון המחבר"
+    constraints: ["תחולת הביטוי נשמרת בהקשר פרק ב"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-015
+    term: "רבנן סבוראי"
+    gate: 1
+    chapter: 2
+    source_pages: [10]
+    source_lines: "242-243"
+    source_definition: "קבוצה שהמחבר מציב לאחר האמוראים ומונה בה את רב אחא, רב גביהה ורב אחדבוי, לצד רבים נוספים."
+    semantic_role: "קבוצת חכמים ברצף שלאחר האמוראים"
+    constraints: ["הרשימה פתוחה במפורש: והרבה זולתם"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-016
+    term: "גאונים"
+    gate: 1
+    chapter: 2
+    source_pages: [10]
+    source_lines: "244-245"
+    source_definition: "קבוצת חכמים שהמחבר מציב אחרי רבנן סבוראי ומונה בה את רב יהודה גאון, רבנו נתנאל ורב האיי, לצד חכמים בכל דור ודור."
+    semantic_role: "קבוצת חכמים ברצף שלאחר רבנן סבוראי"
+    constraints: ["הרשימה אינה ממצה לפי לשון המחבר"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-017
+    term: "שלשלת הקבלה"
+    gate: 1
+    chapter: 2
+    source_pages: [10]
+    source_lines: "246-247"
+    source_definition: "המחבר מפנה לשלשלת הקבלה מן התנאים והאמוראים איש מפי איש, הכתובה לדבריו בספר הישר להרמב״ם."
+    semantic_role: "הפניה למקור חיצוני המתואר בידי המחבר"
+    constraints: ["תוכן ספר הישר לא נבדק במסגרת חילוץ זה"]
+    status: "SOURCE_REFERENCE_ONLY"
