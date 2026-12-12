@@ -96,7 +96,7 @@ Do not begin tractate extraction or cross-corpus integration until the complete 
 - Reopened the Daat Mantua 553 PDF and checked the full chapter boundary and text: PDF pages 10–13, source lines 248–345; chapter begins at line 248 and ends before שער שני at line 346.
 - Expanded `wiki/chapters/03-שער-ראשון-פרק-03.md` into seven paragraph-bounded extraction units, preserving the author’s attributions, alternatives, caveats, internal references, and unresolved identities.
 - Added 45 chapter-3 alias/attribution entries to `lexicon/terms.primary-scan.v0.1.yaml`; all are explicitly constrained to `UNRESOLVED_PLACEHOLDER` pending examination of the relevant Talmudic contexts. The prior 39 entries were retained.
-- Added seven source-located chapter-3 extraction-unit nodes and provenance-bearing `CONTAINS` / `HAS_UNIT` relations to the isolated neural graph. No cross-corpus relation was instantiated.
+- Added seven source-located chapter-3 extraction-unit nodes, 45 source-term nodes, and 52 provenance-bearing structural relations to the isolated neural graph. Every newly added node/edge carries a source locator and status. No cross-corpus relation was instantiated.
 - Chapter 3 remains `PARTIAL_SOURCE_GROUNDED`: source text segmentation is recorded, but image-level collation, verification of cited Talmudic occurrences, lexicon deduplication, and whole-book regression remain open.
 - No tractate extraction, Kabbalah integration, or 360-degree mapping was performed.
 - Next source unit: שער שני, פרק א, beginning at PDF page 13, source line 352.
