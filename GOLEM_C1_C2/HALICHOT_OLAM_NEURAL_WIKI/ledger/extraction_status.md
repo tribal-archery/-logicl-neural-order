@@ -65,3 +65,14 @@ Fourteen chapter pages exist under `wiki/chapters/`. They are working pages, not
 
 ## Stop condition
 Do not begin tractate extraction or cross-corpus integration until the complete Halichot Olam work has been segmented, its terms and rules extracted across all five gates, and coverage reviewed against the Daat edition. The current 33-record lexicon does not satisfy this condition.
+
+
+## Automated extraction checkpoint — 2026-12-12
+- Chapter 1 page `wiki/chapters/01-שער-ראשון-פרק-01.md` was expanded with seven source-bounded extraction units, a non-executable Johnson IR block, a Mermaid structure diagram, a context-bound placeholder register, and a multidimensional review table.
+- Source checked for this increment: Daat PDF, PDF pages 5–9, text-layer lines 110–213.
+- Chapter 1 remains `PARTIAL_SOURCE_GROUNDED`; this increment does not certify paragraph-by-paragraph completeness.
+- No new tractate passages were extracted.
+- No semantic merge or cross-corpus edge was created.
+- Repository branch: `research/talmudic-golem-c1-c2`.
+- Commit: `b923fc5cdb96c70c6aea7c9ca71bed6228b00f38`.
+- Next unit: continue paragraph-level coverage audit of chapter 1, then move to the next unreviewed chapter unit; update this ledger and the chapter page in the same change set.
