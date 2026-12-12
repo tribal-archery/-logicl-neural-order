@@ -272,7 +272,7 @@ johnson_graph:
       label_he: "כל מקום ששנה רבן שמעון בן גמליאל במשנתנו"
       lexicon_ref: "HO5-003"
   edges:
-    - {from: "WORK.HALICHOT_OLAM", relation: "AUTHORED_BY", to: "AUTHOR.YES HUA_HALEVI"}
+    - {from: "WORK.HALICHOT_OLAM", relation: "AUTHORED_BY", to: "AUTHOR.YESHUA_HALEVI"}
     - {from: "WORK.HALICHOT_OLAM", relation: "WITNESSED_BY", to: "SOURCE.DAAT_MANTUA_1553"}
     - {from: "WORK.HALICHOT_OLAM", relation: "HAS_PAGE", to: "PAGE.HO_MAIN"}
     - {from: "PAGE.HO_MAIN", relation: "INDEXES", to: "LEXICON.HO_PRIMARY_SCAN_V0_1"}
