@@ -34,5 +34,5 @@
 ## Current checkpoint — 2026-12-12 (chapter 3)
 - Chapter 3 was expanded from Daat PDF pages 10–13, lines 248–345, into seven source-located extraction units.
 - The primary-scan lexicon contains 84 partial records; chapter-3 identities remain unresolved placeholders.
-- The isolated graph now records seven chapter-3 extraction units with source-located structural edges only.
+- The isolated graph now records seven chapter-3 extraction units and 45 source-term nodes, with provenance-bearing structural edges only.
 - Whole-book extraction/review remains incomplete; tractate work remains prohibited.
