@@ -1,0 +1,28 @@
+page_id: JOHNSON.HALICHOT_OLAM.TERM_RESOLUTION_POLICY
+version: 0.1.0
+status: BINDING_EXTRACTION_POLICY
+scope: HALICHOT_OLAM_NEURAL_WIKI
+rule:
+  name: SOURCE_FIRST_PLACEHOLDERS
+  statement: "מונח, כינוי, לשון או כלל שהוראתו אינה מוכרעת מתוך הקטע הנוכחי יישמר כפלייסהולדר. אין לקבע לו פירוש יחיד מתוך ספר הכללים בלבד."
+  required_fields:
+    source_form: "הצורה המדויקת שבמקור"
+    source_locator: "מיקום מדויק"
+    candidate_readings: "רשימת אפשרויות רק אם המקור עצמו מציג אותן; אחרת ריקה"
+    unresolved_questions: "מה עדיין אינו מוכרע"
+    talmudic_evidence_required: "סוגיית תלמוד או מקומות תלמודיים שיידרשו להכרעה"
+    resolution_status: "UNRESOLVED_PLACEHOLDER"
+  resolution_gate:
+    - "איתור כל ההופעות הרלוונטיות בתלמוד"
+    - "בדיקת ההקשר המקומי וההקשרים המקבילים"
+    - "הפרדת זהות, כינוי, תפקיד, נוסח, זמן ומסורת"
+    - "תיעוד קריאות מתחרות בלי למזגן"
+    - "הכרעה רק כאשר הראיות התלמודיות מספיקות; אחרת משאירים פתוח"
+  prohibited:
+    - "המרת פירושו של מחבר הליכות עולם לעובדה תלמודית בלי אימות"
+    - "בחירת משמעות אחת כאשר קיימות כמה אפשרויות"
+    - "השלמת מידע ביוגרפי או כרונולוגי ממקור חיצוני ללא סימון מקור נפרד"
+    - "חיבור סמנטי למאגר אחר בשלב החילוץ"
+  corpus_boundary:
+    semantic_merge: PROHIBITED
+    cross_corpus_edges: PROHIBITED
