@@ -76,3 +76,15 @@ Do not begin tractate extraction or cross-corpus integration until the complete 
 - Repository branch: `research/talmudic-golem-c1-c2`.
 - Commit: `b923fc5cdb96c70c6aea7c9ca71bed6228b00f38`.
 - Next unit: continue paragraph-level coverage audit of chapter 1, then move to the next unreviewed chapter unit; update this ledger and the chapter page in the same change set.
+
+## Automated extraction checkpoint — 2026-12-12 (chapter 2)
+
+- Read the repository README, extraction ledger, source map, isolated neural graph, primary-scan lexicon, main index, and all fourteen existing chapter pages before editing.
+- Reopened the exact Daat PDF source. Chapter 2 boundary and text were checked at PDF pages 9–10, source lines 214–247.
+- Expanded `wiki/chapters/02-שער-ראשון-פרק-02.md` with the full fourteen-generation Tannaitic list, seven-generation Amoraic list, post-Amoraic groups, authorial reference, non-executable Johnson IR, Mermaid structure, unresolved/context-bound terms, and a multidimensional review matrix.
+- Added six source-located lexicon records: `HO1-012` through `HO1-017`.
+- Added chapter 2 extraction-unit nodes and provenance-bearing structural relations to `graph/halichot-olam.neural-graph.v0.1.yaml`. No cross-corpus or semantic edge was created.
+- Chapter 2 remains `PARTIAL_SOURCE_GROUNDED`: text-layer segment extracted; visual scan/cross-witness review and whole-book regression remain open.
+- No tractate extraction, Kabbalah integration, or 360-point mapping was performed.
+- Remaining: paragraph-by-paragraph coverage and review of the other thirteen chapters, full 89-page audit, graph/lexicon validation, and whole-book regression.
+- Next source unit: chapter 3, beginning at PDF page 10, line 248.
