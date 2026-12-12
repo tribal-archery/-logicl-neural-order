@@ -318,6 +318,502 @@ entries:
     semantic_role: "כלל הכרעה עם חריגים ומחלוקת על תוקפו"
     constraints: ["חריגים מפורשים", "יש לשמר דעות החולקות על כלליותו"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E001
+    term: "אחרים אומרים"
+    gate: 1
+    chapter: 3
+    source_pages: [10]
+    pdf_pages: [10]
+    source_lines: "250,256"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי מאיר. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E002
+    term: "יש אומרים"
+    gate: 1
+    chapter: 3
+    source_pages: [10]
+    pdf_pages: [10]
+    source_lines: "250,256"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי נתן. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E003
+    term: "תלמיד אחד לפני רבי עקיבא"
+    gate: 1
+    chapter: 3
+    source_pages: [10]
+    pdf_pages: [10]
+    source_lines: "257,258"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי מאיר. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E004
+    term: "הדנין לפני חכמים"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "260,261"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E005
+    term: "רבותינו שבארץ ישראל"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "262,262"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: ר׳ אבא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E006
+    term: "רבותינו שבבבל"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "263,263"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E007
+    term: "למדין לפני חכמים"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "264,264"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: לוי מרב. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E008
+    term: "דייני גולה"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "265,265"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: קרנא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E009
+    term: "דייני ארץ ישראל"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "266,266"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E010
+    term: "דייני דסורא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "267,267"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E011
+    term: "דייני דפומבדיתא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "268,268"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב פפא בר שמואל. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E012
+    term: "דייני דנהרדעא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "269,269"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב אחא (בגמ׳ אדא) בר מניומי. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E013
+    term: "סבי דסורא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "270,270"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E014
+    term: "סבי דפומבדיתא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "271,271"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E015
+    term: "אמוראי דפומבדיתא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "272,272"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E016
+    term: "אמוראי דנהרדעא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "273,273"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב חמא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E017
+    term: "אמרי בבי רב"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "274,274"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב הונא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E018
+    term: "אמרי במערבא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "275,275"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי ירמיה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E019
+    term: "אמרו עליו במערבא"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "276,276"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי חנינא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E020
+    term: "שלחו מתם"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "277,277"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי אלעזר. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E021
+    term: "סיני"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "278,280"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב יוסף. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E022
+    term: "עוקר הרים"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "279,280"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E023
+    term: "קטינא חריך שקי"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "281,283"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: ר׳ זירא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E024
+    term: "רבא / רבה"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "284,285"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: הבחנה גרפית בין אל״ף לה״א ובין בי״ת רפה לדגושה, וכן הבחנת יחסים בין אביי, רב יוסף ורבה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E025
+    term: "אביי / נחמני"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "286,290"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: המחבר מביא הסבר אחד לכינוי אביי. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E026
+    term: "רב / בר פחתי / חביבי"
+    gate: 1
+    chapter: 3
+    source_pages: [11]
+    pdf_pages: [11]
+    source_lines: "291,294"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: המחבר מציג יחסי משפחה, שמות וכינויי פנייה בין רב לרבי חייא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E027
+    term: "אריוך / שבור מלכא"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "295,297"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: שמואל. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E028
+    term: "שיננא"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "298,298"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: כינוי שבו שמואל קרא לרב יהודה תלמידו. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E029
+    term: "רב יהודה סתם"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "299,299"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רב יהודה בריה דרב יחזקאל. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E030
+    term: "רבה סתם"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "300,300"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבה בר נחמני. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E031
+    term: "רב נחמן סתם"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "301,303"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: לרש״י בגיטין: רב נחמן בר יצחק. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E032
+    term: "רב הונא"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "304,306"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: תלמידו של שמואל. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E033
+    term: "קהלא קדישא"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "307,308"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: טענת זיהוי/ייחוס מרובת אפשרויות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E034
+    term: "בנן של קדושים"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "309,310"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי מנחם בר סימאי. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E035
+    term: "תני רב ספרא משום דבי רבי"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "311,311"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבן גמליאל. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E036
+    term: "רבי יהודה הנשיא"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "312,313"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבנו הקדוש שחיבר המשנה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E037
+    term: "גדול מרב רבי; גדול מרבי רבן; גדול מרבן שמו"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "314,319"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: מדרג כינויים/תארים כפי שמובא בפרק. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E038
+    term: "רב ומר / רבי"
+    gate: 1
+    chapter: 3
+    source_pages: [12]
+    pdf_pages: [12]
+    source_lines: "320,326"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: המחבר מציע הבחנה בין בבל לארץ ישראל ומקשר סמיכה לדיני קנסות. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E039
+    term: "סתם מתניתין / סתם תוספתא / סתם ספרא / סתם ספרי"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "327,333"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: סתם מתניתין: רבי מאיר. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E040
+    term: "ר׳ יהושע סתם / רבי אליעזר סתם / רבי יהודה סתם / רבי שמעון סתם"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "334,337"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי יהושע בן חנניה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E041
+    term: "יוחנן כהן גדול"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "338,338"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: יוחנן בן מתתיה. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E042
+    term: "רבי יהושע בן קרחה"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "339,341"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: בנו של רבי עקיבא. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E043
+    term: "מעשה בחסיד אחד"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "342,342"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: ר׳ יהודה בר אלעאי. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E044
+    term: "ר׳ מאיר / ר׳ נהוראי / ר׳ נחמיה"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "343,344"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: המחבר מציג זיהוי וקישור בין השמות ומפנה לעירובין פרק א. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-HO3.E045
+    term: "רבי אלעזר סתם האמור בגמרא"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    pdf_pages: [13]
+    source_lines: "345,345"
+    source_definition: "המחבר מביא את הייחוס או ההצעה: רבי אלעזר בן פדת. זו טענת מקור ולא הכרעה עצמאית."
+    semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
+    constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+
 boundaries:
   - "זהו חילוץ חלקי בלבד, לא אינדקס מלא של הספר."
   - "PRIMARY_TEXT_LAYER_CHECKED פירושו שהקטע נבדק בשכבת הטקסט של מהדורת דעת; אין בכך עדיין קולציה מול צילום כתב-יד או מהדורה אחרת."
