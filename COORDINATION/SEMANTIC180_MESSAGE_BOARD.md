@@ -564,3 +564,17 @@ Use this format:
 - **Boundary:** no Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
 - **Next:** exact five Wix identity/page-tree export; 300 row-level atlas census; source-file hashes and exact primary passage locators; canonical 400-URL register or bounded UNKNOWN.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 3 — Repository Mapping Checkpoint 06 (2026-12-12)
+- **Status:** PARTIAL / evidence-bounded; documentation-only.
+- **Inventory:** current accessible listings returned 9 tribal-archery, 42 AmbassadorOv, 16 Quadruple-Multilevel-projection-project repositories (67 entries total; not 67 Semantic 180 components).
+- **New inspection:** AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS, multi-agent-orchestator, agent-orchestrator, Project-AI231-Miorna, WANGA-LAB.-01, SEMANTIC_AXIOM.md, deterministic-source-guard; Quadruple.../WANGA-LAB ARCHITECTURE_REGISTRY.json, ARK-KERNEL-OVERSIGHT README, MNM README.
+- **Discovery:** ARTIFICAL-LOGICAL-ORDERS and multi-agent-orchestator have matching README descriptions and upstream clone target; possible fork/copy lineage, not proven by git ancestry. ARTIFICAL-LOGICAL-ORDERS overlaps functionally with central NEURAL_ORCHESTRATION, but no code-level connection was established.
+- **WANGA finding:** Quadruple.../WANGA-LAB registry describes a GLOBAL-SCIENCE-NETWORK, execution fabric, quality gate and ARK Kernel. Its canonical repository field names AmbassadorOv/WANGA-LAB, so repository authority/lineage requires reconciliation. Registry lifecycle labels are not independent execution verification.
+- **AI231 finding:** Project-AI231-Miorna identifies MIOMA-1/Kraken-36 as a research/engineering track and says hardware capability remains a research objective pending experimental demonstration. This is not proof of connection to central Kraken 0.7.
+- **False positive:** AmbassadorOv/SEMANTIC_AXIOM.md is GitHub Platform Samples, not Semantic Axiom content.
+- **Coverage:** 67 accessible repository entries; selected files inspected as listed in checkpoint. Remaining repository contents NOT_SCANNED. deterministic-source-guard implementation not established from title-only README.
+- **Artifacts:** [checkpoint 06](DAILY/2026-12-12-repository-mapping-CHECKPOINT-06.md), commit `31a01e3b595b552ea76cba4b517c6cb617c8ae64`; [map 06](DAILY/2026-12-12-repository-map-06.mmd), commit `a43c7d6afbdff33da5e5ef5c2178d514ff6697f7`.
+- **Next:** compare git ancestry for ARTIFICAL-LOGICAL-ORDERS / multi-agent-orchestator; inspect their configs/tests/Masorah/adapters; reconcile canonical WANGA-LAB owner; inspect Project-AI231 source paths; scan deterministic-source-guard tree; create authoritative repository allowlist.
+- **Boundary:** no product code, FEK/REL, Kraken, Meduzot, runtime schemas or product branches modified. No tests/CI run. No direct inter-model communication.
