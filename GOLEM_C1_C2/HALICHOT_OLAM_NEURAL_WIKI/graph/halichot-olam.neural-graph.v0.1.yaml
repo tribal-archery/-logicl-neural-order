@@ -81,3 +81,37 @@ audit:
   last_reviewed_source_lines: "92-247, 248-345, 352-362, 596-611, 892-916, 1089-1112, 1270-1293, 1294-1302, 1500-1517, 1792-1815, 2092-2114, 2300-2315"
   coverage: "NOT_COMPLETE"
   next_action: "Extract every paragraph and every numbered rule chapter by chapter; update node locators and chapter pages."
+
+extracted_units:
+  - id: HO.CH.02.U1
+    chapter_id: HO.CH.02
+    label: "ארבעה עשר דורות חכמי המשנה"
+    source_locator: {edition: DAAT_MANTUA_1553, pdf_page: 9, lines: "215-231"}
+    status: PRIMARY_TEXT_LAYER_CHECKED
+  - id: HO.CH.02.U2
+    chapter_id: HO.CH.02
+    label: "שבעה דורות חכמי הגמרא"
+    source_locator: {edition: DAAT_MANTUA_1553, pdf_pages: [9, 10], lines: "232-241"}
+    status: PRIMARY_TEXT_LAYER_CHECKED
+  - id: HO.CH.02.U3
+    chapter_id: HO.CH.02
+    label: "רבנן סבוראי"
+    source_locator: {edition: DAAT_MANTUA_1553, pdf_page: 10, lines: "242-243"}
+    status: PRIMARY_TEXT_LAYER_CHECKED
+  - id: HO.CH.02.U4
+    chapter_id: HO.CH.02
+    label: "גאונים"
+    source_locator: {edition: DAAT_MANTUA_1553, pdf_page: 10, lines: "244-245"}
+    status: PRIMARY_TEXT_LAYER_CHECKED
+  - id: HO.CH.02.U5
+    chapter_id: HO.CH.02
+    label: "שלשלת הקבלה — הפניית המחבר"
+    source_locator: {edition: DAAT_MANTUA_1553, pdf_page: 10, lines: "246-247"}
+    status: SOURCE_REFERENCE_ONLY
+relations_with_provenance:
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.02, source_locator: "Daat PDF p.9, line 214", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U1, source_locator: "Daat PDF p.9, lines 215-231", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U2, source_locator: "Daat PDF pp.9-10, lines 232-241", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U3, source_locator: "Daat PDF p.10, lines 242-243", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U4, source_locator: "Daat PDF p.10, lines 244-245", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U5, source_locator: "Daat PDF p.10, lines 246-247", status: SOURCE_REFERENCE_ONLY}
