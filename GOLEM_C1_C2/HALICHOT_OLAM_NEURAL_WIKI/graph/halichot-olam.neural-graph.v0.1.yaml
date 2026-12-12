@@ -1,0 +1,83 @@
+graph_id: HALICHOT_OLAM.NEURAL_GRAPH
+version: 0.1.0
+status: EXTRACTION_IN_PROGRESS
+source:
+  title: "הליכות עולם — כללי הגמרא"
+  author: "ישועה הלוי בן ר' יוסף"
+  edition_note: "על פי מהדורת מנטובה שנ"ג"
+  source_url: "https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf"
+  source_policy:
+    primary_source_only: true
+    wikisource: EXCLUDED
+    wikipedia: NOT_A_PRIMARY_TEXT
+    cross_edition_collation: NOT_PERFORMED
+    visual_scan_collation: NOT_PERFORMED
+graph_policy:
+  semantic_merging: PROHIBITED
+  cross_corpus_edges: PROHIBITED
+  external_corpus_links: PROHIBITED
+  node_creation: "Only from the primary text; preserve the author's own divisions and wording."
+  edge_creation: "Only explicit structural relations within this book: CONTAINS, PRECEDES, SOURCE_LOCATES."
+  interpretation: "Keep commentary and inference in separate fields; never replace source wording."
+  unknowns: "Mark UNKNOWN or NOT_YET_EXTRACTED; do not infer."
+structure:
+  gates:
+    - id: HO.GATE.01
+      label: "שער ראשון"
+      source_lines: "92-345"
+      chapter_ids: [HO.CH.01, HO.CH.02, HO.CH.03]
+      extraction_status: PARTIAL
+    - id: HO.GATE.02
+      label: "שער שני"
+      source_lines: "346-"
+      chapter_ids: [HO.CH.04, HO.CH.05]
+      extraction_status: PARTIAL
+    - id: HO.GATE.03
+      label: "שער שלישי"
+      source_lines: "TOC pages 36-38; body boundaries pending"
+      chapter_ids: [HO.CH.06, HO.CH.07]
+      extraction_status: NOT_YET_EXTRACTED
+    - id: HO.GATE.04
+      label: "שער רביעי"
+      source_lines: "1283-2310"
+      chapter_ids: [HO.CH.08, HO.CH.09, HO.CH.10, HO.CH.11]
+      extraction_status: PARTIAL
+    - id: HO.GATE.05
+      label: "שער חמישי"
+      source_lines: "2311-"
+      chapter_ids: [HO.CH.12, HO.CH.13, HO.CH.14]
+      extraction_status: PARTIAL
+  chapters:
+    - {id: HO.CH.01, gate: HO.GATE.01, title: "כיצד סדרו המשנה בראשונה", source_pages: "5-8", source_lines: "110-213", extraction_status: PARTIAL}
+    - {id: HO.CH.02, gate: HO.GATE.01, title: "דורות חכמי המשנה וחכמי הגמרא", source_pages: "9-10", source_lines: "214-247", extraction_status: PARTIAL}
+    - {id: HO.CH.03, gate: HO.GATE.01, title: "כינויי החכמים", source_pages: "10-12", source_lines: "248-345", extraction_status: PARTIAL}
+    - {id: HO.CH.04, gate: HO.GATE.02, title: "הוראת המלות והלשונות בסוגיות הגמרא", source_pages: "13-22", source_lines: "352-", extraction_status: PARTIAL}
+    - {id: HO.CH.05, gate: HO.GATE.02, title: "קושיות, משא ומתן ומבנה הסוגיה", source_pages: "23-35", source_lines: "TOC page 23; body range pending", extraction_status: PARTIAL}
+    - {id: HO.CH.06, gate: HO.GATE.03, title: UNKNOWN, source_pages: "36-37", source_lines: "pending", extraction_status: NOT_YET_EXTRACTED}
+    - {id: HO.CH.07, gate: HO.GATE.03, title: UNKNOWN, source_pages: "38-44", source_lines: "pending", extraction_status: NOT_YET_EXTRACTED}
+    - {id: HO.CH.08, gate: HO.GATE.04, title: "מנין המידות", source_pages: "47-48", source_lines: "1294-", extraction_status: PARTIAL}
+    - {id: HO.CH.09, gate: HO.GATE.04, title: "דיני השלש עשרה מידות", source_pages: "49-67", source_lines: "pending", extraction_status: PARTIAL}
+    - {id: HO.CH.10, gate: HO.GATE.04, title: "שלשים ושתים מידות", source_pages: "68-74", source_lines: "pending", extraction_status: PARTIAL}
+    - {id: HO.CH.11, gate: HO.GATE.04, title: "דרכי המידות בדרכי המדרשות", source_pages: "75-78", source_lines: "pending", extraction_status: PARTIAL}
+    - {id: HO.CH.12, gate: HO.GATE.05, title: "מי ומי מן התנאים הלכה כמותו", source_pages: "80-81", source_lines: "pending", extraction_status: PARTIAL}
+    - {id: HO.CH.13, gate: HO.GATE.05, title: "כללי הכרעה בין האמוראים", source_pages: "82-83", source_lines: "pending", extraction_status: PARTIAL}
+    - {id: HO.CH.14, gate: HO.GATE.05, title: "כללים ידועים בפסקי הלכות", source_pages: "84-89", source_lines: "pending", extraction_status: PARTIAL}
+relations:
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.01}
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.02}
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.03}
+  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.04}
+  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.05}
+  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.06}
+  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.07}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.08}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.09}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.10}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.11}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.12}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.13}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.14}
+audit:
+  last_reviewed_source_lines: "92-247, 248-345, 352-362, 596-611, 892-916, 1089-1112, 1270-1293, 1294-1302, 1500-1517, 1792-1815, 2092-2114, 2300-2315"
+  coverage: "NOT_COMPLETE"
+  next_action: "Extract every paragraph and every numbered rule chapter by chapter; update node locators and chapter pages."
