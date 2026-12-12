@@ -1,0 +1,157 @@
+page_id: JOHNSON.HALICHOT_OLAM.HO_CH_01
+version: 0.2.0
+status: PARTIAL_PRIMARY_TEXT_EXTRACTION
+language: he
+source:
+  work: "הליכות עולם"
+  author: "ישועה הלוי בן ר' יוסף"
+  edition: "אתר דעת, על פי מהדורת מנטובה שנ״ג"
+  url: "https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf"
+  printed_pages: [5, 9]
+  extracted_source_lines: [162, 270]
+  verification: "PRIMARY_TEXT_LAYER_CHECKED"
+  caveat: "החילוץ מבוסס על שכבת הטקסט; לא בוצעה קולציה מול צילום הדפוס או עד נוסח נוסף."
+chapter:
+  gate: "שער ראשון"
+  chapter_number: 1
+  title_source: "כיצד סדרו המשנה בראשונה"
+  scope_source: "כיצד סדרו המשנה בראשונה, ואיך ניתנה ליכתב באחרונה, וסדר חבורה; חיבור הגמרא וסדורה לרב אשי ורבינא."
+johnson_representation:
+  representation_kind: SOURCE_GROUNDED_KNOWLEDGE_GRAPH
+  semantic_merge: PROHIBITED
+  cross_corpus_edges: PROHIBITED
+  interpretation_policy: "כל שדה פרשני מסומן בנפרד ואינו מחליף את לשון המקור."
+  nodes:
+    - id: HO1.C1.N001
+      kind: CLAIM
+      label: "מסירת תורה שבעל פה"
+      source_text: "וזאת לפנים בישראל התעודה והתורה, היו החכמים ז״ל מקבלים איש מפי איש ולומדים המשנה על פה כאשר נמסרה."
+      locator: {printed_page: 6, pdf_page: 6, lines: [171, 173]}
+      extracted_fields:
+        transmission_mode: "איש מפי איש"
+        learning_mode: "על פה"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N002
+      kind: CLAIM
+      label: "מגילת סתרים"
+      source_text: "שהיו התלמידים עושים סימנים למשנתן וכותבים אותם מפני השכחה המצויה בדברים, והיו מסתירים אותם וקורין לסימנים ההם מגילת סתרים"
+      locator: {printed_page: 6, pdf_page: 6, lines: [173, 174]}
+      extracted_fields:
+        stated_reason: "מפני השכחה המצויה בדברים"
+        concealment: "והיו מסתירים אותם"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N003
+      kind: CLASSIFICATION
+      label: "חמשת חלקי הדינים שבמשנה"
+      source_text: "אלו הם חלקי הדינין שכלל רבנו הקדוש ז״ל בחיבורו"
+      locator: {printed_page: 7, pdf_page: 7, lines: [177, 190]}
+      members:
+        - id: HO1.C1.N003A
+          label: "פירושים מקובלים"
+          source_text: "פירושים מקובלים מפי משה רבנו ע״ה מפי הגבורה ויש להם רמז בכתב ואפשר להוציאם בדרך סברא"
+          locator: {printed_page: 7, pdf_page: 7, lines: [179, 180]}
+        - id: HO1.C1.N003B
+          label: "הלכה למשה מסיני"
+          source_text: "דינים שנאמר בהם הלכה למשה מסיני ולא נלמדו לא מסברא ולא ממידה"
+          locator: {printed_page: 7, pdf_page: 7, lines: [180, 181]}
+        - id: HO1.C1.N003C
+          label: "דינים שהוצאו בסברא והיקש ולימודים"
+          source_text: "דינים שהוציאום על דרך סברא והיקש ושאר לימודים ונפל בהם מחלוקת"
+          locator: {printed_page: 7, pdf_page: 7, lines: [182, 183]}
+        - id: HO1.C1.N003D
+          label: "גזרות"
+          source_text: "הגזרות שתיקנו החכמים בכל דור ודור כדי לעשות סייג לתורה ולגדור"
+          locator: {printed_page: 7, pdf_page: 7, lines: [187, 188]}
+        - id: HO1.C1.N003E
+          label: "הנהגות ותקנות"
+          source_text: "הם ההנהגות והתקנות שהנהיגו הנביאים והחכמים ז״ל"
+          locator: {printed_page: 7, pdf_page: 7, lines: [189, 190]}
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N004
+      kind: KNOWLEDGE_OBJECT
+      label: "משנה"
+      source_text: "וכתב רבנו הקדוש כל הדברים המקובלים והמוסכמים ואשר נפלה בהם מחלוקת בין החכמים איש איש על מקומו לכולם יקרא בשמו"
+      locator: {printed_page: 7, pdf_page: 7, lines: [175, 178]}
+      extracted_fields:
+        compiler_attributed_by_source: "רבנו הקדוש"
+        content_categories: ["מקובלים", "מוסכמים", "מחלוקת בין החכמים"]
+        style_ascribed_by_source: "בלשון קצרה ושפה ברורה"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N005
+      kind: KNOWLEDGE_OBJECT
+      label: "תוספתא"
+      source_text: "לפיכך ראה אחד מתלמידיו לחבר ספר לגלות ולמלאת דברי רבו ולבאר אותיותיו אלה בקרבן, והיא התוספתא. ועייניה תוספת על המשנה וגילוי טעמה."
+      locator: {printed_page: 8, pdf_page: 8, lines: [238, 241]}
+      extracted_fields:
+        attributed_function: ["לגלות", "למלאת דברי רבו", "לבאר"]
+        relation_as_stated: "תוספת על המשנה וגילוי טעמה"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N006
+      kind: KNOWLEDGE_OBJECT
+      label: "ברייתות"
+      source_text: "וכן חברו ר׳ חייא ור׳ אושעיא ברייתות אשר מדברי רבם נשמטות"
+      locator: {printed_page: 8, pdf_page: 8, lines: [241, 244]}
+      extracted_fields:
+        attributed_compilers: ["ר׳ חייא", "ר׳ אושעיא"]
+        source_relation: "מדברי רבם נשמטות"
+        naming_explanation_source: "חוץ ממדרשיו של רבנו הקדוש"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N007
+      kind: KNOWLEDGE_OBJECT
+      label: "גמרא"
+      source_text: "והתעורר רב אשי ... ואסף לכל הסברות והדקדוקים ... וחבר הגמרא"
+      locator: {printed_page: 8, pdf_page: 8, lines: [245, 249]}
+      extracted_fields:
+        attributed_compiler: "רב אשי"
+        associated_authorities_in_context: ["רבינא", "רב אשי"]
+        stated_inputs: ["סברות", "דקדוקים"]
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N008
+      kind: ENUMERATION
+      label: "ארבע תכליות הגמרא לפי המחבר"
+      locator: {printed_page: 8, pdf_page: 8, lines: [248, 257]}
+      members:
+        - {id: HO1.C1.N008A, label: "פירוש טעמי המשנה ופרטיה ומשא ומתן", source_text: "לפרש כל טעמי המשנה ... וכל המשא ומתן שנפל עליה"}
+        - {id: HO1.C1.N008B, label: "פסק דין", source_text: "פסק דין על דעת אחד מהחולקים"}
+        - {id: HO1.C1.N008C, label: "גזרות ותקנות", source_text: "גזרות ותקנות שנעשו מאחר רבנו הקדוש זה עד המחבר"}
+        - {id: HO1.C1.N008D, label: "דרשות ואגדות", source_text: "דרשות ואגדות נושאים מטוב מוסרים ומידות"}
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N009
+      kind: VERSION
+      label: "מהדורא קמא"
+      source_text: "ועשה רב אשי מהגמרא שתי נוסחאות: מהדורא קמא ומהדורה בתרא"
+      locator: {printed_page: 9, pdf_page: 9, lines: [259, 267]}
+      relation_to: HO1.C1.N010
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N010
+      kind: VERSION
+      label: "מהדורה בתרא"
+      source_text: "אחת ארוכה ואחת קצרה, כדרך כל מחבר שמחבר וחוזר ומתקן חיבורו מאריכו ומקצרו"
+      locator: {printed_page: 9, pdf_page: 9, lines: [267, 270]}
+      relation_to: HO1.C1.N009
+      status: PRIMARY_TEXT_LAYER_CHECKED
+    - id: HO1.C1.N011
+      kind: CLAIM
+      label: "תוספת רבנן סבוראי"
+      source_text: "רק רבנן סבוראי שעמדו אחריו הוסיפו בו קצת תוספת כאשר מקובל מפי הגאונים ז״ל"
+      locator: {printed_page: 9, pdf_page: 9, lines: [269, 270]}
+      extracted_fields:
+        attributed_group: "רבנן סבוראי"
+        temporal_relation_source: "שעמדו אחריו"
+        extent_source: "קצת תוספת"
+      status: PRIMARY_TEXT_LAYER_CHECKED
+  edges:
+    - {from: HO1.C1.N003, type: HAS_MEMBER, to: HO1.C1.N003A}
+    - {from: HO1.C1.N003, type: HAS_MEMBER, to: HO1.C1.N003B}
+    - {from: HO1.C1.N003, type: HAS_MEMBER, to: HO1.C1.N003C}
+    - {from: HO1.C1.N003, type: HAS_MEMBER, to: HO1.C1.N003D}
+    - {from: HO1.C1.N003, type: HAS_MEMBER, to: HO1.C1.N003E}
+    - {from: HO1.C1.N005, type: DESCRIBED_AS, to: HO1.C1.N004}
+    - {from: HO1.C1.N006, type: OUTSIDE_COLLECTION_OF, to: HO1.C1.N004}
+    - {from: HO1.C1.N008, type: ENUMERATES, to: HO1.C1.N007}
+    - {from: HO1.C1.N009, type: EARLIER_VERSION_OF, to: HO1.C1.N010}
+    - {from: HO1.C1.N011, type: LATER_ADDITION_TO, to: HO1.C1.N007}
+  open_checks:
+    - "לבדוק את נוסח 'אחת ארוכה ואחת קצרה' מול צילום הדפוס; אין להסיק מכאן לבדו סדר כרונולוגי מפורט מעבר ללשון המחבר."
+    - "לבדוק את היחס בין רבינא לרב אשי לפי המשך הפרק והמקורות שהמחבר מציין; אין להשלים מבחוץ."
+    - "הפרק אינו שלם: נותר לבדוק את המשכו עד גבול הפרק הבא ולייצג את כל הפסקאות."
