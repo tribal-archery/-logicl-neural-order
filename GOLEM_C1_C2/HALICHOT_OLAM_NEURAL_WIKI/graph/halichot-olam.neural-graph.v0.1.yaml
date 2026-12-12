@@ -63,20 +63,20 @@ structure:
     - {id: HO.CH.13, gate: HO.GATE.05, title: "כללי הכרעה בין האמוראים", source_pages: "82-83", source_lines: "pending", extraction_status: PARTIAL}
     - {id: HO.CH.14, gate: HO.GATE.05, title: "כללים ידועים בפסקי הלכות", source_pages: "84-89", source_lines: "pending", extraction_status: PARTIAL}
 relations:
-  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.01}
-  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.02}
-  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.03}
-  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.04}
-  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.05}
-  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.06}
-  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.07}
-  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.08}
-  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.09}
-  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.10}
-  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.11}
-  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.12}
-  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.13}
-  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.14}
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.01, source_locator: "Daat PDF p.2, TOC line 12", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.02, source_locator: "Daat PDF p.2, TOC line 18", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.03, source_locator: "Daat PDF p.2, TOC line 21", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.04, source_locator: "Daat PDF p.2, TOC line 26", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.05, source_locator: "Daat PDF p.2, TOC line 28", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.06, source_locator: "Daat PDF p.2, TOC line 33", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.03, type: CONTAINS, to: HO.CH.07, source_locator: "Daat PDF p.2, TOC line 34", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.08, source_locator: "Daat PDF p.2, TOC line 37", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.09, source_locator: "Daat PDF p.2, TOC line 39", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.10, source_locator: "Daat PDF p.2, TOC line 41", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.04, type: CONTAINS, to: HO.CH.11, source_locator: "Daat PDF p.2-3, TOC lines 43-44", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.12, source_locator: "Daat PDF p.3, TOC lines 63-64", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.13, source_locator: "Daat PDF p.3, TOC lines 65-66", status: PRIMARY_TEXT_LAYER_CHECKED}
+  - {from: HO.GATE.05, type: CONTAINS, to: HO.CH.14, source_locator: "Daat PDF p.3, TOC lines 67-68", status: PRIMARY_TEXT_LAYER_CHECKED}
 audit:
   last_reviewed_source_lines: "92-247, 248-345, 352-362, 596-611, 892-916, 1089-1112, 1270-1293, 1294-1302, 1500-1517, 1792-1815, 2092-2114, 2300-2315"
   coverage: "NOT_COMPLETE"
