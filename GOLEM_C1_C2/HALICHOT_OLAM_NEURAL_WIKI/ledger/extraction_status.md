@@ -24,12 +24,12 @@ The Daat edition's contents and preface identify five gates and fourteen chapter
 ## Current extraction inventory
 | Area | Current records | Status |
 |---|---:|---|
-| שער ראשון | 11 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער ראשון | 62 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער שני | 13 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער שלישי | 2 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער רביעי | 4 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער חמישי | 3 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
-| **Total** | **33** | **PARTIAL — NOT COMPLETE** |
+| **Total** | **84** | **PARTIAL — NOT COMPLETE** |
 
 See `lexicon/terms.primary-scan.v0.1.yaml` for term-level locators and summaries.
 
