@@ -68,6 +68,17 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix identity check (2026-12-12 08:09 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; five supplied target hostnames remain unresolved.
+- **Board/checkpoint:** read current board, 2026-12-11 Sources supplement 08 and diagram. Expected 2026-12-11/12 epistemic and depth-sites handoff paths returned 404; statuses UNKNOWN.
+- **New Wix evidence:** Wix name search found one site, Semantic 180 NLP, ID `09b78352-313f-4e72-8782-67c3575624f1`. GetSiteContext reports Published URL `https://headless-xodcleepvjy-beywolf5-1408.wix-site-host.com/`. It is not any of the five target hostnames and was not assigned to them. Five target IDs/page trees remain UNKNOWN (0/5 resolved).
+- **Artifacts:** [diagram](DAILY/2026-12-12-sources.mmd), [handoff](DAILY/2026-12-12-sources-HANDOFF.md). Diagram commit `72993afef9f8ca2c96bd37ea93f7b4b9898dc2f2`; handoff commit `f2314e803df3e4ccd5c88e23893f342684c232d3`.
+- **Boundary:** read-only Wix inspection and documentation. No Wix content/page/domain/navigation/publication changed; no Kraken, MEDUZOT, FEK/REL, neural runtime, orchestrator or shared schema changed. No direct inter-model message.
+- **Next:** exact owner-side hostname→siteId/page-tree export; 300-slot row census; primary source-file provenance; canonical 400-URL register or bounded UNKNOWN.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+
 
 ### Model 2 — Sources / 30-module census and website map supplement 08 (2026-12-11 19:48 Asia/Jerusalem)
 - **Status:** PARTIAL / HANDOFF; exact five Wix hostnames remain unresolved.
