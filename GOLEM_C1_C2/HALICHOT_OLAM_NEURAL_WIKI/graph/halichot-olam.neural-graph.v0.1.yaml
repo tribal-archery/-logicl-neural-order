@@ -143,3 +143,97 @@ chapter3_extraction_increment:
     cross_corpus_edges: PROHIBITED
     talmudic_occurrence_links: UNINSTANTIATED_SLOTS_ONLY
     abstract_360_links: PROHIBITED
+
+chapter3_lexicon_nodes:
+  nodes:
+    - {id: "LEX.HO1-018", type: SOURCE_TERM, label: "אחרים אומרים", source_locator: "Daat PDF p.10, printed p.10, lines 250,256", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-019", type: SOURCE_TERM, label: "יש אומרים", source_locator: "Daat PDF p.10, printed p.10, lines 250,256", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-020", type: SOURCE_TERM, label: "תלמיד אחד לפני רבי עקיבא", source_locator: "Daat PDF p.10, printed p.10, lines 257,258", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-021", type: SOURCE_TERM, label: "הדנין לפני חכמים", source_locator: "Daat PDF p.11, printed p.11, lines 260,261", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-022", type: SOURCE_TERM, label: "רבותינו שבארץ ישראל", source_locator: "Daat PDF p.11, printed p.11, lines 262,262", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-023", type: SOURCE_TERM, label: "רבותינו שבבבל", source_locator: "Daat PDF p.11, printed p.11, lines 263,263", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-024", type: SOURCE_TERM, label: "למדין לפני חכמים", source_locator: "Daat PDF p.11, printed p.11, lines 264,264", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-025", type: SOURCE_TERM, label: "דייני גולה", source_locator: "Daat PDF p.11, printed p.11, lines 265,265", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-026", type: SOURCE_TERM, label: "דייני ארץ ישראל", source_locator: "Daat PDF p.11, printed p.11, lines 266,266", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-027", type: SOURCE_TERM, label: "דייני דסורא", source_locator: "Daat PDF p.11, printed p.11, lines 267,267", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-028", type: SOURCE_TERM, label: "דייני דפומבדיתא", source_locator: "Daat PDF p.11, printed p.11, lines 268,268", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-029", type: SOURCE_TERM, label: "דייני דנהרדעא", source_locator: "Daat PDF p.11, printed p.11, lines 269,269", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-030", type: SOURCE_TERM, label: "סבי דסורא", source_locator: "Daat PDF p.11, printed p.11, lines 270,270", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-031", type: SOURCE_TERM, label: "סבי דפומבדיתא", source_locator: "Daat PDF p.11, printed p.11, lines 271,271", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-032", type: SOURCE_TERM, label: "אמוראי דפומבדיתא", source_locator: "Daat PDF p.11, printed p.11, lines 272,272", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-033", type: SOURCE_TERM, label: "אמוראי דנהרדעא", source_locator: "Daat PDF p.11, printed p.11, lines 273,273", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-034", type: SOURCE_TERM, label: "אמרי בבי רב", source_locator: "Daat PDF p.11, printed p.11, lines 274,274", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-035", type: SOURCE_TERM, label: "אמרי במערבא", source_locator: "Daat PDF p.11, printed p.11, lines 275,275", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-036", type: SOURCE_TERM, label: "אמרו עליו במערבא", source_locator: "Daat PDF p.11, printed p.11, lines 276,276", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-037", type: SOURCE_TERM, label: "שלחו מתם", source_locator: "Daat PDF p.11, printed p.11, lines 277,277", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-038", type: SOURCE_TERM, label: "סיני", source_locator: "Daat PDF p.11, printed p.11, lines 278,280", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-039", type: SOURCE_TERM, label: "עוקר הרים", source_locator: "Daat PDF p.11, printed p.11, lines 279,280", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-040", type: SOURCE_TERM, label: "קטינא חריך שקי", source_locator: "Daat PDF p.11, printed p.11, lines 281,283", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-041", type: SOURCE_TERM, label: "רבא / רבה", source_locator: "Daat PDF p.11, printed p.11, lines 284,285", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-042", type: SOURCE_TERM, label: "אביי / נחמני", source_locator: "Daat PDF p.11, printed p.11, lines 286,290", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-043", type: SOURCE_TERM, label: "רב / בר פחתי / חביבי", source_locator: "Daat PDF p.11, printed p.11, lines 291,294", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-044", type: SOURCE_TERM, label: "אריוך / שבור מלכא", source_locator: "Daat PDF p.12, printed p.12, lines 295,297", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-045", type: SOURCE_TERM, label: "שיננא", source_locator: "Daat PDF p.12, printed p.12, lines 298,298", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-046", type: SOURCE_TERM, label: "רב יהודה סתם", source_locator: "Daat PDF p.12, printed p.12, lines 299,299", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-047", type: SOURCE_TERM, label: "רבה סתם", source_locator: "Daat PDF p.12, printed p.12, lines 300,300", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-048", type: SOURCE_TERM, label: "רב נחמן סתם", source_locator: "Daat PDF p.12, printed p.12, lines 301,303", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-049", type: SOURCE_TERM, label: "רב הונא", source_locator: "Daat PDF p.12, printed p.12, lines 304,306", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-050", type: SOURCE_TERM, label: "קהלא קדישא", source_locator: "Daat PDF p.12, printed p.12, lines 307,308", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-051", type: SOURCE_TERM, label: "בנן של קדושים", source_locator: "Daat PDF p.12, printed p.12, lines 309,310", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-052", type: SOURCE_TERM, label: "תני רב ספרא משום דבי רבי", source_locator: "Daat PDF p.12, printed p.12, lines 311,311", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-053", type: SOURCE_TERM, label: "רבי יהודה הנשיא", source_locator: "Daat PDF p.12, printed p.12, lines 312,313", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-054", type: SOURCE_TERM, label: "גדול מרב רבי; גדול מרבי רבן; גדול מרבן שמו", source_locator: "Daat PDF p.12, printed p.12, lines 314,319", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-055", type: SOURCE_TERM, label: "רב ומר / רבי", source_locator: "Daat PDF p.12, printed p.12, lines 320,326", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-056", type: SOURCE_TERM, label: "סתם מתניתין / סתם תוספתא / סתם ספרא / סתם ספרי", source_locator: "Daat PDF p.13, printed p.13, lines 327,333", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-057", type: SOURCE_TERM, label: "ר׳ יהושע סתם / רבי אליעזר סתם / רבי יהודה סתם / רבי שמעון סתם", source_locator: "Daat PDF p.13, printed p.13, lines 334,337", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-058", type: SOURCE_TERM, label: "יוחנן כהן גדול", source_locator: "Daat PDF p.13, printed p.13, lines 338,338", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-059", type: SOURCE_TERM, label: "רבי יהושע בן קרחה", source_locator: "Daat PDF p.13, printed p.13, lines 339,341", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-060", type: SOURCE_TERM, label: "מעשה בחסיד אחד", source_locator: "Daat PDF p.13, printed p.13, lines 342,342", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-061", type: SOURCE_TERM, label: "ר׳ מאיר / ר׳ נהוראי / ר׳ נחמיה", source_locator: "Daat PDF p.13, printed p.13, lines 343,344", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: "LEX.HO1-062", type: SOURCE_TERM, label: "רבי אלעזר סתם האמור בגמרא", source_locator: "Daat PDF p.13, printed p.13, lines 345,345", status: PRIMARY_TEXT_LAYER_CHECKED}
+  relations_with_provenance:
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-018", source_locator: "Daat PDF p.10, lines 250,256", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-019", source_locator: "Daat PDF p.10, lines 250,256", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-020", source_locator: "Daat PDF p.10, lines 257,258", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-021", source_locator: "Daat PDF p.11, lines 260,261", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-022", source_locator: "Daat PDF p.11, lines 262,262", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-023", source_locator: "Daat PDF p.11, lines 263,263", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-024", source_locator: "Daat PDF p.11, lines 264,264", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-025", source_locator: "Daat PDF p.11, lines 265,265", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-026", source_locator: "Daat PDF p.11, lines 266,266", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-027", source_locator: "Daat PDF p.11, lines 267,267", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-028", source_locator: "Daat PDF p.11, lines 268,268", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-029", source_locator: "Daat PDF p.11, lines 269,269", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-030", source_locator: "Daat PDF p.11, lines 270,270", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-031", source_locator: "Daat PDF p.11, lines 271,271", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-032", source_locator: "Daat PDF p.11, lines 272,272", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-033", source_locator: "Daat PDF p.11, lines 273,273", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-034", source_locator: "Daat PDF p.11, lines 274,274", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-035", source_locator: "Daat PDF p.11, lines 275,275", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-036", source_locator: "Daat PDF p.11, lines 276,276", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-037", source_locator: "Daat PDF p.11, lines 277,277", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-038", source_locator: "Daat PDF p.11, lines 278,280", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-039", source_locator: "Daat PDF p.11, lines 279,280", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-040", source_locator: "Daat PDF p.11, lines 281,283", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-041", source_locator: "Daat PDF p.11, lines 284,285", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-042", source_locator: "Daat PDF p.11, lines 286,290", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-043", source_locator: "Daat PDF p.11, lines 291,294", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-044", source_locator: "Daat PDF p.12, lines 295,297", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-045", source_locator: "Daat PDF p.12, lines 298,298", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-046", source_locator: "Daat PDF p.12, lines 299,299", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-047", source_locator: "Daat PDF p.12, lines 300,300", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-048", source_locator: "Daat PDF p.12, lines 301,303", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-049", source_locator: "Daat PDF p.12, lines 304,306", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-050", source_locator: "Daat PDF p.12, lines 307,308", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-051", source_locator: "Daat PDF p.12, lines 309,310", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-052", source_locator: "Daat PDF p.12, lines 311,311", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-053", source_locator: "Daat PDF p.12, lines 312,313", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-054", source_locator: "Daat PDF p.12, lines 314,319", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-055", source_locator: "Daat PDF p.12, lines 320,326", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-056", source_locator: "Daat PDF p.13, lines 327,333", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-057", source_locator: "Daat PDF p.13, lines 334,337", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-058", source_locator: "Daat PDF p.13, lines 338,338", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-059", source_locator: "Daat PDF p.13, lines 339,341", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-060", source_locator: "Daat PDF p.13, lines 342,342", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-061", source_locator: "Daat PDF p.13, lines 343,344", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-062", source_locator: "Daat PDF p.13, lines 345,345", status: PRIMARY_TEXT_LAYER_CHECKED}
