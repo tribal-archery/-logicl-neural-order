@@ -1,43 +1,54 @@
 # Extraction ledger — הליכות עולם
 
-## Source inspected
+## Authoritative working source
+- Work: הליכות עולם.
+- Author as given in the Daat edition: ישועה הלוי בן ר' יוסף.
+- Edition: אתר דעת, מהדורה על פי מנטובה שנ״ג.
+- Source: https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf
+- Extent: 89 pages; PDF text layer inspected.
+- Source policy: Daat edition only for current extraction.
+- Wikisource: explicitly excluded; no extraction, corroboration, or adjudication may rely on it.
+- Uploaded Wikipedia article PDF: secondary three-page article, not the book; excluded from source authority.
 
-- Primary edition anchor located: אתר דעת, הליכות עולם, על פי מהדורת מנטובה שנ״ג. The site exposes PDF and Word versions.
-- Auxiliary full-text transcription located on Wikisource. The transcription explicitly marks itself "לא בדוק" and the work page says the text is incomplete.
-- The primary PDF is indexed by the search source, but direct download/inspection of the scan has not yet succeeded in this runtime.
-- Therefore the entries below are extracted from the visible Wikisource transcription and remain pending line-by-line verification against the primary scan.
+## Retraction / supersession
+Earlier repository artifacts `lexicon/terms.v0.1.yaml`, the former README, former graph, and former ledger included material derived from Wikisource and/or a secondary Wikipedia article. They are superseded for source authority and must not be used as evidence. The current primary-source lexicon is `lexicon/terms.primary-scan.v0.1.yaml`.
 
-## Extracted
+## Book structure
+The Daat edition's contents and preface identify five gates and fourteen chapters:
+- שער ראשון — 3 chapters: ordering and composition of Mishnah/Gemara; generations; unnamed/alias attributions.
+- שער שני — 2 chapters: Talmudic terminology; questions, dialectic, argument and resolution.
+- שער שלישי — 2 chapters: interpretive patterns and rules of Mishnah.
+- שער רביעי — 4 chapters: hermeneutic measures, roots and methods of derash.
+- שער חמישי — 3 chapters: halakhic decision rules for Tannaim, Amoraim and general pesak.
 
-| Area | Extraction | Status |
-|---|---|---|
-| Bibliographic/domain map | Five gates and their general subjects | TRANSCRIPTION_PENDING_PRINT_CHECK |
-| שער שני, פרק א | 17 terms/expressions, including מתיבי, רמינהי, אתקפתא, מתקיף, הויה, והתנן/והתניא, תנן, קא סלקא דעתך, וסברוה, ודקארי לה אמאי קארי לה, איבעיא להו, במאי קא מיפלגי, מאי בינייהו/איכא בינייהו, תסתיים, לימא כתנאי, מאי הוי עלה, איני והא | TRANSCRIPTION_PENDING_PRINT_CHECK |
-| שער שלישי, פרק א | 3 terms/interpretive rules: סתם הוראה לקולא; כדברי פלוני; לשון שוה בשני מקומות | TRANSCRIPTION_PENDING_PRINT_CHECK |
-| שער חמישי, פרק א | 6 decision rules: הלכה כרבי מחברו ולא מחבריו; הלכה כרבי יוסי מחברו ולא מחבריו; הלכה כבית הלל; כלל רבן שמעון בן גמליאל וחריגיו; דבר שאינו מתכוין; מלאכה שאינה צריכה לגופה | TRANSCRIPTION_PENDING_PRINT_CHECK |
+## Current extraction inventory
+| Area | Current records | Status |
+|---|---:|---|
+| שער ראשון | 11 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער שני | 13 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער שלישי | 2 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער רביעי | 4 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער חמישי | 3 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| **Total** | **33** | **PARTIAL — NOT COMPLETE** |
 
-## Lexicon artifact
+See `lexicon/terms.primary-scan.v0.1.yaml` for term-level locators and summaries.
 
-`lexicon/terms.v0.1.yaml` contains 26 initial entries with source wording summaries, semantic type, trigger, operation, constraints, and source locators. It is a partial extraction, not a complete inventory of the book.
+## Coverage not yet achieved
+- Paragraph-by-paragraph review of all 89 pages.
+- Full inventory of terms, rules, exceptions, and cross-references in all fourteen chapters.
+- Complete extraction of all three chapters of Gate 5 and both chapters of Gate 3, including all sub-rules.
+- Cross-check against another print edition or manuscript witness.
+- Review of every rule's scope, trigger, operation, result, exception, and dependencies.
+- Johnson schema/compiler validation and executable implementation.
+- Instantiation of Gemara integration slots with exact tractate/daf/text locators.
 
-## Not yet extracted or verified
-
-- Full term inventory of all five gates and all chapters.
-- Complete paragraph-by-paragraph coverage of the work.
-- Verification of every transcription entry against the primary printed scan.
-- Collation against a second print or manuscript witness.
-- Johnson runtime validation and executable operator implementation.
-- Rule hierarchy and dependency links across the whole work.
-
-## Promotion statuses
-
-- SOURCE_TOPIC: a subject domain named by a source.
-- ARTICLE_REPORTED: a bibliographic or historical statement reported by a secondary article.
-- TRANSCRIPTION_PENDING_PRINT_CHECK: extracted from an explicitly unchecked Wikisource transcription.
-- TEXT_VERIFIED: checked against an identified primary edition image/text.
-- CROSS_WITNESS_VERIFIED: checked against at least one additional textual witness.
-- JOHNSON_RULE: a text-verified rule serialized with explicit scope, operation, outcome, exceptions, and provenance.
+## Verification states
+- `SOURCE_TOPIC`: a subject named by the book structure.
+- `PRIMARY_TEXT_LAYER_CHECKED`: checked against the Daat PDF text layer; not cross-witness verified.
+- `CROSS_WITNESS_VERIFIED`: compared against at least one additional textual witness.
+- `INTEGRATION_SLOT`: a typed place for future Gemara linking; no tractate passage is asserted.
+- `SOURCE_LINKED`: exact Gemara passage located and linked with evidence.
+- `JOHNSON_RULE`: source-backed rule serialized with explicit scope, operation, outcome, exceptions, and provenance.
 
 ## Stop condition
-
-No tractate corpus is to be ingested as the next research stage until the full Halichot Olam text has been segmented, every term/rule extracted, and the extraction reviewed against the primary edition. The present partial lexicon does not satisfy this stop condition.
+Do not begin extraction from a tractate until the complete Halichot Olam work has been segmented, its terms and rules extracted across all five gates, and coverage reviewed against the Daat edition. The current 33-record lexicon does not satisfy this condition.
