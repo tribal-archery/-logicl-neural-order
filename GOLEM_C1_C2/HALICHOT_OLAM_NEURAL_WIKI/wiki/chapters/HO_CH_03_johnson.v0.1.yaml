@@ -1,0 +1,278 @@
+page_id: JOHNSON.HALICHOT_OLAM.HO_CH_03
+version: 0.1.0
+status: PRIMARY_TEXT_EXTRACTED_WITH_UNRESOLVED_IDENTITIES
+language: he
+source:
+  work: "הליכות עולם"
+  author: "ישועה הלוי בן ר' יוסף"
+  edition: "אתר דעת, על פי מהדורת מנטובה שנ״ג"
+  url: "https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf"
+  printed_pages: [10, 13]
+  pdf_pages: [10, 13]
+  source_lines: [248, 345]
+  verification: "PRIMARY_TEXT_LAYER_CHECKED"
+  caveat: "נבדקה שכבת הטקסט; לא בוצעה קולציה מול צילום הדפוס. מקומות תלמודיים המוזכרים בגוף הפרק טרם נבדקו אחד-אחד."
+chapter:
+  gate: "שער ראשון"
+  chapter_number: 3
+  title_source: "בכנויי החכמים אשר לא נקבו בשמות"
+johnson_representation:
+  representation_kind: SOURCE_GROUNDED_KNOWLEDGE_GRAPH
+  semantic_merge: PROHIBITED
+  cross_corpus_edges: PROHIBITED
+  interpretation_policy: "כל זיהוי בפרק הוא תחילה טענת המחבר או דעה שהוא מביא. אין להפוך אותו לזהות מוכרעת בלי בדיקת ההופעות בתלמוד."
+  entries:
+    - id: HO3.E001
+      source_form: "אחרים אומרים"
+      source_claim: "רבי מאיר"
+      competing_source_claims: ["המחבר מביא קושיה: נמצאים מקומות שבהם 'אחרים' ורבי מאיר מופיעים יחד", "המחבר מביא בכריתות אפשרות שהכינוי קשור לדברי רבי מאיר בשם אלישע בן אבויה המכונה אחר", "התוספות כתבו: הך אחרים אינו רבי מאיר"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 10, pdf_page: 10, lines: [250, 256]}
+      talmudic_evidence_required: ["הוריות", "כריתות", "כל המקומות שבהם מופיע 'אחרים אומרים'"]
+    - id: HO3.E002
+      source_form: "יש אומרים"
+      source_claim: "רבי נתן"
+      competing_source_claims: ["המחבר מציין שיש מקומות שבהם 'יש אומרים' אינו רבי נתן"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 10, pdf_page: 10, lines: [250, 256]}
+      talmudic_evidence_required: ["כל המקומות שבהם מופיע 'יש אומרים'", "הקשר הוריות כפי שמובא בפרק"]
+    - id: HO3.E003
+      source_form: "תלמיד אחד לפני רבי עקיבא"
+      source_claim: "רבי מאיר"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 10, pdf_page: 10, lines: [257, 258]}
+      talmudic_evidence_required: ["עירובין פרק א וההופעות המקבילות"]
+    - id: HO3.E004
+      source_form: "הדנין לפני חכמים"
+      source_claim: ["שמעון בן עזאי", "שמעון בן זומא", "חנן המצרי", "חנניה"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [260, 261]}
+    - id: HO3.E005
+      source_form: "רבותינו שבארץ ישראל"
+      source_claim: "ר׳ אבא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [262, 262]}
+    - id: HO3.E006
+      source_form: "רבותינו שבבבל"
+      source_claim: ["רב", "שמואל"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [263, 263]}
+    - id: HO3.E007
+      source_form: "למדין לפני חכמים"
+      source_claim: "לוי מרב"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [264, 264]}
+    - id: HO3.E008
+      source_form: "דייני גולה"
+      source_claim: "קרנא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [265, 265]}
+    - id: HO3.E009
+      source_form: "דייני ארץ ישראל"
+      source_claim: ["רבי אמי", "רבי אסי"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [266, 266]}
+    - id: HO3.E010
+      source_form: "דייני דסורא"
+      source_claim: ["רב הונא", "רבי יצחק"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [267, 267]}
+    - id: HO3.E011
+      source_form: "דייני דפומבדיתא"
+      source_claim: "רב פפא בר שמואל"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [268, 268]}
+    - id: HO3.E012
+      source_form: "דייני דנהרדעא"
+      source_claim: "רב אחא (בגמ׳ אדא) בר מניומי"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [269, 269]}
+      unresolved_questions: ["האם אחא/אדא הוא חילוף נוסח, מסורת זיהוי או הבחנה אחרת?"]
+    - id: HO3.E013
+      source_form: "סבי דסורא"
+      source_claim: ["רב הונא", "רב חסדא"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [270, 270]}
+    - id: HO3.E014
+      source_form: "סבי דפומבדיתא"
+      source_claim: ["עיפא", "אבימי בני רחבה"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [271, 271]}
+    - id: HO3.E015
+      source_form: "אמוראי דפומבדיתא"
+      source_claim: ["רבה", "רב יוסף"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [272, 272]}
+    - id: HO3.E016
+      source_form: "אמוראי דנהרדעא"
+      source_claim: "רב חמא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [273, 273]}
+    - id: HO3.E017
+      source_form: "אמרי בבי רב"
+      source_claim: "רב הונא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [274, 274]}
+    - id: HO3.E018
+      source_form: "אמרי במערבא"
+      source_claim: "רבי ירמיה"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [275, 275]}
+    - id: HO3.E019
+      source_form: "אמרו עליו במערבא"
+      source_claim: "רבי חנינא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [276, 276]}
+    - id: HO3.E020
+      source_form: "שלחו מתם"
+      source_claim: "רבי אלעזר"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [277, 277]}
+    - id: HO3.E021
+      source_form: "סיני"
+      source_claim: "רב יוסף"
+      source_explanation: "המחבר מסביר שהיה בקי במשניות כנתינתם מסיני"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [278, 280]}
+    - id: HO3.E022
+      source_form: "עוקר הרים"
+      source_claim: "רבה"
+      source_explanation: "המחבר מסביר שהיה חריף ומפולפל"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [279, 280]}
+    - id: HO3.E023
+      source_form: "קטינא חריך שקי"
+      source_claim: "ר׳ זירא"
+      source_explanation: "המחבר מביא סיפור הסבר ומוסיף ש'קטינא' משום שהיה איש קטן"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [281, 283]}
+      talmudic_evidence_required: ["בבא מציעא, פרק השוכר", "ההופעה שעליה נשען סיפור הכינוי"]
+    - id: HO3.E024
+      source_form: "רבא / רבה"
+      source_claim: "הבחנה גרפית בין אל״ף לה״א ובין בי״ת רפה לדגושה, וכן הבחנת יחסים בין אביי, רב יוסף ורבה"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [284, 285]}
+      unresolved_questions: ["האם כל הופעה ניתנת להכרעה על פי כתיב בלבד?", "אילו חריגים או חילופי נוסח קיימים?"]
+    - id: HO3.E025
+      source_form: "אביי / נחמני"
+      source_claims: ["המחבר מביא הסבר אחד לכינוי אביי", "המחבר מביא דעה הפוכה על השם המקורי והכינוי נחמני", "המחבר מפנה לרש״י בגיטין"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [286, 290]}
+    - id: HO3.E026
+      source_form: "רב / בר פחתי / חביבי"
+      source_claim: "המחבר מציג יחסי משפחה, שמות וכינויי פנייה בין רב לרבי חייא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 11, pdf_page: 11, lines: [291, 294]}
+      unresolved_questions: ["האם 'בר פחתי' הוא תואר ייחוס, כינוי כבוד או לשון אחרת בהקשר?", "האם 'חביבי' משמש כאן קרבה משפחתית או חיבה?"]
+    - id: HO3.E027
+      source_form: "אריוך / שבור מלכא"
+      source_claim: "שמואל"
+      competing_source_claims: ["המחבר מציע קשר להלכה בדיני ממונות ולדינא דמלכותא", "המחבר מציע הסבר חלופי על פי אריוך מלך אלסר"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [295, 297]}
+    - id: HO3.E028
+      source_form: "שיננא"
+      source_claim: "כינוי שבו שמואל קרא לרב יהודה תלמידו"
+      source_explanation: "חכם מחודד"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [298, 298]}
+    - id: HO3.E029
+      source_form: "רב יהודה סתם"
+      source_claim: "רב יהודה בריה דרב יחזקאל"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [299, 299]}
+    - id: HO3.E030
+      source_form: "רבה סתם"
+      source_claim: "רבה בר נחמני"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [300, 300]}
+    - id: HO3.E031
+      source_form: "רב נחמן סתם"
+      source_claims: ["לרש״י בגיטין: רב נחמן בר יצחק", "לתוספות: רב נחמן בר יעקב"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [301, 303]}
+    - id: HO3.E032
+      source_form: "רב הונא"
+      source_claims: ["תלמידו של שמואל", "רב הונא אחר שהיה רבו של שמואל"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [304, 306]}
+    - id: HO3.E033
+      source_form: "קהלא קדישא"
+      source_claim: ["ר׳ שמעון בן מנסיא", "ר׳ יוסי בן משולם"]
+      source_explanation: "המחבר מביא חלוקת זמן לשלישים: תורה, תפילה, מלאכה"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [307, 308]}
+    - id: HO3.E034
+      source_form: "בנן של קדושים"
+      source_claim: "רבי מנחם בר סימאי"
+      source_explanation: "המחבר מפנה לעבודה זרה ומביא הסבר על הימנעות מהסתכלות בצורת מטבע"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [309, 310]}
+    - id: HO3.E035
+      source_form: "תני רב ספרא משום דבי רבי"
+      source_claim: "רבן גמליאל"
+      source_explanation: "המחבר מייחס לו את התיאור 'חד המיוחד בבניו'"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [311, 311]}
+    - id: HO3.E036
+      source_form: "רבי יהודה הנשיא"
+      source_claims: ["רבנו הקדוש שחיבר המשנה", "רבי יהודה הנשיא אחר שהיה אמורא, לפי המחבר"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [312, 313]}
+    - id: HO3.E037
+      source_form: "גדול מרב רבי; גדול מרבי רבן; גדול מרבן שמו"
+      source_claim: "מדרג כינויים/תארים כפי שמובא בפרק"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [314, 319]}
+      unresolved_questions: ["האם מדובר בהיררכיית סמכות, תואר, כינוי או כלל לשוני?"]
+    - id: HO3.E038
+      source_form: "רב ומר / רבי"
+      source_claim: "המחבר מציע הבחנה בין בבל לארץ ישראל ומקשר סמיכה לדיני קנסות"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 12, pdf_page: 12, lines: [320, 326]}
+      unresolved_questions: ["האם הכלל מוחלט או מתאר נטייה?", "כיצד מתיישבים החריגים שהמחבר עצמו מזכיר?"]
+    - id: HO3.E039
+      source_form: "סתם מתניתין / סתם תוספתא / סתם ספרא / סתם ספרי"
+      source_claims: ["סתם מתניתין: רבי מאיר", "סתם תוספתא: ר׳ נחמיה", "סתם ספרא: ר׳ יהודה", "סתם ספרי: רבי שמעון"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [327, 333]}
+      competing_source_claims: ["המחבר מציין שסתמות עשויות להיות על דעת חכמים אחרים, כגון רבי מנחם בר רבי יוסי"]
+    - id: HO3.E040
+      source_form: "ר׳ יהושע סתם / רבי אליעזר סתם / רבי יהודה סתם / רבי שמעון סתם"
+      source_claims: ["רבי יהושע בן חנניה", "רבי אליעזר בן הורקנוס", "רבי יהודה בר אלעאי", "רבי שמעון בן יוחאי"]
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [334, 337]}
+    - id: HO3.E041
+      source_form: "יוחנן כהן גדול"
+      source_claim: "יוחנן בן מתתיה"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [338, 338]}
+    - id: HO3.E042
+      source_form: "רבי יהושע בן קרחה"
+      source_claim: "בנו של רבי עקיבא"
+      source_explanation: "המחבר קושר את הכינוי לקרחתו של רבי עקיבא"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [339, 341]}
+    - id: HO3.E043
+      source_form: "מעשה בחסיד אחד"
+      source_claim: "ר׳ יהודה בר אלעאי"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [342, 342]}
+    - id: HO3.E044
+      source_form: "ר׳ מאיר / ר׳ נהוראי / ר׳ נחמיה"
+      source_claim: "המחבר מציג זיהוי וקישור בין השמות ומפנה לעירובין פרק א"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [343, 344]}
+    - id: HO3.E045
+      source_form: "רבי אלעזר סתם האמור בגמרא"
+      source_claim: "רבי אלעזר בן פדת"
+      status: UNRESOLVED_PLACEHOLDER
+      locator: {printed_page: 13, pdf_page: 13, lines: [345, 345]}
+  extraction_note:
+    - "כל הרשומות הן ייצוג של טענות והצעות הזיהוי המופיעות אצל המחבר, לא הכרעות עצמאיות."
+    - "הכינויים והסתמות עשויים להשתנות לפי סוגיה, תקופה, מסורת נוסח והקשר; יש לבדוק כל הופעה בנפרד."
+    - "כאשר המקור עצמו מציג יותר מאפשרות אחת, כל האפשרויות נשמרות במקביל."
+  next_gate:
+    next_source_heading: "שער שני"
+    next_chapter_heading: "הוראת המלות והלשונות, אשר בסוגיות הגמרא שונות"
+    next_source_locator: {printed_page: 13, pdf_page: 13, lines: [346, 353]}
