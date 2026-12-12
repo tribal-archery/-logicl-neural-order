@@ -1,0 +1,33 @@
+flowchart TD
+  subgraph CORE["Semantic 180 central repository"]
+    MED["MEDUZOT index / processor"]
+    KRAKEN["Kraken 0.7"]
+    ORCH["NEURAL_ORCHESTRATION V1"]
+    SCHEMA["Task / Result schemas"]
+    MED --> KRAKEN
+    ORCH --> SCHEMA
+  end
+
+  subgraph AMB["AmbassadorOv repositories"]
+    ART["ARTIFICAL-LOGICAL-ORDERS"]
+    MAO["multi-agent-orchestator"]
+    AO["agent-orchestrator / Orchestrator.inc"]
+    W1["WANGA-LAB.-01"]
+    MIOMA["Project-AI231-Miorna"]
+    DSG["deterministic-source-guard"]
+    ART -. "possible fork/copy lineage" .-> MAO
+  end
+
+  subgraph QD["Quadruple-Multilevel-projection-project"]
+    W2["WANGA-LAB architecture registry"]
+    ARK["ARK-KERNEL-OVERSIGHT"]
+    MNM["MNM"]
+  end
+
+  ART -. "functional overlap; no integration proof" .-> ORCH
+  W1 -. "research/architecture relationship" .-> W2
+  W2 -. "registry declares component" .-> ARK
+  MIOMA -. "research-track relation" .-> KRAKEN
+  DSG -. "possible evidence-guard role" .-> ORCH
+  AO -. "separate coding-agent product" .-> CORE
+  MNM -. "no dependency established" .-> CORE
