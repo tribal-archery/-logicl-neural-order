@@ -80,13 +80,9 @@ The proposal is a research hypothesis, not a claim of demonstrated AGI or an end
 
 ## Semantic 180 — 360-Point Epistemic Place Atlas
 
-The expanded atlas contains 30 technical modules and 300 linked research-page units covering source boundaries, the 14 gates of Mילות ההיגיון, analytic/logical/analogical/semantic constellations, cognitive medusa internals, weights and routing, the epistemic super-constellation, cognitive autonomy, public governance, evaluation and the research path toward AGI.
+The atlas is organized as 360 indexed point-slots arranged around a 360-degree visualization field: 30 modules × 12 planned slots. The angular positions are display coordinates only, not 360 established meanings or epistemic dimensions. Its research objective is to prototype and test whether a neural network can represent the epistemic structure of מקום while preserving source-specific meanings, boundaries, evidence, interpretation and uncertainty. Existing module contents remain research placeholders until individually verified.
 
-- [Open the 300-page atlas index](docs/SEMANTIC180_300_PAGE_ATLAS.md)
-- [Explore the published Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
-
-All trillion-scale parameter counts remain hypothetical until total/active parameters, training, routing, hardware, communication and benchmark results are specified and measured.
-
+- [Open the 360-point epistemic place atlas](docs/SEMANTIC180_360_POINT_EPISTEMIC_PLACE_ATLAS.md)
 
 ## Semantic 180 — Source inventory and persona operating specification
 
