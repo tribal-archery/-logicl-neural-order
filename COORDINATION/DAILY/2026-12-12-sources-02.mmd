@@ -1,0 +1,15 @@
+%% Checked 2026-12-12 15:31 Asia/Jerusalem
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md · VERIFIED"]
+  MODS["30 module documents · listed in atlas · VERIFIED as index"]
+  SLOTS["10 planned research-page slots per module · VERIFIED as plan"]
+  UNITS["300 planned content units · VERIFIED as planned count only"]
+  CONTENT["300 independently substantive pages · UNKNOWN"]
+  SOURCES["Workbook / PDF source basis described by atlas · CANDIDATE until bytes and locators audited"]
+  PRIMARY["Primary editions for source-defined claims · NOT VERIFIED in this run"]
+  ATLAS --> MODS
+  MODS --> SLOTS
+  SLOTS --> UNITS
+  UNITS -. "does not prove completion" .-> CONTENT
+  ATLAS --> SOURCES
+  SOURCES -. "requires file-level provenance" .-> PRIMARY
