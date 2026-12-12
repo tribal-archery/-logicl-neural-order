@@ -318,7 +318,7 @@ entries:
     semantic_role: "כלל הכרעה עם חריגים ומחלוקת על תוקפו"
     constraints: ["חריגים מפורשים", "יש לשמר דעות החולקות על כלליותו"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E001
+  - id: HO1-018
     term: "אחרים אומרים"
     gate: 1
     chapter: 3
@@ -329,7 +329,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E002
+  - id: HO1-019
     term: "יש אומרים"
     gate: 1
     chapter: 3
@@ -340,7 +340,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E003
+  - id: HO1-020
     term: "תלמיד אחד לפני רבי עקיבא"
     gate: 1
     chapter: 3
@@ -351,7 +351,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E004
+  - id: HO1-021
     term: "הדנין לפני חכמים"
     gate: 1
     chapter: 3
@@ -362,7 +362,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E005
+  - id: HO1-022
     term: "רבותינו שבארץ ישראל"
     gate: 1
     chapter: 3
@@ -373,7 +373,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E006
+  - id: HO1-023
     term: "רבותינו שבבבל"
     gate: 1
     chapter: 3
@@ -384,7 +384,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E007
+  - id: HO1-024
     term: "למדין לפני חכמים"
     gate: 1
     chapter: 3
@@ -395,7 +395,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E008
+  - id: HO1-025
     term: "דייני גולה"
     gate: 1
     chapter: 3
@@ -406,7 +406,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E009
+  - id: HO1-026
     term: "דייני ארץ ישראל"
     gate: 1
     chapter: 3
@@ -417,7 +417,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E010
+  - id: HO1-027
     term: "דייני דסורא"
     gate: 1
     chapter: 3
@@ -428,7 +428,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E011
+  - id: HO1-028
     term: "דייני דפומבדיתא"
     gate: 1
     chapter: 3
@@ -439,7 +439,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E012
+  - id: HO1-029
     term: "דייני דנהרדעא"
     gate: 1
     chapter: 3
@@ -450,7 +450,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E013
+  - id: HO1-030
     term: "סבי דסורא"
     gate: 1
     chapter: 3
@@ -461,7 +461,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E014
+  - id: HO1-031
     term: "סבי דפומבדיתא"
     gate: 1
     chapter: 3
@@ -472,7 +472,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E015
+  - id: HO1-032
     term: "אמוראי דפומבדיתא"
     gate: 1
     chapter: 3
@@ -483,7 +483,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E016
+  - id: HO1-033
     term: "אמוראי דנהרדעא"
     gate: 1
     chapter: 3
@@ -494,7 +494,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E017
+  - id: HO1-034
     term: "אמרי בבי רב"
     gate: 1
     chapter: 3
@@ -505,7 +505,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E018
+  - id: HO1-035
     term: "אמרי במערבא"
     gate: 1
     chapter: 3
@@ -516,7 +516,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E019
+  - id: HO1-036
     term: "אמרו עליו במערבא"
     gate: 1
     chapter: 3
@@ -527,7 +527,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E020
+  - id: HO1-037
     term: "שלחו מתם"
     gate: 1
     chapter: 3
@@ -538,7 +538,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E021
+  - id: HO1-038
     term: "סיני"
     gate: 1
     chapter: 3
@@ -549,7 +549,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E022
+  - id: HO1-039
     term: "עוקר הרים"
     gate: 1
     chapter: 3
@@ -560,7 +560,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E023
+  - id: HO1-040
     term: "קטינא חריך שקי"
     gate: 1
     chapter: 3
@@ -571,7 +571,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E024
+  - id: HO1-041
     term: "רבא / רבה"
     gate: 1
     chapter: 3
@@ -582,7 +582,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E025
+  - id: HO1-042
     term: "אביי / נחמני"
     gate: 1
     chapter: 3
@@ -593,7 +593,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E026
+  - id: HO1-043
     term: "רב / בר פחתי / חביבי"
     gate: 1
     chapter: 3
@@ -604,7 +604,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E027
+  - id: HO1-044
     term: "אריוך / שבור מלכא"
     gate: 1
     chapter: 3
@@ -615,7 +615,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E028
+  - id: HO1-045
     term: "שיננא"
     gate: 1
     chapter: 3
@@ -626,7 +626,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E029
+  - id: HO1-046
     term: "רב יהודה סתם"
     gate: 1
     chapter: 3
@@ -637,7 +637,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E030
+  - id: HO1-047
     term: "רבה סתם"
     gate: 1
     chapter: 3
@@ -648,7 +648,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E031
+  - id: HO1-048
     term: "רב נחמן סתם"
     gate: 1
     chapter: 3
@@ -659,7 +659,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E032
+  - id: HO1-049
     term: "רב הונא"
     gate: 1
     chapter: 3
@@ -670,7 +670,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E033
+  - id: HO1-050
     term: "קהלא קדישא"
     gate: 1
     chapter: 3
@@ -681,7 +681,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E034
+  - id: HO1-051
     term: "בנן של קדושים"
     gate: 1
     chapter: 3
@@ -692,7 +692,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E035
+  - id: HO1-052
     term: "תני רב ספרא משום דבי רבי"
     gate: 1
     chapter: 3
@@ -703,7 +703,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E036
+  - id: HO1-053
     term: "רבי יהודה הנשיא"
     gate: 1
     chapter: 3
@@ -714,7 +714,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E037
+  - id: HO1-054
     term: "גדול מרב רבי; גדול מרבי רבן; גדול מרבן שמו"
     gate: 1
     chapter: 3
@@ -725,7 +725,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E038
+  - id: HO1-055
     term: "רב ומר / רבי"
     gate: 1
     chapter: 3
@@ -736,7 +736,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E039
+  - id: HO1-056
     term: "סתם מתניתין / סתם תוספתא / סתם ספרא / סתם ספרי"
     gate: 1
     chapter: 3
@@ -747,7 +747,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E040
+  - id: HO1-057
     term: "ר׳ יהושע סתם / רבי אליעזר סתם / רבי יהודה סתם / רבי שמעון סתם"
     gate: 1
     chapter: 3
@@ -758,7 +758,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E041
+  - id: HO1-058
     term: "יוחנן כהן גדול"
     gate: 1
     chapter: 3
@@ -769,7 +769,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E042
+  - id: HO1-059
     term: "רבי יהושע בן קרחה"
     gate: 1
     chapter: 3
@@ -780,7 +780,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E043
+  - id: HO1-060
     term: "מעשה בחסיד אחד"
     gate: 1
     chapter: 3
@@ -791,7 +791,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E044
+  - id: HO1-061
     term: "ר׳ מאיר / ר׳ נהוראי / ר׳ נחמיה"
     gate: 1
     chapter: 3
@@ -802,7 +802,7 @@ entries:
     semantic_role: "כינוי, תואר או נוסח ייחוס כפי שמובא בפרק ג"
     constraints: ["UNRESOLVED_PLACEHOLDER", "יש לבדוק את ההקשר התלמודי הרלוונטי לפני הכרעה"]
     status: "PRIMARY_TEXT_LAYER_CHECKED"
-  - id: HO3-HO3.E045
+  - id: HO1-062
     term: "רבי אלעזר סתם האמור בגמרא"
     gate: 1
     chapter: 3
