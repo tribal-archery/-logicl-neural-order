@@ -74,8 +74,6 @@ This repository also tracks a proposed source-bounded semantic and epistemic arc
 - [Bat-Ayin typed graph architecture addendum](docs/SEMANTIC180_BAT_AYIN_GRAPH_ARCHITECTURE_ADDENDUM.md)
 - [Place Medusa — source-bounded specification and halakhic test case](docs/PLACE_MEDUSA_SOURCE_BOUNDED_SPEC.md)
 - [Strategic Position Paper — The Semantic Layer v1.1](docs/SEMANTIC_LAYER_STRATEGIC_POSITION_V1_1.md)
-- [Public Wix atlas](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com)
-- [Strategic architecture page](https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com/strategic-layer.html)
 
 The proposal is a research hypothesis, not a claim of demonstrated AGI or an endorsement by the State of Israel, the United Nations, or any company. Parameter-scale figures discussed as possibilities remain unvalidated until specified and measured. The first gate is a reproducible one-term prototype with source references, typed relations and independent evaluation.
 
