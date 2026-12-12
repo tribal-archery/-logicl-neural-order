@@ -115,3 +115,31 @@ relations_with_provenance:
   - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U3, source_locator: "Daat PDF p.10, lines 242-243", status: PRIMARY_TEXT_LAYER_CHECKED}
   - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U4, source_locator: "Daat PDF p.10, lines 244-245", status: PRIMARY_TEXT_LAYER_CHECKED}
   - {from: HO.CH.02, type: HAS_UNIT, to: HO.CH.02.U5, source_locator: "Daat PDF p.10, lines 246-247", status: SOURCE_REFERENCE_ONLY}
+
+
+chapter3_extraction_increment:
+  chapter_id: HO.CH.03
+  status: PRIMARY_TEXT_LAYER_CHECKED
+  source_locator: {edition: DAAT_MANTUA_1553, pdf_pages: [10, 11, 12, 13], lines: [248, 345]}
+  nodes:
+    - {id: HO.CH.03.U1, type: EXTRACTION_UNIT, label: "אחרים אומרים / יש אומרים — הצעות ייחוס מתחרות", source_locator: "Daat PDF p.10, lines 250-258", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U2, type: EXTRACTION_UNIT, label: "כינויים לקבוצות חכמים ולבעלי תפקיד", source_locator: "Daat PDF p.11, lines 260-277", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U3, type: EXTRACTION_UNIT, label: "סיני / עוקר הרים / קטינא חריך שקי", source_locator: "Daat PDF p.11, lines 278-283", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U4, type: EXTRACTION_UNIT, label: "רבא ורבה / אביי ונחמני / רב ורבי חייא", source_locator: "Daat PDF p.11, lines 284-294", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U5, type: EXTRACTION_UNIT, label: "אריוך / שיננא / רב יהודה / רבה / רב נחמן / רב הונא", source_locator: "Daat PDF p.12, lines 295-306", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U6, type: EXTRACTION_UNIT, label: "קהלא קדישא / תארים / רב ומר / רבי", source_locator: "Daat PDF p.12, lines 307-326", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: HO.CH.03.U7, type: EXTRACTION_UNIT, label: "סתמות וייחוסי שמות", source_locator: "Daat PDF p.13, lines 327-345", status: PRIMARY_TEXT_LAYER_CHECKED}
+  relations_with_provenance:
+    - {from: HO.GATE.01, type: CONTAINS, to: HO.CH.03, source_locator: "Daat PDF p.2, TOC line 21", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U1, source_locator: "Daat PDF p.10, lines 250-258", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U2, source_locator: "Daat PDF p.11, lines 260-277", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U3, source_locator: "Daat PDF p.11, lines 278-283", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U4, source_locator: "Daat PDF p.11, lines 284-294", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U5, source_locator: "Daat PDF p.12, lines 295-306", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U6, source_locator: "Daat PDF p.12, lines 307-326", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.03, type: HAS_UNIT, to: HO.CH.03.U7, source_locator: "Daat PDF p.13, lines 327-345", status: PRIMARY_TEXT_LAYER_CHECKED}
+  boundaries:
+    semantic_merge: PROHIBITED
+    cross_corpus_edges: PROHIBITED
+    talmudic_occurrence_links: UNINSTANTIATED_SLOTS_ONLY
+    abstract_360_links: PROHIBITED
