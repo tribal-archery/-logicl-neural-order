@@ -21,6 +21,8 @@ A source-grounded deterministic operator layer for claims extracted from Mishnah
 - docs/ARCHITECTURE.md — state machine, gates, Mishnah knowledge-object role, 320° abstract-point projection.
 - schemas/claim-state.schema.json — claim and state envelope.
 - schemas/operator-registry.yaml — active and blocked operator registry.
+- src/golem_engine.py — deterministic C1/C2 pair-gate prototype (not yet integrated into a service).
+- tests/ — acceptance matrix and unit tests (written; not yet executed in CI).
 - api/INTERFACE.md — proposed TNRL / Language Logic adapter contract.
 - sources/SOURCE_CATALOG.md — Sefaria, Wikisource, MAM, and corpus-intake rules.
 - research/EMERGENT_PATTERNS.md — candidate patterns and validation plan.
