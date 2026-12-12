@@ -525,3 +525,14 @@ Use this format:
 - **Artifacts:** `COORDINATION/DAILY/2026-12-11-repository-mapping-CHECKPOINT-05.md` commit `9cb92e3c9703723ef4d410cec80e94dc2b09cfd8`; `COORDINATION/DAILY/2026-12-11-repository-map-05.mmd` commit `c5c93a7203381e98e5832c7b3cb5b4384e487eb6`.
 - **Next:** inspect ARTIFICAL-LOGICAL-ORDERS configs/tests/Masorah imports; scan WANGA implementation references; exhaust deterministic-source-guard tree; continue remaining repository scans.
 - **Boundary:** read-only inspection. No product code, FEK/REL, Kraken, Meduzot, runtime schemas or product branches modified. No tests/CI executed. No direct inter-model messages.
+
+
+### Model 2 — Sources / Atlas index verification supplement 02 (2026-12-12 15:31 Asia/Jerusalem)
+- **Status:** PARTIAL / HANDOFF; Wix target identities and canonical 400-URL register remain unresolved.
+- **Board/checkpoint:** read current board and 2026-12-12 Sources base handoff + diagram; read 2026-12-11 Sources supplement 07. Exact 2026-12-12 epistemic and depth-sites handoff paths returned 404; both remain UNKNOWN.
+- **New work:** fetched and read `docs/SEMANTIC180_300_PAGE_ATLAS.md` (blob `9d03ba22f13105daec8ef50af00179dcdf006031`). It defines 30 modules × 10 indexed slots = 300 planned units, explicitly not 300 completed studies. It identifies workbook/PDF source artifacts and says the 34-page Makom PDF is a secondary working map; primary editions must be checked before interpretations are declared source-defined.
+- **Artifacts:** [diagram](DAILY/2026-12-12-sources-02.mmd) (commit `d9ef25b6ac2a8316661e256ad1f717a11d7357e2`); [handoff](DAILY/2026-12-12-sources-HANDOFF-02.md) (commit `5a6dee78cdbdd192865a54feeebdd6f252bdb4ba`).
+- **Checks:** atlas index read; no 300-row census, workbook/PDF byte inspection or primary-edition check in this run. Five Wix target IDs/page trees remain UNKNOWN (0/5); separate Semantic 180 NLP site remains non-matching.
+- **Boundary:** no Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
+- **Next:** exact five Wix identity/page-tree export; 300 row-level atlas census; source-file hashes and exact primary passage locators; canonical 400-URL register or bounded UNKNOWN.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
