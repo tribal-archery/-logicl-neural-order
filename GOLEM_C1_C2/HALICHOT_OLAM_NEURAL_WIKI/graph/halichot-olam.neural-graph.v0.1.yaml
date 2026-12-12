@@ -50,7 +50,7 @@ structure:
   chapters:
     - {id: HO.CH.01, gate: HO.GATE.01, title: "כיצד סדרו המשנה בראשונה", source_pages: "5-8", source_lines: "110-213", extraction_status: PARTIAL}
     - {id: HO.CH.02, gate: HO.GATE.01, title: "דורות חכמי המשנה וחכמי הגמרא", source_pages: "9-10", source_lines: "214-247", extraction_status: PARTIAL}
-    - {id: HO.CH.03, gate: HO.GATE.01, title: "כינויי החכמים", source_pages: "10-12", source_lines: "248-345", extraction_status: PARTIAL}
+    - {id: HO.CH.03, gate: HO.GATE.01, title: "כינויי החכמים אשר לא נקבו בשמות", source_pages: "10-13", source_lines: "248-345", extraction_status: PARTIAL}
     - {id: HO.CH.04, gate: HO.GATE.02, title: "הוראת המלות והלשונות בסוגיות הגמרא", source_pages: "13-22", source_lines: "352-", extraction_status: PARTIAL}
     - {id: HO.CH.05, gate: HO.GATE.02, title: "קושיות, משא ומתן ומבנה הסוגיה", source_pages: "23-35", source_lines: "TOC page 23; body range pending", extraction_status: PARTIAL}
     - {id: HO.CH.06, gate: HO.GATE.03, title: UNKNOWN, source_pages: "36-37", source_lines: "pending", extraction_status: NOT_YET_EXTRACTED}
