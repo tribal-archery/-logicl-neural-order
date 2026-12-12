@@ -1,0 +1,114 @@
+page_id: JOHNSON.HALICHOT_OLAM.HO_CH_02
+version: 0.1.0
+status: PRIMARY_TEXT_EXTRACTED_WITH_UNRESOLVED_TERMS
+language: he
+source:
+  work: "הליכות עולם"
+  author: "ישועה הלוי בן ר' יוסף"
+  edition: "אתר דעת, על פי מהדורת מנטובה שנ״ג"
+  url: "https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf"
+  printed_pages: [9, 10]
+  pdf_pages: [9, 10]
+  source_lines: [214, 247]
+  verification: "PRIMARY_TEXT_LAYER_CHECKED"
+  caveat: "נבדקה שכבת הטקסט של המהדורה המקוונת; לא בוצעה קולציה מול צילום הדפוס או עד נוסח נוסף."
+chapter:
+  gate: "שער ראשון"
+  chapter_number: 2
+  title_source: "אלו הם דורות חכמי המשנה; ואלו הם חכמי הגמרא לדורותם"
+  source_scope: "רשימות דורות, שמות חכמים, רצף קבוצות ומסירת הקבלה."
+johnson_representation:
+  representation_kind: SOURCE_GROUNDED_KNOWLEDGE_GRAPH
+  semantic_merge: PROHIBITED
+  cross_corpus_edges: PROHIBITED
+  interpretation_policy: "הרשימות נשמרות כטענות המחבר. אין להפוך את סדר הדורות למיפוי כרונולוגי מאומת לפני בדיקה בתלמוד ובמקורות שהמחבר מפנה אליהם."
+  unresolved_term_policy: "כל מונח או שיוך שאינו מוכרע מתוך המקור נשאר UNRESOLVED_PLACEHOLDER לפי TERM_RESOLUTION_POLICY."
+  groups:
+    - id: HO2.G1
+      label_source: "דורות חכמי המשנה"
+      source_locator: {printed_page: 9, pdf_page: 9, lines: [215, 231]}
+      status: SOURCE_LIST
+      generations:
+        - {generation_as_written: "הדור הראשון", names_as_written: ["שמעון הצדיק", "אנשי דורו"]}
+        - {generation_as_written: "הדור השני", names_as_written: ["אנטיגנוס איש סוכו", "רבי אלעזר בן חרסום", "אנשי דורם"]}
+        - {generation_as_written: "הדור השלישי", names_as_written: ["יוסי בן יועזר איש צרידה", "יוסי בן יוחנן איש ירושלים", "אנשי דורם"]}
+        - {generation_as_written: "הדור הרביעי", names_as_written: ["יוחנן בן מתתיה", "יהושע בן פרחיה", "נתאי הארבלי"]}
+        - {generation_as_written: "הדור החמישי", names_as_written: ["חוני המעגל", "יהודה בן טבאי", "שמעון בן שטח", "וזולתם"]}
+        - {generation_as_written: "הדור הששי", names_as_written: ["עקביא בן מהללאל", "שמעיה", "אבטליון"]}
+        - {generation_as_written: "הדור השביעי", names_as_written: ["שמאי", "הלל", "רבי יהודה בן בתירא", "רבי נחוניא בן הקנה", "אנשי דורם"]}
+        - {generation_as_written: "הדור השמיני", names_as_written: ["רבן גמליאל הזקן", "נחום הלבלר", "וזולתם"]}
+        - {generation_as_written: "הדור התשיעי", names_as_written: ["רשב״ג", "רבי ישמעאל בן אלישע כהן גדול", "וזולתם"]}
+        - {generation_as_written: "הדור העשירי", names_as_written: ["ריב״ז", "ראב״י", "חכמי דורם"]}
+        - {generation_as_written: "הדור האחד עשר", names_as_written: ["ר׳ אליעזר בן הורקנוס", "רבי יהושע בן חנניה", "ר׳ אלעזר בן ערך", "אנשי דורם"]}
+        - {generation_as_written: "הדור השנים עשר", names_as_written: ["רבי טרפון", "רבי עקיבא", "רבי אלעזר בן עזריה", "הרבה זולתם"]}
+        - {generation_as_written: "הדור השלשה עשר", names_as_written: ["רבי מאיר", "רבי יהודה", "רבי יוסי", "רבי שמעון", "חכמי דורם"]}
+        - {generation_as_written: "הדור הארבעה עשר", names_as_written: ["ר״י הנשיא הוא רבנו הקדוש", "רבי ישמעאל בנו של ר״י הגלילי", "וזולתם הרבה"], terminal_phrase: "והם סוף התנאים"}
+    - id: HO2.G2
+      label_source: "חכמי הגמרא לדורותם"
+      source_locator: {printed_page: 10, pdf_page: 10, lines: [232, 245]}
+      status: SOURCE_LIST
+      generations:
+        - {generation_as_written: "הדור הראשון", names_as_written: ["רבי חייא", "רבי אושעיא", "לוי", "בר קפרא", "ורבים זולתם"]}
+        - {generation_as_written: "הדור השני", names_as_written: ["רבי יוחנן", "ריש לקיש", "חכמי דורם"]}
+        - {generation_as_written: "הדור השלישי", names_as_written: ["רב הונא", "רב יהודה", "רב נחמן", "רב אסי", "עולא", "אנשי דורם"]}
+        - {generation_as_written: "הדור הרביעי", names_as_written: ["רב חסדא", "רבה בר נחמני", "רב יוסף", "רב ששת", "וזולתם"]}
+        - {generation_as_written: "הדור החמישי", names_as_written: ["אביי", "רבא", "וזולתם הרבה"]}
+        - {generation_as_written: "הדור הששי", names_as_written: ["רב פפא", "רב פפי", "רב הונא בריה דרב יהושע", "רב יימר", "רב זביד", "ואנשי דורם"]}
+        - {generation_as_written: "הדור השביעי", names_as_written: ["רב כהנא", "רפרם בר פפא", "אמימר", "מר זוטרא", "רב אשי", "רבינא"], terminal_phrase: "והם סוף הוראה"}
+      attached_source_claims:
+        - claim: "וסימניך עד אבא אל מקדשי אל אבינה לאחריתם"
+          mapping_as_written: ["מקדשי סימן לרב אשי", "אבינה סימן לרבינא", "לאחריתם אחרית האמוראים"]
+        - claim: "ומהם ובהם נסתם ונחתם הגמרא"
+    - id: HO2.G3
+      label_source: "רבנן סבוראי"
+      source_locator: {printed_page: 10, pdf_page: 10, lines: [242, 243]}
+      names_as_written: ["רב אחא", "רב גביהה", "רב אחדבוי", "והרבה זולתם"]
+    - id: HO2.G4
+      label_source: "הגאונים"
+      source_locator: {printed_page: 10, pdf_page: 10, lines: [244, 245]}
+      names_as_written: ["רב יהודה גאון", "רבנו נתנאל", "רב האיי"]
+      continuation_as_written: "ואחריהם בכל דור ודור חכמים נבונים וידועים ז״ל"
+    - id: HO2.G5
+      label_source: "שלשלת הקבלה"
+      source_locator: {printed_page: 10, pdf_page: 10, lines: [246, 247]}
+      source_text: "ושלשלת הקבלה מהתנאים והאמוראים איש מפי איש הלא היא כתובה על ספר הישר להרמב״ם ז״ל בפתיחת חיבורו הגדול."
+      cited_work_as_written: "ספר הישר להרמב״ם, פתיחת חיבורו הגדול"
+  unresolved_placeholders:
+    - term: "דור / דורות"
+      source_form: "הדור הראשון... הדור הארבעה עשר"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["מהו קריטריון החלוקה לדור אצל המחבר?", "האם מדובר בחפיפה, רצף הוראה, תקופה או צירוף אחר?"]
+      talmudic_evidence_required: "בדיקת יחסי רב ותלמיד, מסורות מקבילות והופעות שמיות בסוגיות; אין להניח שדור הוא יחידת זמן אחידה."
+    - term: "סוף התנאים"
+      source_form: "והם סוף התנאים"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["האם זה גבול כרונולוגי, מוסדי, ספרותי או גבול מסירת הוראה?"]
+      talmudic_evidence_required: "בדיקת לשונות תנא/תנאים, שיוכים וייחוסי מימרות בהקשרים תלמודיים."
+    - term: "סוף הוראה"
+      source_form: "והם סוף הוראה"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["מה בדיוק נסגר: תקופת חכמים, סמכות פסיקה, מסירת הוראה או עריכת החיבור?"]
+      talmudic_evidence_required: "איתור ההופעות וההקשרים של לשון הוראה ושל שיוך רב אשי ורבינא."
+    - term: "נסתּם ונחתם הגמרא"
+      source_form: "ומהם ובהם נסתם ונחתם הגמרא"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["האם המחבר מתאר סגירת נוסח, סיום תקופה, סמכות או תהליך עריכה?"]
+      talmudic_evidence_required: "השוואת מסורות על חתימת הגמרא והופעות של חומר מאוחר המיוחס לסבוראים."
+    - term: "רבנן סבוראי"
+      source_form: "אחריהם עמדו רבנן סבוראי"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["מהו היקף הקבוצה, תפקידה וגבולותיה?"]
+      talmudic_evidence_required: "בדיקת המקומות התלמודיים שהמחבר מזכיר והמסורות המייחסות להם תוספות."
+    - term: "שלשלת הקבלה"
+      source_form: "מהתנאים והאמוראים איש מפי איש"
+      status: UNRESOLVED_PLACEHOLDER
+      unresolved_questions: ["מה היחס בין מסירת מימרה, סמכות רב-תלמיד ורצף היסטורי?"]
+      talmudic_evidence_required: "בדיקת שרשראות מסירה מפורשות בתלמוד; הפניה לרמב״ם נשמרת כעדות נפרדת."
+  edges:
+    - {from: HO2.G1, type: LISTED_AS, to: "14 דור כפי מניין המחבר"}
+    - {from: HO2.G2, type: LISTED_AS, to: "7 דורות כפי מניין המחבר"}
+    - {from: HO2.G2, type: FOLLOWED_BY_IN_AUTHOR_ACCOUNT, to: HO2.G3}
+    - {from: HO2.G3, type: FOLLOWED_BY_IN_AUTHOR_ACCOUNT, to: HO2.G4}
+  open_checks:
+    - "אין לאשר את סדר הדורות ככרונולוגיה חיצונית לפני בדיקת כל שיוך."
+    - "יש לפתוח את ספר הישר/הקדמת הרמב״ם כמקור נפרד אם יידרש אימות של שלשלת הקבלה."
