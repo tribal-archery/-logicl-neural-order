@@ -1,0 +1,325 @@
+lexicon_id: JOHNSON.HALICHOT_OLAM.PRIMARY_SCAN_TERMS
+version: 0.1.0
+status: PARTIAL_PRIMARY_SOURCE_EXTRACTION
+source:
+  work: "הליכות עולם"
+  author: "ישועה הלוי בן ר' יוסף"
+  edition: "אתר דעת, מהדורה על פי מנטובה שנ״ג"
+  url: "https://www.daat.ac.il/daat/vl/halichot-olam/halichot-olam01.pdf"
+  pages: 89
+  source_policy: "רק לשון והסברים שנבדקו בשכבת הטקסט של מהדורת דעת; אין שימוש בוויקיטקסט"
+entries:
+  - id: HO1-001
+    term: "משנה"
+    gate: 1
+    chapter: 1
+    source_pages: [6, 7]
+    source_lines: "136-149"
+    source_definition: "רבנו הקדוש קיבץ דברים מקובלים ומוסכמים ודברים שנחלקו בהם החכמים; הספר מתאר חמישה סוגי דינים שנכללו בחיבור."
+    semantic_role: "מאגר מסודר של מסורות, הלכות ומחלוקות"
+    relations: ["תורה שבעל פה", "תוספתא", "ברייתות", "גמרא"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-002
+    term: "תוספתא"
+    gate: 1
+    chapter: 1
+    source_pages: [8]
+    source_lines: "184-189"
+    source_definition: "חיבור תלמיד שנועד לגלות ולמלא את דברי רבו ולבארם; עניינה תוספת על המשנה וגילוי טעמה."
+    semantic_role: "הרחבה וביאור של המשנה"
+    relations: ["משנה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-003
+    term: "ברייתא"
+    gate: 1
+    chapter: 1
+    source_pages: [8]
+    source_lines: "190-192"
+    source_definition: "ברייתות שחיברו רבי חייא ורבי אושעיא מדברי רבם שנשמטו; נקראות ברייתא משום שהן מחוץ למדרשו של רבנו הקדוש."
+    semantic_role: "מסורת תנאית מחוץ לקובץ המשנה של רבי"
+    relations: ["משנה", "רבי חייא", "רבי אושעיא"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-004
+    term: "גמרא"
+    gate: 1
+    chapter: 1
+    source_pages: [8]
+    source_lines: "197-213"
+    source_definition: "רב אשי אסף סברות ודקדוקים וחיבר את הגמרא; המחבר מונה לה ארבע תכליות: פירוש טעמי המשנה ומשאה ומתנה, פסיקת דין, גזרות ותקנות, דרשות ואגדות."
+    semantic_role: "שכבת פירוש, דיון, פסיקה, תקנות ואגדה"
+    relations: ["משנה", "רב אשי", "רבינא", "מהדורא קמא", "מהדורא בתרא"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-005
+    term: "מהדורא קמא"
+    gate: 1
+    chapter: 1
+    source_pages: [9]
+    source_lines: "207-210"
+    source_definition: "אחת משתי נוסחאות/מהדורות של הגמרא המיוחסות לרב אשי; המחבר מתאר אחת ארוכה ואחת קצרה."
+    semantic_role: "שלב נוסחי בחיבור הגמרא"
+    relations: ["מהדורא בתרא", "רב אשי"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-006
+    term: "מהדורא בתרא"
+    gate: 1
+    chapter: 1
+    source_pages: [9]
+    source_lines: "207-210"
+    source_definition: "המהדורה המאוחרת מבין שתי נוסחאות הגמרא המתוארות בדברי המחבר."
+    semantic_role: "שלב נוסחי מאוחר"
+    relations: ["מהדורא קמא", "רב אשי"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-007
+    term: "סתם מתניתין"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    source_lines: "327-333"
+    source_definition: "המחבר קובע ככלל זיהוי: סתם משנה מיוחסת לרבי מאיר; הוא מסייג שסתימות עשויות לעתים להיות על דעת חכמים אחרים."
+    semantic_role: "ייחוס אנונימי של משנה"
+    constraints: ["אין להחיל ללא בדיקת הסתייגות המחבר"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-008
+    term: "סתם תוספתא"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    source_lines: "327-330"
+    source_definition: "סתם תוספתא מיוחסת לרבי נחמיה."
+    semantic_role: "ייחוס אנונימי של תוספתא"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-009
+    term: "סתם ספרא"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    source_lines: "327-330"
+    source_definition: "סתם ספרא מיוחס לרבי יהודה."
+    semantic_role: "ייחוס אנונימי של ספרא"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-010
+    term: "סתם ספרי"
+    gate: 1
+    chapter: 3
+    source_pages: [13]
+    source_lines: "327-330"
+    source_definition: "סתם ספרי מיוחס לרבי שמעון."
+    semantic_role: "ייחוס אנונימי של ספרי"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO1-011
+    term: "כל רב ומר מבבל"
+    gate: 1
+    chapter: 3
+    source_pages: [12, 13]
+    source_lines: "320-326"
+    source_definition: "המחבר מציג הבחנה בין תוארי רב ומר בבבל לבין רבי בארץ ישראל, ומקשר את תואר רבי לסמיכה."
+    semantic_role: "כלל זיהוי גאוגרפי-מוסדי של תואר"
+    constraints: ["זהו כלל המחבר; אין להמירו לעובדה היסטורית מוחלטת ללא הקשר"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-001
+    term: "ודקארי להא אמאי קארי לה"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "398-402"
+    source_definition: "לשון קושיה המבקשת להעמיד סברה למקשה: מה גרם לו להקשות קושיה שאינה פשוטה כפי שהיא נראית."
+    semantic_role: "שחזור הנחת המקשה"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-002
+    term: "איבעיא להו"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "403-404"
+    source_definition: "החכמים בני הישיבה שנשאו ונתנו באותה הלכה והשאלה יצאה מביניהם."
+    semantic_role: "ייחוס שאלה לקבוצת דיון"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-003
+    term: "במאי קא מיפלגי"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "405-408"
+    source_definition: "בירור העיקר שעליו נחלקו החכמים; באיזו סברה הם חלוקים."
+    semantic_role: "חילוץ יסוד המחלוקת"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-004
+    term: "מאי בינייהו / איכא בינייהו"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "409-414"
+    source_definition: "בירור הנפקותא בדין שבין שני טעמים."
+    semantic_role: "חישוב הבחנה תוצאתית בין טעמים"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-005
+    term: "תסתיים"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "415-417"
+    source_definition: "הוכחת זהות אומרה של מימרה שלא נודע עד כה מי אמרה, באמצעות מימרה אחרת שנמצאה לאחד מן החכמים."
+    semantic_role: "ייחוס דובר על סמך עדות מקבילה"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-006
+    term: "לימא כתנאי"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "418"
+    source_definition: "הצעה לברר אם תנאים חלוקים בשיטת אמורא או אם מחלוקת האמוראים תלויה במחלוקת תנאים."
+    semantic_role: "קישור מחלוקת אמוראית למחלוקת תנאית"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-007
+    term: "מעשה לסתור"
+    gate: 2
+    chapter: 1
+    source_pages: [17]
+    source_lines: "495-496"
+    source_definition: "כאשר המשנה מביאה מעשה שנראה הפוך לדבריה; הגמרא מקשה בתמיהה כיצד הובא מעשה הסותר את הדברים."
+    semantic_role: "זיהוי סתירה בין כלל למעשה מובא"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-008
+    term: "ליפלוג וליתני בדידה"
+    gate: 2
+    chapter: 1
+    source_pages: [17]
+    source_lines: "497-499"
+    source_definition: "בירור מדוע התנא לא הציג את החלוקה בתוך אותו עניין, אלא מצא דרך אחרת לחלוקה."
+    semantic_role: "בדיקת מבנה חלוקה במשנה"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-009
+    term: "תרתי"
+    gate: 2
+    chapter: 1
+    source_pages: [18]
+    source_lines: "504-509"
+    source_definition: "עשוי לציין שני דברים הסותרים זה את זה; ובמקרים אחרים שני פרטים שנוגעים זה בזה או שאחד מהם מספיק."
+    semantic_role: "זיהוי כפילות או סתירה"
+    constraints: ["המשמעות תלויה בהקשר; לא לקבע פירוש אחד"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-010
+    term: "גמירי"
+    gate: 2
+    chapter: 1
+    source_pages: [18]
+    source_lines: "513-517"
+    source_definition: "מסורת בידינו ממשה בסיני; המחבר מציין גם את הביטוי הלכתא גמירי לה."
+    semantic_role: "סימון מסורת מקובלת"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-011
+    term: "תנא הוא ופליג"
+    gate: 2
+    chapter: 1
+    source_pages: [24, 25]
+    source_lines: "698-708"
+    source_definition: "תירוץ המעמיד אמורא כחשוב כתנא, באופן שיכול לחלוק על משנה או ברייתא; המחבר מדגיש שהשימוש בתירוץ נעשה מתוך דוחק כשאין תירוץ אחר."
+    semantic_role: "היתר חריג למחלוקת על מקור תנאי"
+    constraints: ["סיווג כתירוץ דחוק לפי המחבר", "אין להחיל אוטומטית על כל אמורא"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-012
+    term: "חדא מתרי טעמי נקט"
+    gate: 2
+    chapter: 1
+    source_pages: [25]
+    source_lines: "709-713"
+    source_definition: "הגמרא בחרה אחד משני תירוצים אפשריים, אף שהייתה יכולה לתרץ בדרך אחרת."
+    semantic_role: "סימון תירוץ נבחר מתוך חלופות"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-013
+    term: "אי הכי"
+    gate: 2
+    chapter: 1
+    source_pages: [23]
+    source_lines: "649-658"
+    source_definition: "המחבר מפרש את הביטוי במשמעות אי אמרת בשלמא: לפי ההנחה או התירוץ שהוצגו, מתעוררת קושיה נוספת."
+    semantic_role: "הסקת קושיה מתוך הנחה קודמת"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-001
+    term: "אין למדין מן הכללות"
+    gate: 3
+    source_pages: [44]
+    source_lines: "1259-1263"
+    source_definition: "אין להסיק שהכלל כולל את כל המקרים אף במקום שנאמר בו חוץ; המחבר מסביר שהכלל עשוי להיות כולל ביחס לעצמו בלבד."
+    semantic_role: "הגבלת הכללה"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO3-002
+    term: "מנינא לדרשא"
+    gate: 3
+    source_pages: [44]
+    source_lines: "1264-1266"
+    source_definition: "כאשר המשנה מונה מספר, הגמרא דורשת מדוע נצרך המספר ולא הסתפקה בעצם פירוט הפריטים."
+    semantic_role: "איתור משמעות מדרשית של מספר"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO4-001
+    term: "בנין אב"
+    gate: 4
+    chapter: 2
+    source_pages: [60]
+    source_lines: "1749-1761"
+    source_definition: "כתוב המפרש דין במקום אחד וממנו לומדים במקומות הדומים לו; המחבר מבדיל בין בנין אב מכתוב אחד לבין בנין אב משני כתובים."
+    semantic_role: "העברת דין ממקור מלמד למקרים דומים"
+    constraints: ["לשמור הבחנה בין מקור אחד לשני מקורות", "לשמר את תנאי הצד השווה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO4-002
+    term: "כלל ופרט"
+    gate: 4
+    chapter: 2
+    source_pages: [65]
+    source_lines: "1854-1863"
+    source_definition: "לפי שיטת דורש כלל ופרט, הפרט מפרש את הכלל ואין בכלל אלא מה שבפרט; המחבר מבחין מכך את שיטת ריבוי ומיעוט."
+    semantic_role: "צמצום כלל באמצעות פרט"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO4-003
+    term: "ריבה ומיעט"
+    gate: 4
+    chapter: 2
+    source_pages: [65]
+    source_lines: "1854-1863"
+    source_definition: "בשיטת ריבוי ומיעוט, הריבוי מרבה הכל והמיעוט ממעט את שאינו דומה; המחבר מבדיל אותה משיטת כלל ופרט."
+    semantic_role: "הרחבה ולאחריה צמצום"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO4-004
+    term: "דבר שהיה בכלל ויצא לטעון טעון אחר שהוא כענינו"
+    gate: 4
+    chapter: 2
+    source_pages: [66]
+    source_lines: "1904-1912"
+    source_definition: "פרט שיצא מן הכלל ונתפרש בו חלק מן הדין; המחבר קובע שיצא להקל ולא להחמיר."
+    semantic_role: "הגבלת דין של פרט שיצא מן הכלל"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO5-001
+    term: "הלכה כרבי מחברו ולא מחבריו"
+    gate: 5
+    chapter: 1
+    source_pages: [81]
+    source_lines: "2341-2344"
+    source_definition: "הכלל: הלכה כרבי כנגד יחיד ולא כנגד רבים; אין הלכה כמותו אם נחלק עם אביו."
+    semantic_role: "כלל הכרעה בין תנאים"
+    constraints: ["יחיד לעומת רבים", "חריג: מחלוקת עם אביו"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO5-002
+    term: "הלכה כבית הלל"
+    gate: 5
+    chapter: 1
+    source_pages: [81]
+    source_lines: "2344-2357"
+    source_definition: "הכלל הוא הלכה כבית הלל; המחבר מביא שישה עניינים שבהם נפסקה הלכה כבית שמאי."
+    semantic_role: "ברירת הכרעה בין בתי הלל ובית שמאי"
+    constraints: ["יש לשמור את ששת החריגים המובאים בספר"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO5-003
+    term: "כל מקום ששנה רבן שמעון בן גמליאל במשנתנו"
+    gate: 5
+    chapter: 1
+    source_pages: [81]
+    source_lines: "2358-2368"
+    source_definition: "הכלל להלכה כרבן שמעון בן גמליאל, חוץ מערב, צידן וראיה אחרונה; המחבר מציין שיש אמוראים שאינם מקבלים כלל זה."
+    semantic_role: "כלל הכרעה עם חריגים ומחלוקת על תוקפו"
+    constraints: ["חריגים מפורשים", "יש לשמר דעות החולקות על כלליותו"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+boundaries:
+  - "זהו חילוץ חלקי בלבד, לא אינדקס מלא של הספר."
+  - "PRIMARY_TEXT_LAYER_CHECKED פירושו שהקטע נבדק בשכבת הטקסט של מהדורת דעת; אין בכך עדיין קולציה מול צילום כתב-יד או מהדורה אחרת."
+  - "יש לשמר את הניסוח המקורי ואת ההקשר לפני המרה לאופרטור Johnson."
+  - "אין להשתמש בוויקיטקסט כמקור."
