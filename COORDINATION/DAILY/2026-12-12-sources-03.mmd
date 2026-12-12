@@ -1,0 +1,25 @@
+%% Checked 2026-12-12 19:41 Asia/Jerusalem
+flowchart TD
+  SPEC["User-supplied five Wix hostnames · VERIFIED as input"]
+  P["Portal · siteId/page tree UNKNOWN"]
+  A["Architecture · siteId/page tree UNKNOWN"]
+  C["Cognitive · siteId/page tree UNKNOWN"]
+  D["Deep · siteId/page tree UNKNOWN"]
+  M["Makom · siteId/page tree UNKNOWN"]
+  SPEC --> P
+  SPEC --> A
+  SPEC --> C
+  SPEC --> D
+  SPEC --> M
+  WIX["Connected Wix account evidence: Semantic 180 NLP only · VERIFIED in earlier 2026-12-12 handoff"]
+  OTHER["Its hostname differs from all five target hosts · VERIFIED comparison in earlier handoff"]
+  WIX --> OTHER
+  OTHER -. "CANDIDATE: not a target-site identity" .-> SPEC
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md · VERIFIED in 2026-12-12 supplement 02"]
+  SLOTS["300 planned slots; row-level status audit not done · VERIFIED as plan / UNKNOWN as completion"]
+  ATLAS --> SLOTS
+  WB["Semantic_AntiDrift_Compilation_Master.xlsx · named in user/project material"]
+  WBSTATE["Exact Library file match / bytes / hash · UNKNOWN"]
+  WB --> WBSTATE
+  EPI["Epistemic 2026-12-12 handoff · UNKNOWN (exact path 404)"]
+  DEP["Depth-sites 2026-12-12 handoff · UNKNOWN (exact path 404)"]
