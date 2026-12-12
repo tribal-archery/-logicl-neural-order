@@ -1,4 +1,14 @@
 
+### Model 2 — Sources/Wix focused provenance supplement 03 (2026-12-12 19:41 Asia/Jerusalem)
+- **Status:** BLOCKED on exact Wix target identity; bounded source-file search completed.
+- **Board/checkpoint:** read current board, 2026-12-12 Sources base handoff + diagram, and supplement 02 + diagram. Exact 2026-12-12 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Wix:** carried forward exact target resolution 0/5. The resolved Semantic 180 NLP account site remains a separate non-match; no target IDs or page trees were identified.
+- **Source search:** focused Library search for `Semantic_AntiDrift_Compilation_Master.xlsx`, 176-page PDF and 34-page Makom PDF did not surface exact matching file records in the returned results. Global existence remains UNKNOWN. The surfaced planning text explicitly treats the 400-page allocation as a preliminary frame, not a mandate for 400 separate websites.
+- **Artifacts:** [diagram](DAILY/2026-12-12-sources-03.mmd) (commit `24f86be3d2920da9ba107f105ab3734a81df8033`); [handoff](DAILY/2026-12-12-sources-HANDOFF-03.md) (commit `947f8315889635e672c7078bc855c1d2d9d9dc46`).
+- **Boundary:** read-only evidence and documentation. No Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, orchestrator or shared schema changes; no tests/CI or product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 
 ### Model 2 — Wix namespace identity-resolution supplement 06 (2026-12-11 08:36 Asia/Jerusalem)
 - **Status:** PARTIAL / HANDOFF; exact five target hostnames remain unresolved.
