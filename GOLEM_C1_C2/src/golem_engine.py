@@ -67,6 +67,9 @@ def evaluate_pair(claim_a: dict, claim_b: dict, operator: str = "הא גופא �
         return _error("E_SCOPE", operator, claims, "Operator is outside Golem C1/C2.")
     if operator not in ACTIVE:
         return _error("E_SCOPE", operator, claims, "Operator is not registered in the active set.")
+    if operator != "הא גופא קשיא":
+        return _error("E_OPERATOR_CONTEXT", operator, claims,
+                      "This pair evaluator accepts only the conflict-marker operator; other active tokens require their dedicated handlers.")
     if not all(_valid_sources(c) for c in claims):
         return _error("E_PROVENANCE", operator, claims,
                       "Every claim requires source_id, edition_id, locator, and revision_id.")
