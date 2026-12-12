@@ -32,7 +32,6 @@ The M100+ registry is a scaling target for logical machines. It does **not** mea
 - `.github/copilot-instructions.md` — repository operating contract.
 - `.github/agents/` — specialized agent profiles.
 - `ORGANIZATION_INDEX.md` — organization-level architecture index.
-- `INVESTOR_BRIEF_V1.md` — research/funding positioning and internal valuation scenarios.
 - `CONTACT_AND_COLLABORATION.md` — public route for technical, research, and partnership inquiries.
 
 ## Design principles
