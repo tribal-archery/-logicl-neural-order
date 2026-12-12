@@ -1,0 +1,127 @@
+johnson_epistemic_architecture:
+  architecture_id: "JOHNSON.EPISTEMIC_EYE.GEMARA_KABBALAH"
+  version: "0.1.0"
+  status: "INTERFACE_SCHEMA_DEFINED_MAPPING_PENDING"
+  executable: false
+  metaphor:
+    eye:
+      node_id: "EYE.EPISTEMIC_FRAME"
+      meaning: "מסגרת אפיסטמית עליונה שמארגנת תחומי ידיעה, סמכויות, גבולות וקשרי בדיקה"
+    lenses:
+      node_id: "LENS.FAMILY"
+      meaning: "משפחות כלים מובחנות; כל עדשה פועלת על סוג מסוים של יחידת ידע או קשר"
+      multiplicity: "OPEN_ENDED"
+      rule: "אין לצמצם עדשות שונות לאופרטור אחד רק בשל דמיון לשוני"
+  corpora:
+    gemara:
+      corpus_id: "CORPUS.GEMARA"
+      layer_id: "EPISTEMIC_LAYER.GEMARA"
+      current_module: "JOHNSON.HALICHOT_OLAM.NEURAL_WIKI"
+      role: "מיפוי מקור, ייחוס, לשון, מהלך, היסק, תחולה, מחלוקת והכרעה בסוגיות"
+    kabbalah:
+      corpus_id: "CORPUS.KABBALAH"
+      layer_id: "EPISTEMIC_LAYER.KABBALAH"
+      module_ref: null
+      status: "SCHEMA_NOT_YET_INSPECTED"
+      role: "ממשק עתידי לשפת Johnson של הקבלה; אין לטעון למיפוי סמנטי עד בדיקת סכמת המקור"
+  halichot_olam:
+    work_id: "WORK.HALICHOT_OLAM"
+    source_id: "SRC.HO.DAAT.MANTUA_1553"
+    gates:
+      - "HO.GATE.1"
+      - "HO.GATE.2"
+      - "HO.GATE.3"
+      - "HO.GATE.4"
+      - "HO.GATE.5"
+    chapters:
+      - "HO.CH.01"
+      - "HO.CH.02"
+      - "HO.CH.03"
+      - "HO.CH.04"
+      - "HO.CH.05"
+      - "HO.CH.06"
+      - "HO.CH.07"
+      - "HO.CH.08"
+      - "HO.CH.09"
+      - "HO.CH.10"
+      - "HO.CH.11"
+      - "HO.CH.12"
+      - "HO.CH.13"
+      - "HO.CH.14"
+    page_index: "wiki/הליכות-עולם.md"
+    gate_pages:
+      - "wiki/gates/gate-1.md"
+      - "wiki/gates/gate-2.md"
+      - "wiki/gates/gate-3.md"
+      - "wiki/gates/gate-4.md"
+      - "wiki/gates/gate-5.md"
+    chapter_pages_root: "wiki/chapters/"
+  epistemic_lenses:
+    - id: "LENS.SOURCE"
+      operation: "בדיקת מקור ומעמד מסירה"
+      applies_to: ["TEXT_UNIT", "SOURCE_WITNESS"]
+    - id: "LENS.ATTRIBUTION"
+      operation: "זיהוי דובר, דור, רב/תלמיד וכינוי"
+      applies_to: ["SPEAKER", "ALIAS", "STATEMENT"]
+    - id: "LENS.LEXICAL"
+      operation: "פענוח לשון הסוגיה ותפקידה"
+      applies_to: ["TERM", "QUESTION", "OBJECTION", "ANSWER"]
+    - id: "LENS.DIALECTICAL"
+      operation: "ניתוח סדר הטענות, הקושיות, התירוצים והסתירות"
+      applies_to: ["SUGYA", "CLAIM", "ARGUMENT_EDGE"]
+    - id: "LENS.MISHNAH"
+      operation: "ניתוח מבנה, ניסוח וכללי המשנה"
+      applies_to: ["MISHNAH_UNIT"]
+    - id: "LENS.HERMENEUTIC"
+      operation: "ניתוח מידות ודרכי היסק מדרשיות"
+      applies_to: ["VERSE", "INFERENCE", "DERASH"]
+    - id: "LENS.PESAK"
+      operation: "בחינת כללי הכרעה, תחולה וחריגים"
+      applies_to: ["DISPUTE", "HALAKHIC_OUTCOME"]
+    - id: "LENS.BOUNDARY"
+      operation: "בדיקת תחולה, חריגים, אי-ידיעה ומניעת הכללת יתר"
+      applies_to: ["RULE", "INFERENCE", "CROSS_CORPUS_LINK"]
+  shared_node_contract:
+    common_fields:
+      - "node_id"
+      - "corpus_id"
+      - "source_locator"
+      - "source_text"
+      - "semantic_type"
+      - "scope"
+      - "epistemic_status"
+      - "relations"
+      - "exceptions"
+      - "review_state"
+    corpus_boundary:
+      rule: "כל צומת שומר corpus_id ומקור משלו; קשר בין קורפוסים אינו מוחק את מקורו או את ההבחנה המושגית."
+    cross_corpus_relation_types:
+      - "STRUCTURAL_ANALOGY"
+      - "FUNCTIONAL_PARALLEL"
+      - "SHARED_TERM_CANDIDATE"
+      - "CONTRAST"
+      - "DEPENDENCY"
+      - "UNRESOLVED"
+    prohibited_automatic_merges:
+      - "מונח דומה אינו זהות סמנטית"
+      - "אנלוגיה מבנית אינה הוכחת תלות"
+      - "תפקיד דומה אינו הופך שתי שיטות לאותה שיטה"
+  integration_pipeline:
+    stages:
+      - "SOURCE_SEGMENTED"
+      - "NODE_EXTRACTED"
+      - "RELATION_TYPED"
+      - "BOUNDARY_CHECKED"
+      - "CROSS_CORPUS_CANDIDATE"
+      - "REVIEWED"
+      - "APPROVED"
+    approval_requirements:
+      - "מקור מדויק לכל צד של הקשר"
+      - "הגדרה של סוג הקשר"
+      - "נימוק שאינו מבוסס על דמיון מילולי בלבד"
+      - "בדיקת חריגים וגבולות תחולה"
+      - "אישור נפרד לכל מיפוי חוצה קורפוסים"
+  current_blockers:
+    - "סכמת Johnson של קורפוס הקבלה טרם אותרה ונבדקה במאגר הנוכחי."
+    - "חילוץ הליכות עולם עדיין חלקי; דפי הפרקים הם שלדי חילוץ ולא אישור לכיסוי מלא."
+    - "טרם קושרו צמתים למראי מקום ספציפיים בסוגיות מסכת."
