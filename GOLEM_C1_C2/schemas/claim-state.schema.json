@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Golem C1/C2 Claim Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claim_id", "claim_text", "source_refs", "state", "scope", "schema_version"],
+  "properties": {
+    "claim_id": {"type": "string", "minLength": 1},
+    "claim_text": {"type": "string", "minLength": 1},
+    "source_refs": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["source_id", "work", "edition_id", "locator", "revision_id"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "work": {"type": "string"},
+          "edition_id": {"type": "string"},
+          "locator": {"type": "string"},
+          "revision_id": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "span_start": {"type": ["integer", "null"], "minimum": 0},
+          "span_end": {"type": ["integer", "null"], "minimum": 0},
+          "checksum": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "author": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["named", "anonymous", "unknown", "disputed"]},
+        "author_id": {"type": ["string", "null"]},
+        "display_name": {"type": ["string", "null"]},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "stage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["explicit", "inferred", "unknown"]},
+        "stage_id": {"type": ["string", "null"]},
+        "label": {"type": ["string", "null"]},
+        "chronology_refs": {"type": "array", "items": {"type": "string"}},
+        "retraction": {"type": "boolean"}
+      }
+    },
+    "state": {
+      "type": "object", "additionalProperties": false,
+      "required": ["T", "P", "A", "V"],
+      "properties": {
+        "T": {"enum": ["U", 0, 1]},
+        "P": {"enum": [0, 1, 2]},
+        "A": {"enum": [0, 1, 2]},
+        "V": {"enum": [0, 1, 2]}
+      }
+    },
+    "scope": {"const": "GOLEM_C1_C2"},
+    "schema_version": {"type": "string"},
+    "candidate_origin": {"enum": ["human", "neural_proposal", "imported_source", "test_fixture"]},
+    "claim_status": {"enum": ["PROPOSED", "SOURCE_LOCATED", "EXTRACTED", "C1_CHECKED", "C2_CHECKED", "RESOLVED", "UNRESOLVED", "BLOCKED", "HUMAN_REVIEWED"]}
+  }
+}
