@@ -1,0 +1,69 @@
+registry_id: GOLEM_TALMUDIC_OPERATORS
+version: 0.1.0
+status: PROVISIONAL_SPECIFICATION
+scope: [C1, C2]
+provenance_guard:
+  opcode: K_PROVENANCE_GUARD
+  required_before_all_gates: true
+  missing_source_result: E_PROVENANCE
+active:
+  - token: ["מי אמר", "מני"]
+    opcode: K_ATTRIBUTE
+    cause: C1
+    writes: [A]
+  - token: ["היכי תני", "היכי כתיב"]
+    opcode: K_SOURCE
+    cause: C1
+    writes: []
+  - token: ["הא גופא קשיא"]
+    opcode: K_DISTINGUISH
+    cause: C1_TO_C2
+    writes: []
+  - token: ["מעיקרא", "השתא"]
+    opcode: K_TEMPORAL_STAGE
+    cause: C2
+    writes: [V]
+  - token: ["הדר ביה"]
+    opcode: K_VERSION
+    cause: C2
+    writes: [V]
+  - token: ["לא קשיא"]
+    opcode: [K_RESOLVE_C1, K_RESOLVE_C2]
+    cause: [C1, C2]
+    writes: [P]
+    requires_prior_gate_evidence: true
+  - token: ["תריץ"]
+    opcode: K_COMMIT
+    cause: [C1, C2]
+    writes: [P]
+    requires_prior_successful_resolution: true
+  - token: ["איכא דאמרי"]
+    opcode: K_ATTRIBUTE
+    cause: C1
+    behavior: create_attributed_branch
+    writes: [A]
+blocked:
+  - token: "מתיבי"
+    error: E_SCOPE
+  - token: "רמינהי"
+    error: E_SCOPE
+  - token: "איבעיא להו"
+    error: E_SCOPE
+  - token: "מאי בינייהו"
+    error: E_SCOPE
+  - token: "לא צריכא"
+    error: E_SCOPE
+  - token: "תסתיים"
+    error: E_SCOPE
+  - token: "ופליג"
+    error: E_SCOPE
+state_domains:
+  T: [U, 0, 1]
+  P: [0, 1, 2]
+  A: [0, 1, 2]
+  V: [0, 1, 2]
+shev_prior:
+  weights: [0.45, 0.35, 0.20]
+  usage: confidence_prior_only
+  forbidden_effects: [T, source_authority, attribution, chronology, commit]
+trace_required: true
