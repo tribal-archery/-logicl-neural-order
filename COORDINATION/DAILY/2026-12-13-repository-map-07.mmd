@@ -1,0 +1,34 @@
+flowchart TD
+  subgraph S180["Semantic 180 central repository"]
+    MED["MEDUZOT index and processors"]
+    KR["Kraken 0.7 demo"]
+    ORC["NEURAL_ORCHESTRATION V1"]
+    SC["Task / Result schemas"]
+    MED --> KR
+    ORC --> SC
+  end
+
+  subgraph A["AmbassadorOv"]
+    ART["ARTIFICAL-LOGICAL-ORDERS"]
+    MAO["multi-agent-orchestator"]
+    DSG["deterministic-source-guard"]
+    W1["WANGA-LAB.-01"]
+    AI231["Project-AI231-Miorna"]
+  end
+
+  subgraph Q["Quadruple-Multilevel-projection-project"]
+    W2["WANGA-LAB"]
+  end
+
+  ART ---| "identical inspected tree snapshot" | MAO
+  W1 ---| "identical ARCHITECTURE_REGISTRY.json blob" | W2
+
+  ART -. "candidate orchestration overlap; runtime link unverified" .-> ORC
+  DSG -. "candidate evidence-control role; no executable guard found" .-> ORC
+  AI231 -. "research-topic relation only; no runtime link verified" .-> KR
+  W2 -. "candidate governance / infrastructure relation" .-> S180
+
+  classDef verified fill:#dcefe3,stroke:#287a46,color:#102b19
+  classDef candidate fill:#fff1cf,stroke:#a87516,color:#3d2b05
+  class MED,KR,ORC,SC verified
+  class ART,MAO,DSG,W1,W2,AI231 candidate
