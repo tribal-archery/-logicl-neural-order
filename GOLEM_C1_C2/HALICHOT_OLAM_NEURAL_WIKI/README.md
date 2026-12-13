@@ -26,7 +26,7 @@
 
 ## Current checkpoint — 2026-12-12
 - Chapter 2 was expanded from Daat PDF pages 9–10, lines 214–247.
-- The primary-scan lexicon now contains 84 partial records (39 earlier records plus 45 chapter-3 alias/attribution entries).
+- The primary-scan lexicon now contains 91 partial records (84 earlier records plus 7 chapter-4 entries).
 - The isolated neural graph contains source-located chapter 2 units and provenance-bearing structural edges.
 - Whole-book extraction and review remain incomplete; tractate work remains prohibited.
 
