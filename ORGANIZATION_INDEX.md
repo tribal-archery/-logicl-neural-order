@@ -81,3 +81,26 @@ Suggested project structure:
 - `ROLES_AND_DECISION_GATES.md` — human oversight and escalation model.
 - `RESEARCH_ROADMAP.md` — research milestones.
 
+
+
+## Semantic 180 — organized architecture and component register
+
+- [Organized Architectural Blueprint (HE/EN) v0.2](research/SEMANTIC_180_ORGANIZED_ARCHITECTURAL_BLUEPRINT_HE_EN_V0_2.md) — canonical bilingual arrangement of the 360³ point-space proposal, internal potential graphs, the two distinct graphs and Double-Arc Graph Architecture, operational networks, envelopes, Neural Postal Authority, dynamic weights, temporal-spatial context, relative convergence, semantic emergence, language compilation, provenance, and open engineering questions.
+- [Semantic 180 Component Register v0.1](components/SEMANTIC_180_COMPONENT_REGISTER_V0_1.md) — twenty responsibility domains derived from the blueprint. These are architecture components, not claims of deployed modules or separate repositories.
+- [Neural Wikipedia index — canonical navigation](https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md).
+
+## Repository visibility snapshot — 2026-12-13
+
+The connected GitHub listing returned nine repositories owned by tribal-archery: seven public and two private. The public index records the public repositories below. Private repository names and contents are intentionally not copied into this public index pending a separate exposure review.
+
+| Public repository | Current role / inventory status |
+|---|---|
+| -logicl-neural-order | Neural / logical architecture workspace |
+| copilot-cli | CLI / agent tooling |
+| MAM-parsed | MAM parsed research corpus |
+| mermaid | Diagram / visualization infrastructure |
+| Qdprojects | Project workspace |
+| unetbootin | Existing software project |
+| vscode-azure-blockchain-ethereum | Existing software project |
+
+Visibility is a point-in-time snapshot, not a permanent guarantee. Two additional repositories were returned as private by the connected GitHub listing; this session's GitHub interface does not expose a repository-visibility update operation or repository-creation operation. No private repository was made public.
