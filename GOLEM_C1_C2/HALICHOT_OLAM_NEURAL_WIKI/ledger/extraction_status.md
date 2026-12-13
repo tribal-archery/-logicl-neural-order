@@ -100,3 +100,13 @@ Do not begin tractate extraction or cross-corpus integration until the complete 
 - Chapter 3 remains `PARTIAL_SOURCE_GROUNDED`: source text segmentation is recorded, but image-level collation, verification of cited Talmudic occurrences, lexicon deduplication, and whole-book regression remain open.
 - No tractate extraction, Kabbalah integration, or 360-degree mapping was performed.
 - Next source unit: שער שני, פרק א, beginning at PDF page 13, source line 352.
+
+## Automated extraction checkpoint — 2026-12-13 (שער שני, פרק א, יחידה 1)
+
+- נקראו README, ledger, source map, הגרף המבודד, הלקסיקון, הערך הראשי ודפי הפרקים הקיימים לפני השינוי. מזהה הפרק הוא HO.CH.04.
+- נפתח מחדש מקור דעת על פי מנטובה שנ״ג (89 עמודים). נבדקו שורות 352–368, PDF עמ׳ 13–14.
+- דף פרק 4 הורחב ביחידת חילוץ רציפה ראשונה: מתיבי/תיובתא, רמיא, אתקפתא; פריך/מגדף וייחוסם נשארו לא מוכרעים.
+- נוספו 7 רשומות לקסיקון, 8 צומתי גרף (יחידה + 7 מונחים) ו-9 קשתות עם locator וסטטוס.
+- רק שורות 352–368 נבדקו ברצף; פרק 4 נשאר PARTIAL_SOURCE_GROUNDED. יש להמשיך משורה 369 עד תחילת פרק ב בשורה 626.
+- בדיקות: התאמת locators בין דף/לקסיקון/גרף נבדקה ידנית; ספירת התוספות: 7 רשומות, 8 צמתים, 9 קשתות. Parser YAML/Markdown וקולציה חזותית לא הורצו.
+- אין מיזוג סמנטי, קישור למסכת, לקבלה או ל-360, ואין חילוץ מסכת.
