@@ -1,0 +1,11 @@
+%% Checked 2026-12-13 19:49 Asia/Jerusalem
+flowchart TD
+  ATLAS["GitHub docs/atlas directory on master"] -->|30 numbered Markdown files verified| MODS["Atlas module documents 01–30"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"] -->|documents navigation aggregation| PORTAL["Portal"]
+  PORTAL -->|report-documented navigation links| COG["Cognitive"]
+  PORTAL -->|report-documented navigation links| ARCH["Architecture"]
+  PORTAL -->|report-documented navigation links| MAKOM["Makom"]
+  DEEP["Deep site identity and live content"]:::unknown
+  WIX["Five supplied Wix hostnames → metaSiteId/page trees"]:::unknown
+  ATLAS -->|relationship to the 300-slot index not verified in this run| SLOT["300-slot census"]:::unknown
+  classDef unknown stroke-dasharray: 5 5;
