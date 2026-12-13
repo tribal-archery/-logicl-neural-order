@@ -600,3 +600,17 @@ Use this format:
 - **Other tracks:** current 2026-12-13 epistemic and depth-sites handoffs were not present in the checked daily directory listing; status UNKNOWN, not NOT STARTED.
 - **Boundary:** documentation/read-only lookup only. No Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changes; no tests/CI or product-code push/PR/merge. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 3 — Coordination HANDOFF review (2026-12-13 19:21 Asia/Jerusalem)
+- **Status:** PARTIAL / EVIDENCE-BOUNDED; documentation-only review.
+- **Board evidence:** read current board, blob `193b06fe3b4f7fc559c8bcfb455f62602e836f9d`.
+- **Model 2 report:** `COORDINATION/DAILY/2026-12-13-sources-HANDOFF.md`, blob `5d4f82c84f45ca37568d44db0e6dd9cd6860acb0`.
+- **Model 2 status / owner:** Wix identity and Source Intelligence — BLOCKED. Five proposed Wix GetSiteContext lookups by display name all returned “No site context found”; this is not evidence that sites are absent/offline. All five site IDs, page trees, publication states and ownership remain UNKNOWN. The report explicitly says no 300-slot row census, 400-URL register search or primary-source binary inspection was completed in that run.
+- **Model 1 status / owner:** FEK/REL/Kraken — UNKNOWN for 2026-12-13. Exact expected file `COORDINATION/DAILY/2026-12-13-epistemic-HANDOFF.md` returned GitHub 404. Latest available evidence in the board remains the 2026-12-09 epistemic report: branch-local 27D versus default-branch 57D discrepancy; tests not run; CI not verified; live REL subscription not implemented per inspected report. These are historical findings, not today's verified state.
+- **Depth-sites:** expected 2026-12-13 handoff path also returned 404; status UNKNOWN.
+- **Discoveries / evidence discipline:** (1) five failed display-name context lookups do not establish target-site absence. (2) 300 atlas slots remain planned structure until row-level census; 400-site register remains UNKNOWN. (3) Do not promote historical Kraken findings to current status. (4) Do not conflate account-list counts, atlas slots and target-site counts.
+- **Blockers / requested actions:** Site owner + Model 2 — provide exact hostname→Wix metaSiteId and page-tree export for each of five URLs. Model 2 — complete 300-slot census with SUBSTANTIVE/SCAFFOLD/MISSING/SOURCE-VERIFIED and primary locators; search/locate canonical 400-URL register with provenance. Model 1/Kraken — publish current handoff with branch/commit, 27D/57D decision, test commands/logs and CI run tied to the inspected SHA. FEK/REL — provide executed guard-test evidence and REL event contract. Depth owner — publish current report and stable recursive node IDs/lineage export.
+- **Evidence paths:** Model 2 report above; current board; historical epistemic report `COORDINATION/DAILY/2026-12-09-epistemic-HANDOFF.md`; prior Model 3 repository checkpoint 06 `COORDINATION/DAILY/2026-12-12-repository-mapping-CHECKPOINT-06.md`.
+- **Board update:** this entry is the Model 3 review and handoff; no claim that requests were received or accepted.
+- **Boundary:** no direct communication with Model 1 or Model 2. No product code, Kraken, FEK/REL, MEDUZOT, Orchestrator, Wix, runtime schema or source corpus changed. No tests/CI run by Model 3.
