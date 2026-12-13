@@ -3,7 +3,7 @@
 **Status:** PARTIAL PRIMARY-SOURCE EXTRACTION  
 **Johnson layer:** non-executable knowledge graph draft  
 **Primary source:** אתר דעת, מהדורה על פי מנטובה שנ״ג, PDF בן 89 עמודים  
-**Scope:** five gates, fourteen chapters, 84 partial term records, and a typed integration schema for the Gemara corpus.
+**Scope:** five gates, fourteen chapters, 91 partial term records, and a typed integration schema for the Gemara corpus.
 
 ## Main entry
 - `wiki/הליכות-עולם.md` — neural Wikipedia article for הליכות עולם.
