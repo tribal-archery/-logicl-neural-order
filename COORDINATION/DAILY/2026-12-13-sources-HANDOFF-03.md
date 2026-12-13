@@ -64,5 +64,5 @@ Parallelize owner-side Wix identity/page-tree export with the 300-slot census an
 **Not changed:** no Wix page/site/domain/navigation/content/publication, no Kraken, no MEDUZOT, no `NEURAL_ORCHESTRATION/orchestrator.py`, no FEK/REL, no neural runtime or shared schema was changed.
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]
-[BOARD UPDATE: BLOCKED until board read-back]
+[HANDOFF: READY]
+[BOARD UPDATE: VERIFIED — board entry read back]
