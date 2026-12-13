@@ -1,0 +1,14 @@
+%% Checked 2026-12-13 15:50 Asia/Jerusalem
+flowchart TD
+  U["Five user-supplied Wix hostnames"] --> Q["Wix Sites API: WIX + HEADLESS namespace query"]
+  Q --> R["47 account-visible site records enumerated"]
+  R --> X["Exact URL comparison: 0 of 5 matches"]
+  X --> I["Target metaSiteIds and page trees: UNKNOWN"]
+  P["docs/SEMANTIC180_PORTAL_REPORT.md"] -->|documents navigation relationship| C["Cognitive space"]
+  P -->|documents navigation relationship| A["Architecture space"]
+  P -->|documents navigation relationship| M["Makom space"]
+  P -->|does not document| D["Deep site role: UNKNOWN"]
+  C -.->|live-site identity/link not verified; CANDIDATE| U
+  A -.->|live-site identity/link not verified; CANDIDATE| U
+  M -.->|live-site identity/link not verified; CANDIDATE| U
+  D -.->|live-site identity/link not verified; UNKNOWN| U
