@@ -29,7 +29,7 @@ The Daat edition's contents and preface identify five gates and fourteen chapter
 | שער שלישי | 2 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער רביעי | 4 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער חמישי | 3 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
-| **Total** | **84** | **PARTIAL — NOT COMPLETE** |
+| **Total** | **91** | **PARTIAL — NOT COMPLETE** |
 
 See `lexicon/terms.primary-scan.v0.1.yaml` for term-level locators and summaries.
 
