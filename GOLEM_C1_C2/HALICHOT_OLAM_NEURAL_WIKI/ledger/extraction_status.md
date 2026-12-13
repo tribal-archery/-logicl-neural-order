@@ -25,7 +25,7 @@ The Daat edition's contents and preface identify five gates and fourteen chapter
 | Area | Current records | Status |
 |---|---:|---|
 | שער ראשון | 62 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
-| שער שני | 13 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
+| שער שני | 20 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער שלישי | 2 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער רביעי | 4 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
 | שער חמישי | 3 | PARTIAL_PRIMARY_TEXT_LAYER_CHECKED |
