@@ -36,3 +36,8 @@
 - The primary-scan lexicon contains 84 partial records; chapter-3 identities remain unresolved placeholders.
 - The isolated graph now records seven chapter-3 extraction units and 45 source-term nodes, with provenance-bearing structural edges only.
 - Whole-book extraction/review remains incomplete; tractate work remains prohibited.
+
+## Checkpoint — 2026-12-13 (chapter 4, unit 1)
+- Chapter 4 (HO.CH.04, שער שני פרק א) now includes its first contiguous source unit: Daat PDF pp. 13–14, lines 352–368.
+- The text distinguishes מתיבי/תיובתא, רמיא and אתקפתא. פריך/מגדף attribution and the Savoraic possibility remain unresolved.
+- Seven lexicon records, one unit node, seven term nodes and nine provenance-bearing edges were added. Continue at line 369; chapter and book remain partial. No tractate or cross-corpus integration.
