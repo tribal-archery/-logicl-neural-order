@@ -237,3 +237,28 @@ chapter3_lexicon_nodes:
     - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-060", source_locator: "Daat PDF p.13, lines 342,342", status: PRIMARY_TEXT_LAYER_CHECKED}
     - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-061", source_locator: "Daat PDF p.13, lines 343,344", status: PRIMARY_TEXT_LAYER_CHECKED}
     - {from: HO.CH.03, type: HAS_SOURCE_TERM, to: "LEX.HO1-062", source_locator: "Daat PDF p.13, lines 345,345", status: PRIMARY_TEXT_LAYER_CHECKED}
+
+chapter4_increment:
+  chapter_id: HO.CH.04
+  status: PARTIAL_SOURCE_GROUNDED
+  source_locator: {edition: DAAT_MANTUA_1553, pdf_pages: [13, 14], lines: [352, 368]}
+  nodes:
+    - {id: HO.CH.04.U1, type: EXTRACTION_UNIT, label: "לשונות קושיה וייחוס פריך/מגדף", source_locator: "Daat PDF pp.13-14, lines 352-368", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: LEX.HO2-001, type: SOURCE_TERM, label: "מתיבי", source_locator: "Daat PDF pp.13-14, lines 354-358", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: LEX.HO2-002, type: SOURCE_TERM, label: "תיובתא", source_locator: "Daat PDF pp.13-14, lines 354-358", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: LEX.HO2-003, type: SOURCE_TERM, label: "רמיא", source_locator: "Daat PDF pp.13-14, lines 359-360", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: LEX.HO2-004, type: SOURCE_TERM, label: "אתקפתא", source_locator: "Daat PDF p.14, lines 361-362", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {id: LEX.HO2-005, type: SOURCE_TERM, label: "פריך", source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+    - {id: LEX.HO2-006, type: SOURCE_TERM, label: "מגדף", source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+    - {id: LEX.HO2-007, type: SOURCE_TERM, label: "רבנן סבוראי", source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+  relations_with_provenance:
+    - {from: HO.GATE.02, type: CONTAINS, to: HO.CH.04, source_locator: "Daat PDF p.13, lines 346-353", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04, type: HAS_UNIT, to: HO.CH.04.U1, source_locator: "Daat PDF pp.13-14, lines 352-368", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-001, source_locator: "Daat PDF pp.13-14, lines 354-358", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-002, source_locator: "Daat PDF pp.13-14, lines 354-358", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-003, source_locator: "Daat PDF pp.13-14, lines 359-360", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-004, source_locator: "Daat PDF p.14, lines 361-362", status: PRIMARY_TEXT_LAYER_CHECKED}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-005, source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-006, source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+    - {from: HO.CH.04.U1, type: SOURCE_LOCATES, to: LEX.HO2-007, source_locator: "Daat PDF p.14, lines 363-368", status: UNRESOLVED_PLACEHOLDER}
+  boundaries: {semantic_merge: PROHIBITED, cross_corpus_edges: PROHIBITED, talmudic_occurrence_links: UNINSTANTIATED_SLOTS_ONLY, abstract_360_links: PROHIBITED}
