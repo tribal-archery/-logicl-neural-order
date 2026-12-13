@@ -83,4 +83,4 @@ Parallelize owner-side Wix hostname→metaSiteId/page-tree export with the 300-s
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
 [HANDOFF: READY]
-[BOARD UPDATE: VERIFIED only after board read-back]
+[BOARD UPDATE: VERIFIED]
