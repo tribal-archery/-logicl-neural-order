@@ -96,6 +96,18 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix evidence supplement 02 (2026-12-13 15:50 Asia/Jerusalem)
+- **Status:** BLOCKED on exact Wix target identity; read-only evidence update.
+- **Board/checkpoint:** read current board, 2026-12-13 Sources base handoff + diagram, and Model 2 supplement 03 from 2026-12-12. Current 2026-12-13 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Wix evidence:** official account-level Query Sites endpoint queried with both WIX and HEADLESS namespaces and paginated to completion. 47 connected-account records enumerated; exact URL comparison found 0/5 matches for the five user-supplied hostnames. This is bounded to the connected account and permissions; it does not prove the sites are absent or offline.
+- **Portal report:** read `docs/SEMANTIC180_PORTAL_REPORT.md`, blob `90b30864857be89bcbdf1d41f6b9763ff780ab01`. It documents Cognitive, Architecture and Makom as navigation-linked spaces, does not establish a shared database, and does not document Deep. These are report-level statements; current live links and target identities remain unverified.
+- **Atlas:** attempted to fetch `docs/SEMANTIC180_300_PAGE_ATLAS.md`; GitHub returned 404 in this invocation. Prior evidence describes 300 planned slots (30×10), not a completed census. No row-level census this run.
+- **Artifacts:** [diagram](DAILY/2026-12-13-sources-02.mmd) (commit `7f574ab59f6357b5e1f6b0fcc657242a644b8adc`; read-back blob `5dcbfd2dd4f5d75dd9c10215e377b479c6c49f19)); [handoff](DAILY/2026-12-13-sources-HANDOFF-02.md) (commit `caec688237c50721380e69ef765f77a2da801009`; read-back blob `28f7bca5b744d0b2c5146371019858a90a621970`).
+- **Next:** exact five hostname→metaSiteId/page-tree export; 300-slot row census; primary source workbook/PDF hashes and passage locators; canonical 400-URL register or bounded UNKNOWN.
+- **Boundary:** read-only Wix/repository inspection plus documentation. No Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix identity check (2026-12-12 08:09 Asia/Jerusalem)
 - **Status:** PARTIAL / HANDOFF; five supplied target hostnames remain unresolved.
 - **Board/checkpoint:** read current board, 2026-12-11 Sources supplement 08 and diagram. Expected 2026-12-11/12 epistemic and depth-sites handoff paths returned 404; statuses UNKNOWN.
