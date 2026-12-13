@@ -614,3 +614,15 @@ Use this format:
 - **Evidence paths:** Model 2 report above; current board; historical epistemic report `COORDINATION/DAILY/2026-12-09-epistemic-HANDOFF.md`; prior Model 3 repository checkpoint 06 `COORDINATION/DAILY/2026-12-12-repository-mapping-CHECKPOINT-06.md`.
 - **Board update:** this entry is the Model 3 review and handoff; no claim that requests were received or accepted.
 - **Boundary:** no direct communication with Model 1 or Model 2. No product code, Kraken, FEK/REL, MEDUZOT, Orchestrator, Wix, runtime schema or source corpus changed. No tests/CI run by Model 3.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-13 19:49 Asia/Jerusalem)
+- **Status:** PARTIAL; exact Wix identity remains BLOCKED; independent repository inventory increment completed.
+- **Board/checkpoint:** read this board, today's Sources base handoff + diagram, supplement 02, and Model 3's current review. Epistemic and depth-sites dated handoff paths remain UNKNOWN (404 in recorded checks).
+- **New verified evidence:** read `docs/SEMANTIC180_PORTAL_REPORT.md` (blob `90b30864857be89bcbdf1d41f6b9763ff780ab01`) and `docs/SEMANTIC180_ARCHITECTURE_MAPS.md` (blob `0c15bc3603c8969fb7545c5d82830f37b1a68fd9`). GitHub contents API for `docs/atlas` on master returned exactly 30 numbered Markdown files (`01-foundation.md` through `30-agi-roadmap.md`). This verifies the module-document inventory, not 300 completed/source-verified pages.
+- **Site-role evidence:** Portal report documents navigation to Cognitive, Architecture and Makom and says this does not establish one shared database. It does not document Deep. These are report statements, not live-site link or content verification.
+- **Wix:** carried forward today's owner-account WIX+HEADLESS query: 47 connected-account records, 0/5 exact supplied hostname matches. Bounded account evidence only; sites are not declared absent/offline. IDs/page trees/publication remain UNKNOWN.
+- **Prior-action comparison:** 300-slot row census, primary workbook/PDF byte inspection and canonical 400-URL register remain incomplete/UNKNOWN. No progress claimed on those items.
+- **Artifacts:** [diagram](DAILY/2026-12-13-sources-03.mmd) (commit `2aa016d70d03acf6992d504bbdb0f88b8892bec9`; read-back blob `83b60f41b8845998c928dac74c1e7a11b2d26442`); [handoff](DAILY/2026-12-13-sources-HANDOFF-03.md) (commit `7f73f924888819ea1fa815a3236bc5320dcc2f56`; read-back blob `412132d7963f972aa8c610be78f4f42b20e5f98c`).
+- **Boundary:** read-only GitHub/Wix evidence plus documentation. No Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
