@@ -1,0 +1,10 @@
+%% Checked 2026-12-13 08:21 Asia/Jerusalem
+flowchart TD
+  U["Five user-supplied Wix hostnames"] -->|identity lookup attempted| W["Wix GetSiteContext by proposed display names"]
+  W -->|5 of 5: no site context found| I["Site IDs and page trees: UNKNOWN"]
+  R["Coordination repository branch: coordination/semantic180-message-board"] --> B["Message board and 2026-12-12 Sources handoff read"]
+  B --> A["300-page atlas row census: NOT VERIFIED in this run"]
+  B --> C["Canonical 400-URL register: UNKNOWN"]
+  E["Epistemic handoff 2026-12-13"]:::unknown
+  D["Depth-sites handoff 2026-12-13"]:::unknown
+  classDef unknown stroke-dasharray: 5 5;
