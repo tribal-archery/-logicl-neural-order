@@ -880,3 +880,67 @@ boundaries:
     semantic_role: "הפניה למקור חיצוני המתואר בידי המחבר"
     constraints: ["תוכן ספר הישר לא נבדק במסגרת חילוץ זה"]
     status: "SOURCE_REFERENCE_ONLY"
+  - id: HO2-001
+    term: "מתיבי"
+    gate: 2
+    chapter: 1
+    source_pages: [13, 14]
+    source_lines: "354-358"
+    source_definition: "לשון קושיה הנמנית עם מתחלפותיה; ההבחנה המדויקת נשמרת בהקשר."
+    semantic_role: "QUESTION_TERM"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-002
+    term: "תיובתא"
+    gate: 2
+    chapter: 1
+    source_pages: [13, 14]
+    source_lines: "354-358"
+    source_definition: "לפי המחבר, השגה על אמורא מכוח משנה או ברייתא; מצוין גם שימוש כלפי תנא מכוח פסוק."
+    semantic_role: "SOURCE_BASED_OBJECTION"
+    constraints: ["תחולה בכל מופע לא אומתה"]
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-003
+    term: "רמיא"
+    gate: 2
+    chapter: 1
+    source_pages: [13, 14]
+    source_lines: "359-360"
+    source_definition: "הצבת משניות וברייתות סותרות זו לזו; המחבר מציין גם קושיית פסוקים זה על זה."
+    semantic_role: "CONTRADICTION_PRESENTATION"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-004
+    term: "אתקפתא"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "361-362"
+    source_definition: "לפי המחבר, קושיה מכוח פלפול וסברה ולא מכוח משנה וברייתא."
+    semantic_role: "REASONING_BASED_OBJECTION"
+    status: "PRIMARY_TEXT_LAYER_CHECKED"
+  - id: HO2-005
+    term: "פריך"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "363-368"
+    source_definition: "לשון הנדונה בהקשר רב אחאי; הייחוס והשכבה אינם מוכרעים."
+    semantic_role: "UNRESOLVED_PLACEHOLDER"
+    status: "UNRESOLVED_PLACEHOLDER"
+  - id: HO2-006
+    term: "מגדף"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "363-368"
+    source_definition: "לשון הנדונה בהקשר רבי אבהו; הייחוס והשכבה אינם מוכרעים."
+    semantic_role: "UNRESOLVED_PLACEHOLDER"
+    status: "UNRESOLVED_PLACEHOLDER"
+  - id: HO2-007
+    term: "רבנן סבוראי"
+    gate: 2
+    chapter: 1
+    source_pages: [14]
+    source_lines: "363-368"
+    source_definition: "אפשרות ייחוס שהמחבר מעלה ביחס לחלק מן הלשונות/התוספות; לא הוכרעה."
+    semantic_role: "UNRESOLVED_PLACEHOLDER"
+    status: "UNRESOLVED_PLACEHOLDER"
