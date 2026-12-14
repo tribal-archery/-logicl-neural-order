@@ -1,0 +1,29 @@
+flowchart TD
+  subgraph S180["tribal-archery / -logicl-neural-order"]
+    IDX["MEDUZOT index — 48 records"]
+    REG["Processor registry — scaffold / untrained"]
+    ENG["Meduzot processor engine"]
+    KRAKEN["Kraken 0.7 synthetic demo"]
+    ORCH["Neural Orchestration V1 specification"]
+    SCHEMA["Shared task/result envelope"]
+    IDX --> REG --> ENG
+    KRAKEN --> ENG
+    ORCH --> SCHEMA
+  end
+  MAM["tribal-archery / MAM-parsed"]
+  MAMP["tribal-archery / MAM-parse"]
+  ART["AmbassadorOv / ARTIFICAL-LOGICAL-ORDERS"]
+  MAO["AmbassadorOv / multi-agent-orchestator"]
+  W1["AmbassadorOv / WANGA-LAB.-01"]
+  W2["Quadruple / WANGA-LAB registry"]
+  GUARD["AmbassadorOv / deterministic-source-guard"]
+  AI231["AmbassadorOv / Project-AI231-Miorna"]
+  ARK["Quadruple / ARK-KERNEL-OVERSIGHT"]
+  MAM -. "candidate source; ingestion unverified" .-> IDX
+  MAMP -. "possible parser relationship" .-> MAM
+  ART -. "README match; ancestry unverified" .-> MAO
+  ART -. "candidate orchestration comparison" .-> ORCH
+  GUARD -. "candidate evidence-control overlap" .-> ORCH
+  W1 -. "canonical identity conflict" .-> W2
+  AI231 -. "research-track relation only" .-> KRAKEN
+  W2 -. "candidate oversight relation" .-> ARK
