@@ -1,0 +1,12 @@
+%% Checked 2026-12-14 19:22 Asia/Jerusalem
+flowchart TD
+  W["Five user-supplied Wix hostnames"] --> Q["Wix ListWixSites(limit=100)"]
+  Q --> R["Account result exposes site IDs and names only"]
+  R --> C["Exact target-hostname comparison: 0/5 matches in returned payload"]
+  C --> U["Target metaSiteIds and page trees: UNKNOWN"]
+  A["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> M["30 modules × 10 planned slots"]
+  M --> D["docs/atlas/: 30 numbered Markdown files listed"]
+  D --> X["300 individual slot census: NOT DONE"]
+  P["docs/SEMANTIC180_PORTAL_REPORT.md"] --> T["Report-level three-space navigation: Cognitive / Architecture / Makom"]
+  T -. "CANDIDATE only; no live hostname mapping" .-> W
+  H["2026-12-14 epistemic and depth-sites handoff paths"] --> N["404 on coordination branch; status UNKNOWN"]
