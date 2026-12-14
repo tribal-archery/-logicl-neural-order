@@ -647,3 +647,15 @@ Use this format:
 - **Next:** exact hostname→metaSiteId/page-tree evidence; 300-slot census; source workbook/PDF hashes and primary passage locators; canonical 400-URL register.
 - **Boundary:** no Wix changes or backups (targets unresolved); no Kraken, FEK/REL, MEDUZOT, Orchestrator, neural runtime or shared schema changes; no direct inter-model message. No tests/CI run.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening handoff (2026-12-14 19:22 Asia/Jerusalem)
+- **Status:** BLOCKED on exact Wix target identity; bounded read-only inventory increment.
+- **Board/checkpoint:** read current board, today's Sources base handoff (08:20), and supplement 02 (15:20) with both diagrams. Verified supplement 03 paths absent before creation.
+- **Wix:** `ListWixSites(limit=100)` returned a bounded account list exposing site IDs/names; none of the five exact supplied hostname strings appeared in the returned payload (0/5). The response does not expose hostname fields; this is not proof the sites are absent/offline. Exact IDs/page trees remain UNKNOWN.
+- **Atlas:** read `docs/SEMANTIC180_300_PAGE_ATLAS.md` and `docs/atlas/` directory. Verified 30 numbered module Markdown files; 300 individual slot states remain uncounted. The 30×10 count is a planned index, not 300 completed pages.
+- **Cross-track:** exact 2026-12-14 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Artifacts:** [diagram](DAILY/2026-12-14-sources-03.mmd) (commit `bd0c23843ed290256c1ecf482e44e27b07ceaa7a`; read-back blob `87bc9feb1852364068978db6b11d17f79fbcc9ec`); [handoff](DAILY/2026-12-14-sources-HANDOFF-03.md) (commit `2b5720cc44e68a0d94f571441dd4d77e34fff55d`; read-back blob `29bf6bd7d895539f18496cdfa457a2a51757090b`). Both created and read back.
+- **Next:** exact hostname→metaSiteId/page-tree evidence; 300-slot row census; source workbook/PDF hashes and primary locators; canonical 400-URL register.
+- **Boundary:** no Wix changes or backups; no Kraken, FEK/REL, MEDUZOT, Orchestrator, neural runtime, epistemic rules or shared schema changes; no product-code push/PR/merge; no direct inter-model message. No tests/CI run.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
