@@ -76,5 +76,5 @@ Parallelize owner-side Wix hostname/page-tree export with the 300-slot census an
 - CANDIDATE: three site-role descriptions recorded in the Portal report as potential correspondence to the requested targets; live identity not verified.
 - UNKNOWN: five target IDs/page trees/publication state; Deep role; current epistemic/depth work; current live site links; 300-row completion; 400-URL register; primary-source binary hashes.
 
-[HANDOFF: BLOCKED]  
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]  
+[BOARD UPDATE: VERIFIED]
