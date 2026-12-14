@@ -626,3 +626,14 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-13-sources-03.mmd) (commit `2aa016d70d03acf6992d504bbdb0f88b8892bec9`; read-back blob `83b60f41b8845998c928dac74c1e7a11b2d26442`); [handoff](DAILY/2026-12-13-sources-HANDOFF-03.md) (commit `7f73f924888819ea1fa815a3236bc5320dcc2f56`; read-back blob `412132d7963f972aa8c610be78f4f42b20e5f98c`).
 - **Boundary:** read-only GitHub/Wix evidence plus documentation. No Wix changes; no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-14 08:20 Asia/Jerusalem)
+- **Status:** BLOCKED on exact target identity; documentation-only increment.
+- **Board/checkpoint:** read board (pre-update blob `ce55ae1b708ec47cfaea5b993fac1c8088cc7f45`), 2026-12-13 Sources handoff and diagram. Expected 2026-12-13 epistemic and depth-sites handoffs returned 404; statuses UNKNOWN.
+- **Wix:** `ListWixSites(nameSearch="Semantic 180")` returned one Semantic 180 NLP site, URL `https://headless-xodcleepvjy-beywolf5-1408.wix-site-host.com/`, a non-match. Five requested hostnames remain 0/5 mapped to site IDs/page trees.
+- **Sources:** read `docs/SEMANTIC180_300_PAGE_ATLAS.md` (30×10 planned slots; not a completed 300-row census) and `docs/SEMANTIC180_PORTAL_REPORT.md` (report-level Cognitive/Architecture/Makom navigation; no shared database claim; Deep not documented).
+- **Artifacts:** [diagram](DAILY/2026-12-14-sources.mmd) (commit `2f5afeb40733ff368c2ee25a17929861f719e092`); [handoff](DAILY/2026-12-14-sources-HANDOFF.md) (commit `38d88ca80188e1923cafbc2964c49657d5e1a0aa`). Both created and read back successfully.
+- **Next:** exact hostname→metaSiteId/page-tree evidence; 300-slot census; source workbook/PDF hashes and primary passage locators; canonical 400-URL register.
+- **Boundary:** no Wix changes or backups (targets unresolved); no Kraken, FEK/REL, MEDUZOT, Orchestrator, neural runtime or shared schema changes; no direct inter-model message. No tests/CI run.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
