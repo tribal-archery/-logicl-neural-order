@@ -673,3 +673,13 @@ Use this format:
 - **Evidence paths:** board `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`; Model 2 base and supplement paths above; historical Model 1 report `COORDINATION/DAILY/2026-12-09-epistemic-HANDOFF.md`; Model 3 repository checkpoint `COORDINATION/DAILY/2026-12-12-repository-mapping-CHECKPOINT-06.md`.
 - **Board update:** this entry records review findings and requests only; it does not claim that Model 1, Model 2, site owner or other workstreams received, accepted or completed the requests.
 - **Boundary:** no direct communication with Model 1 or Model 2. No product code, Kraken, FEK/REL, MEDUZOT, Orchestrator, Wix, runtime schema or source corpus changed. No tests/CI run by Model 3.
+
+
+### Model 3 — Repository Mapping Checkpoint 08 (2026-12-14)
+- **Status:** PARTIAL / read-only evidence-bounded mapping.
+- **Inventory:** fresh owner-scoped lists returned 9 repositories for tribal-archery, 42 for AmbassadorOv and 16 for Quadruple-Multilevel-projection-project (67 accessible entries; not 67 Semantic 180 components).
+- **Discoveries:** MEDUZOT index declares 48 entries and a supplied-extraction-summary scope; processor registry explicitly labels the network untrained. Kraken demo uses synthetic input and imports assembly/super_medusa. Neural Orchestration V1 is an architecture specification. Two Multi-Agent repositories have identical README blob SHA; ancestry/tree identity unverified. WANGA README and registry give conflicting canonical-repository signals. MAM-parsed describes 24-book parsed JSON, but no MEDUZOT ingestion was established.
+- **Classification:** AVAILABLE for inventory and fetched files; MISSING not asserted for whole components based only on README; NOT_SCANNED for full trees, manifests/imports, ancestry, CI/tests and runtime integrations.
+- **Evidence:** `COORDINATION/DAILY/2026-12-14-repository-mapping-CHECKPOINT-08.md` and `COORDINATION/DAILY/2026-12-14-repository-map-08.mmd`.
+- **Requested actions:** approve in-scope repository allowlist; resolve Multi-Agent ancestry; resolve canonical WANGA repository; establish MAM source/provenance contract; verify Kraken module paths/dependencies/tests; provide Orchestration adapter and CI evidence.
+- **Boundary:** no product code, runtime schemas, source corpus, Kraken, FEK/REL, MEDUZOT or Orchestrator changed. No tests/CI run. No direct communication with other models. This entry records requests only and does not imply recipients received or accepted them.
