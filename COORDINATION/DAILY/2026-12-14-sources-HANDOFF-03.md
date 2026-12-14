@@ -75,5 +75,5 @@ No Wix page, site, domain, navigation, publication state or content was changed.
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]  
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]  
+[BOARD UPDATE: VERIFIED]
