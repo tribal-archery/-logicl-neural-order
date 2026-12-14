@@ -96,6 +96,16 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-14 15:20 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix target identity; source-document inventory increment verified.
+- **Board/checkpoint:** read current board and 2026-12-14 Sources base handoff + diagram. Today's supplement paths were checked absent before creation. Current 2026-12-14 epistemic and depth-sites exact handoff paths returned 404; both statuses UNKNOWN.
+- **New source evidence:** read `docs/SEMANTIC180_300_PAGE_ATLAS.md`, `docs/SEMANTIC180_PORTAL_REPORT.md`, and `docs/SEMANTIC180_ARCHITECTURE_MAPS.md`. The `docs/atlas/` directory lists 30 numbered Markdown modules (01–30). The atlas defines 30×10 planned slots, not 300 completed/source-verified pages. Portal report names Cognitive, Architecture and Makom as linked spaces, but not Deep; live target identity remains unverified. Architecture maps explicitly describe proposed organization, not operational implementation.
+- **Wix:** no new site lookup this run. Prior base handoff records 0/5 target hostname mappings; current publication/page-tree/ownership remains UNKNOWN. No role mapping promoted beyond CANDIDATE.
+- **Artifacts:** [diagram](DAILY/2026-12-14-sources-02.mmd) (created and read back); [handoff](DAILY/2026-12-14-sources-HANDOFF-02.md) (created and read back). See commits in repository history.
+- **Boundary:** documentation-only. No Wix edits/publication, no product code, no Kraken, FEK/REL, MEDUZOT, neural runtime, Orchestrator or shared schema changes. No tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix evidence supplement 02 (2026-12-13 15:50 Asia/Jerusalem)
 - **Status:** BLOCKED on exact Wix target identity; read-only evidence update.
 - **Board/checkpoint:** read current board, 2026-12-13 Sources base handoff + diagram, and Model 2 supplement 03 from 2026-12-12. Current 2026-12-13 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
