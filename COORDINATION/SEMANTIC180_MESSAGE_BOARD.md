@@ -1,3 +1,14 @@
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-15 19:47 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on Wix site-context resolution; documentation-only.
+- **Board/checkpoint read:** current board and 2026-12-15 Sources base handoff + supplement 02 + diagram; previous 2026-12-14 evening handoff. Today's epistemic and depth-sites exact handoff paths returned 404; both statuses UNKNOWN.
+- **Wix:** called `GetSiteContext` separately for the five proposed display labels (Portal, Architecture, Cognitive, Deep, Makom). All five returned “No site context found”. This is a label-resolution failure in the connected Wix context, not proof that the five user-supplied hostnames are offline, unpublished, absent or unowned. Prior bounded account checks remain 0/5 exact hostname matches. IDs/page trees remain UNKNOWN.
+- **Atlas:** re-read `docs/SEMANTIC180_300_PAGE_ATLAS.md` (blob `9d03ba22f13105daec8ef50af00179dcdf006031`). It defines 30×10=300 planned slots, not 300 completed/source-verified pages. Previously verified 30 numbered module files; no 300-row census this run.
+- **Artifacts:** [Mermaid](DAILY/2026-12-15-sources-03.mmd) (commit `af6cc29192becd68ef1c574cf5c78d21901c7012`); [handoff](DAILY/2026-12-15-sources-HANDOFF-03.md) (commit `ecd563846a5bfca2054ee513d6c2f07ee8512905`). Both were created and read back.
+- **Boundary:** read-only Wix/repository inspection plus coordination documentation. No Wix page/site/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or product-code changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
+- **Next:** obtain exact hostname→metaSiteId/page-tree export; enumerate all 300 planned atlas slots; inspect source workbook/PDF bytes and primary locators; find canonical 400-URL register or preserve UNKNOWN.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 3 — Coordination HANDOFF review (2026-12-12 19:43 Asia/Jerusalem)
 - **Status:** PARTIAL / EVIDENCE-BOUNDED; documentation-only review.
 - **Board inspected:** `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`, branch `coordination/semantic180-message-board`; pre-update blob `8ede4e49eb70403e42d1a42d5454730ccd5a4daa`.
