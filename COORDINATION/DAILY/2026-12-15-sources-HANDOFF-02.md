@@ -76,5 +76,7 @@ No Wix page, site, domain, navigation, content, publication state or backup was 
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]
+[BOARD UPDATE: VERIFIED]
+
+Board update commit: `ccef7a0b0fb2edfec62cdbbfdddcb8792cdb9910`; board read-back blob: `559cb5a652f9409db1fea6006f3ee17b75c03e37`.
