@@ -692,3 +692,13 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-15-sources.mmd) (commit `50459d8828191955374117510d545bc386b22d8a`); [handoff](DAILY/2026-12-15-sources-HANDOFF.md) (commit `0be66bd0ff9a496dd51d54897048bdfdc0c2c784`). Both paths were read back successfully.
 - **Boundaries:** no Wix, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-15 15:40 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix target identity; source-document comparison and documentation handoff completed.
+- **Board/checkpoint:** read board (pre-update blob `96ac8147f1b6a6d0ddf97d54a7963a0d6d24a414`), today's Sources base handoff and diagram, plus `docs/SEMANTIC180_300_PAGE_ATLAS.md`, `docs/SEMANTIC180_PORTAL_REPORT.md`, and `docs/SEMANTIC180_ARCHITECTURE_MAPS.md`. Current dated epistemic and depth-sites handoff paths both returned 404; statuses UNKNOWN.
+- **Source findings:** atlas defines 30×10 = 300 planned slots, not 300 completed/source-verified pages. Portal report describes navigation to Cognitive, Architecture and Makom, but not Deep; it does not establish a shared database. Architecture maps are explicitly proposed/hypothetical, not operational proof. Place medusa is kept separate from deep-language medusot; cross-links require typed source anchors.
+- **Wix:** five user-supplied hostnames remain 0/5 mapped to metaSiteId/page tree in bounded prior account evidence. This is not a global absence/offline claim. All live page trees, ownership, publication and navigation remain UNKNOWN. Proposed roles remain CANDIDATE.
+- **Artifacts:** [Mermaid supplement](DAILY/2026-12-15-sources-02.mmd) (commit `15e39d51fa77536b7e1eb928872538664710fe73`, read-back verified); [handoff supplement](DAILY/2026-12-15-sources-HANDOFF-02.md) (commit `e7040f01c8737c8980d9b0acf37e38ecbd5165f6`, read-back verified).
+- **Boundary:** documentation/read-only inspection only. No Wix edits or publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
