@@ -1,0 +1,26 @@
+%% Checked 2026-12-15 19:47 Asia/Jerusalem
+%% Sources/Wix track only; exact Wix context lookup attempted by supplied display labels.
+flowchart TD
+  USER["Five supplied Wix hostnames — VERIFIED as user inputs"]
+  subgraph WIX["Wix identity lookup — 2026-12-15 19:47"]
+    P["Portal — GetSiteContext: no context found"]
+    A["Architecture — GetSiteContext: no context found"]
+    C["Cognitive — GetSiteContext: no context found"]
+    D["Deep — GetSiteContext: no context found"]
+    M["Makom — GetSiteContext: no context found"]
+  end
+  USER -. "candidate label mapping only" .-> WIX
+  ID["metaSiteId / page tree / ownership / publication — UNKNOWN"]
+  WIX --> ID
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED"]
+  MOD["docs/atlas/01–30 — 30 module docs per prior verified inventory"]
+  SLOTS["30 × 10 = 300 planned slots — VERIFIED as plan"]
+  CENSUS["300 row-level statuses — UNKNOWN"]
+  ATLAS --> MOD --> SLOTS --> CENSUS
+  PORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level evidence"]
+  LINKS["Cognitive / Architecture / Makom described as Portal navigation targets"]
+  DEEPREL["Deep live relationship — UNKNOWN"]
+  PORT --> LINKS
+  PORT -. "does not document" .-> DEEPREL
+  NOTE["NO-CHANGE to live sites or shared runtime; documentation/read-only checks only"]
+  ID --> NOTE
