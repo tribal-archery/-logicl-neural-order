@@ -1,0 +1,44 @@
+flowchart TD
+  subgraph CORE["Semantic 180 — tribal-archery/-logicl-neural-order"]
+    SRC["Source corpus / exact passages"]
+    MAPS["Semantic 180 proposed layer maps"]
+    MEDIDX["MEDUZOT index — 48 declared entries"]
+    MEDENG["Meduzah PyTorch engine — untrained"]
+    KR["Kraken 0.7 synthetic demo"]
+    ORC["Neural Orchestration V1"]
+    MODES["thought_modes helper"]
+    TASK["TaskEnvelope schema"]
+    RESULT["ResultEnvelope schema"]
+    TESTS["Mock-adapter test suite"]
+    SRC --> MAPS
+    MEDIDX --> MEDENG
+    KR --> MEDENG
+    ORC --> MODES
+    ORC --> TASK
+    ORC --> RESULT
+    TESTS --> ORC
+  end
+
+  subgraph OTHER["Accessible related repositories"]
+    MAM["tribal-archery/MAM-parsed"]
+    MAMP["tribal-archery/MAM-parse"]
+    ART["AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS"]
+    MAO["AmbassadorOv/multi-agent-orchestator"]
+    DSG["AmbassadorOv/deterministic-source-guard"]
+    WANGA1["AmbassadorOv/WANGA-LAB.-01"]
+    WANGA2["Quadruple.../WANGA-LAB registry"]
+  end
+
+  MAM -. "candidate source corpus; ingestion unverified" .-> SRC
+  MAMP -. "possible parser/data relationship" .-> MAM
+  ART -. "identical README only; lineage unverified" .-> MAO
+  ART -. "candidate architecture comparison" .-> ORC
+  DSG -. "candidate evidence-control overlap" .-> ORC
+  WANGA1 -. "canonical identity unresolved" .-> WANGA2
+  WANGA1 -. "candidate governance/evidence relationship" .-> MAPS
+
+  classDef available fill:#d9ead3,stroke:#38761d,color:#000;
+  classDef candidate fill:#fff2cc,stroke:#bf9000,color:#000;
+  classDef unverified fill:#f4cccc,stroke:#990000,color:#000;
+  class MEDIDX,MEDENG,KR,ORC,MODES,TASK,RESULT,TESTS available;
+  class MAM,MAMP,ART,MAO,DSG,WANGA1,WANGA2 candidate;
