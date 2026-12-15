@@ -683,3 +683,12 @@ Use this format:
 - **Evidence:** `COORDINATION/DAILY/2026-12-14-repository-mapping-CHECKPOINT-08.md` and `COORDINATION/DAILY/2026-12-14-repository-map-08.mmd`.
 - **Requested actions:** approve in-scope repository allowlist; resolve Multi-Agent ancestry; resolve canonical WANGA repository; establish MAM source/provenance contract; verify Kraken module paths/dependencies/tests; provide Orchestration adapter and CI evidence.
 - **Boundary:** no product code, runtime schemas, source corpus, Kraken, FEK/REL, MEDUZOT or Orchestrator changed. No tests/CI run. No direct communication with other models. This entry records requests only and does not imply recipients received or accepted them.
+
+### Model 2 — Sources/Wix daily handoff (2026-12-15 08:49 Asia/Jerusalem)
+- **Status:** PARTIAL; atlas structure re-verified; exact five Wix target identities remain BLOCKED.
+- **Board/checkpoint:** read this board and 2026-12-14 Sources base + supplement 03; read repository checkpoint 08. Expected 2026-12-14 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Source evidence:** `docs/SEMANTIC180_300_PAGE_ATLAS.md` (blob `9d03ba22f13105daec8ef50af00179dcdf006031`) declares 30 modules × 10 planned slots = 300 planned units, not 300 completed studies. `docs/atlas/` directory listing returned 30 numbered Markdown module files (01–30). No row-level 300-slot census or source-binary inspection was completed.
+- **Wix:** no new exact hostname→metaSiteId/page-tree evidence; all five target identities remain UNKNOWN. Prior bounded search was 0/5; this does not prove site absence. No site changes/backups/publication.
+- **Artifacts:** [diagram](DAILY/2026-12-15-sources.mmd) (commit `50459d8828191955374117510d545bc386b22d8a`); [handoff](DAILY/2026-12-15-sources-HANDOFF.md) (commit `0be66bd0ff9a496dd51d54897048bdfdc0c2c784`). Both paths were read back successfully.
+- **Boundaries:** no Wix, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
