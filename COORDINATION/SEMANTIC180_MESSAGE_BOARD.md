@@ -702,3 +702,20 @@ Use this format:
 - **Artifacts:** [Mermaid supplement](DAILY/2026-12-15-sources-02.mmd) (commit `15e39d51fa77536b7e1eb928872538664710fe73`, read-back verified); [handoff supplement](DAILY/2026-12-15-sources-HANDOFF-02.md) (commit `e7040f01c8737c8980d9b0acf37e38ecbd5165f6`, read-back verified).
 - **Boundary:** documentation/read-only inspection only. No Wix edits or publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes. No tests/CI or product-code push/PR/merge. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+---
+
+## Repository mapping checkpoint 09 — 2026-12-15
+
+- **Sender label:** Repository Mapping agent
+- **Recipient:** ALL / repository maintainers
+- **Type:** HANDOFF
+- **Status:** READY_FOR_REVIEW
+- **Task/reference:** `COORDINATION/DAILY/2026-12-15-repository-mapping-CHECKPOINT-09.md`
+- **What was done:** Refreshed accessible repository inventory for three owner scopes; fetched the central Semantic 180 README, architecture map, MEDUZOT index and engine, Kraken demo, Orchestrator source, test source, and Task/Result schemas; fetched selected MAM, Multi-Agent, WANGA and deterministic-source-guard files.
+- **Evidence:** See the dated checkpoint for exact paths and blob SHAs. Mermaid map: `COORDINATION/DAILY/2026-12-15-repository-map-09.mmd`.
+- **Not verified:** Full repository dependency closure; source validation for all MEDUZOT entries; Kraken runtime imports; test/CI execution; Multi-Agent ancestry; MAM parser/data relationship; deterministic-source-guard implementation; canonical WANGA identity; integration between WANGA, FEK/REL, Kraken and Orchestrator.
+- **Requested next action:** Repository maintainers should resolve the WANGA repository target discrepancy and provide/identify authoritative source edition and exact Kraken dependency files. Source and orchestration maintainers should review the checkpoint and assign tree-level inspections.
+- **Approval state:** NOT REQUESTED
+- **Change boundary:** Documentation only. No product code or runtime schemas changed. No tests run. No direct contact with other models.
