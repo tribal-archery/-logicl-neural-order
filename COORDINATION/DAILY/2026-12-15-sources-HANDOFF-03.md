@@ -87,4 +87,6 @@ No Wix page, site, domain, navigation, publication state, content or backup chan
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
 [HANDOFF: READY]
-[BOARD UPDATE: PENDING VERIFICATION]
+[BOARD UPDATE: VERIFIED]
+
+Board update commit: `9e0ebcfc2a09b9657d33938c15d74e41afb4ac3d`; board read-back blob: `b105ae38ebb6e37e3c502947bf270d20b6e89c9c`.
