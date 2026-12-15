@@ -1,0 +1,31 @@
+%% Checked 2026-12-15 15:40 Asia/Jerusalem
+%% Sources/Wix track only. Relationships below are document-level statements or candidate identity mappings.
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED"]
+  MODS["docs/atlas/01–30 — 30 module files previously enumerated; module count VERIFIED"]
+  SLOTS["30 × 10 = 300 planned slots — VERIFIED as plan, not completed census"]
+  CENSUS["300 row-level status census — UNKNOWN"]
+  ATLAS --> MODS --> SLOTS --> CENSUS
+
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md — VERIFIED"]
+  COG["Cognitive — report-described navigation target"]
+  ARCH["Architecture — report-described navigation target"]
+  MAK["Makom — report-described navigation target"]
+  PORTAL --> COG
+  PORTAL --> ARCH
+  PORTAL --> MAK
+  DEEP["Deep — not documented in the Portal report; live relation UNKNOWN"]
+
+  P1["Portal hostname — user-supplied; Wix identity UNKNOWN"]
+  P2["Architecture hostname — user-supplied; Wix identity UNKNOWN"]
+  P3["Cognitive hostname — user-supplied; Wix identity UNKNOWN"]
+  P4["Deep hostname — user-supplied; Wix identity UNKNOWN"]
+  P5["Makom hostname — user-supplied; Wix identity UNKNOWN"]
+  P1 -. "CANDIDATE target; no metaSiteId/page tree" .-> PORTAL
+  P2 -. "CANDIDATE target; no metaSiteId/page tree" .-> ARCH
+  P3 -. "CANDIDATE target; no metaSiteId/page tree" .-> COG
+  P4 -. "CANDIDATE target; no metaSiteId/page tree" .-> DEEP
+  P5 -. "CANDIDATE target; no metaSiteId/page tree" .-> MAK
+
+  WIX["Five exact hostname → metaSiteId → page-tree mappings — UNKNOWN (0/5 in prior bounded account checks)"]
+  WIX --> LIVE["Live pages, publication, ownership, navigation — UNKNOWN"]
