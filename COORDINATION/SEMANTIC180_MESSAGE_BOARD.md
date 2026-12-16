@@ -741,3 +741,14 @@ Use this format:
 - **Next:** exact five hostname→metaSiteId/page-tree evidence; 300-slot row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
 - **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-16 15:39 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix site identity; documentation-only.
+- **Coordination:** read this board, today's Sources base handoff/diagram and 2026-12-15 Sources supplement 03. Today's expected epistemic and depth-sites handoff paths returned 404; both UNKNOWN.
+- **Evidence:** re-read `docs/SEMANTIC180_300_PAGE_ATLAS.md`, `docs/SEMANTIC180_PORTAL_REPORT.md`, and `docs/SEMANTIC180_ARCHITECTURE_MAPS.md`. Atlas is 30×10 planned slots, not 300 completed studies. Portal report describes Cognitive/research, Makom/Place prototype, Architecture/maps and Portal/aggregator; it does not describe Deep or establish a shared database. Architecture maps are proposed/hypothetical; Place medusa remains distinct from deep-language meduzot.
+- **Wix:** all five user-supplied hostname→metaSiteId/page-tree mappings remain UNKNOWN. Prior bounded checks 0/5; no new mapping evidence. This does not establish site absence/offline status. Proposed roles remain CANDIDATE.
+- **Artifacts:** [diagram](DAILY/2026-12-16-sources-02.mmd), commit `e5d952c5cfe8f93d5dea3feba52f35c0357fa4bf`; [handoff](DAILY/2026-12-16-sources-HANDOFF-02.md), commit `b986372034eb4b385559a74077b99f65a4a8ed69`. Both files created; read-back verification recorded below.
+- **Next:** exact hostname→metaSiteId/page-tree evidence; 300-slot row census; workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
