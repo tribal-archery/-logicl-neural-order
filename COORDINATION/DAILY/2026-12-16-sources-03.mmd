@@ -1,0 +1,29 @@
+%% Checked 2026-12-16 19:03 Asia/Jerusalem
+%% Sources/Wix track only. This run re-read source documents and coordination state; no live Wix target was resolved.
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED as index document"]
+  PLAN["30 modules × 10 = 300 planned units — VERIFIED as plan"]
+  CENSUS["300 per-slot status census — UNKNOWN / NOT COMPLETED"]
+  ATLAS --> PLAN --> CENSUS
+
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — VERIFIED as dated report"]
+  COG["Cognitive: research/thesis entry — report-described"]
+  MAKOM["Makom: Place case-study/prototype — report-described"]
+  ARCH["Architecture: layers/maps — report-described"]
+  PORTAL["Portal: aggregator/navigation — report-described"]
+  DEEP["Deep live-site role/content — UNKNOWN in this report"]
+  REPORT -. "describes" .-> COG
+  REPORT -. "describes" .-> MAKOM
+  REPORT -. "describes" .-> ARCH
+  REPORT -. "describes" .-> PORTAL
+  REPORT -. "does not document" .-> DEEP
+
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — VERIFIED as proposal"]
+  PLACE["Place medusa separate from deep-language meduzot — VERIFIED as documented design"]
+  MAPS --> PLACE
+  PLACE -. "cross-relations require typed source anchors" .-> CENSUS
+
+  URLS["Five user-supplied Wix URLs — VERIFIED as supplied strings"]
+  IDS["Exact hostname → metaSiteId → page tree — UNKNOWN (prior bounded checks 0/5)"]
+  URLS -. "CANDIDATE target identity" .-> IDS
+  IDS --> NO["NO-CHANGE: no live Wix or shared-runtime modification this run"]
