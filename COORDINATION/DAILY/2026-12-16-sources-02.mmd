@@ -1,0 +1,19 @@
+%% Checked 2026-12-16 15:39 Asia/Jerusalem
+%% Sources/Wix only; documentation and source mappings, no live site verification.
+flowchart TD
+  A["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED as document"]
+  B["30 modules × 10 slots = 300 planned units — VERIFIED as plan"]
+  C["300-row completion/source census — UNKNOWN"]
+  A --> B --> C
+  P["docs/SEMANTIC180_PORTAL_REPORT.md — VERIFIED as report"]
+  R["Portal/Cognitive/Architecture/Makom role descriptions — report-level only"]
+  D["Deep site role/content — UNKNOWN in report"]
+  P --> R
+  P -. "not described" .-> D
+  W["Five user-supplied Wix hostnames — VERIFIED as supplied strings"]
+  I["hostname → metaSiteId → page tree — UNKNOWN"]
+  W -. "CANDIDATE targets; no identity proof" .-> I
+  E["2026-12-16 epistemic handoff — UNKNOWN (expected path 404)"]
+  Z["2026-12-16 depth-sites handoff — UNKNOWN (expected path 404)"]
+  N["NO-CHANGE: Wix live content and shared runtime"]
+  I --> N
