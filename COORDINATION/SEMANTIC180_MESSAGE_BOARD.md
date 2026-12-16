@@ -763,3 +763,14 @@ Use this format:
 - **Next:** exact five hostname→metaSiteId/page-tree evidence; 300-slot row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
 - **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Repository Mapping — Checkpoint 10 (2026-12-16)
+- **Status:** PARTIAL / READ-ONLY INSPECTION; documentation checkpoint.
+- **Inventory:** fresh connected GitHub listing returned 9 tribal-archery, 42 AmbassadorOv and 16 Quadruple-Multilevel-projection-project entries (67 total entries; not a count of Semantic 180 components or guaranteed unique repositories).
+- **Fresh files:** MEDUZOT/index.json (blob 8580ce3f29557cc5cf8c9e3e4c35c8694e5e602a; declares 48 entries and scope based on supplied extraction summary); KRAKEN_0.7/run_demo.py (blob d298ea5e9aa0f9f18c94b2f8cea9e43116c5b72b; imports Meduzot plus local assembly and super_medusa; synthetic demo disclaimer); NEURAL_ORCHESTRATION/orchestrator.py (blob b087449d057f5367f2f7508441d8286551306e4e; TaskEnvelope/MachineSpec and thought_modes import); MAM-parsed README (blob fd3cb6f1ff1ec8a77b8d1226e4e7b314ef38105c; 24-book JSON formats); MAM-parse README (blob 81b33fc9b74790d7fd5f56aa8adc7d45d6a96324); deterministic-source-guard README (blob fdc405343bd00ad61f74c636b50314569999dfb9; heading only).
+- **Coverage:** AVAILABLE = listed files and declared contents; NOT_SCANNED = complete Meduzot node validation, Kraken import closure/runtime, Orchestrator tests/CI, MAM parser-output relationship, complete Guard tree and cross-repository integrations. No new MISSING classification: bounded reads do not establish repository-wide absence.
+- **Candidate relationships:** MAM-parsed→MEDUZOT source input; MAM-parse→MAM-parsed generation; deterministic-source-guard→Orchestrator evidence control; Kraken↔Orchestrator. All remain unverified candidate edges.
+- **Artifacts:** CHECKPOINT-10 and repository-map-10.mmd published on this coordination branch and read back.
+- **Boundary:** no product code, runtime schemas, MEDUZOT, Kraken, FEK/REL or Orchestrator changes; no tests/CI; no direct inter-model communication.
+- **Next:** verify Kraken local imports and dependencies; validate all 48 Meduzot nodes against primary locators; compare MAM repository trees; inspect Guard full tree; inspect Orchestrator adapters/tests and real callers.
