@@ -1,0 +1,30 @@
+%% Checked 2026-12-16 08:12 Asia/Jerusalem
+%% Sources/Wix track only. Report/document relations are not live-site verification.
+flowchart TD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED"]
+  MODS["docs/atlas/01–30 — 30 module files; inventory verified on 2026-12-15"]
+  SLOTS["30 × 10 = 300 planned units — VERIFIED as plan only"]
+  CENSUS["Per-slot content status / source verification — UNKNOWN"]
+  ATLAS --> MODS --> SLOTS --> CENSUS
+
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md — VERIFIED report"]
+  COG["Cognitive — described as thesis/research entry"]
+  ARCH["Architecture — described as layer/map space"]
+  MAKOM["Makom — described as Place case-study/prototype space"]
+  DEEP["Deep site identity/content — UNKNOWN"]
+  PORTAL -. "report-described navigation/role; not live-verified" .-> COG
+  PORTAL -. "report-described navigation/role; not live-verified" .-> ARCH
+  PORTAL -. "report-described navigation/role; not live-verified" .-> MAKOM
+  PORTAL -. "does not document" .-> DEEP
+
+  WIX["Five supplied wix-site-host.com targets"]
+  IDS["hostname → metaSiteId → page tree: UNKNOWN (0/5 in prior bounded checks)"]
+  WIX -. "CANDIDATE target labels only" .-> IDS
+
+  FOUNDATION["atlas/01-foundation.md — VERIFIED proposal"]
+  REGISTRY["atlas/02-source-registry.md — VERIFIED proposal"]
+  PLACE["atlas/22-case-makom.md — VERIFIED proposal"]
+  FOUNDATION --> REGISTRY
+  REGISTRY -. "candidate source-record design" .-> PLACE
+  NOTE["NO-CHANGE to live Wix and shared runtime; read-only source inspection + coordination docs"]
+  IDS --> NOTE
