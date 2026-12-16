@@ -730,3 +730,14 @@ Use this format:
 - **Requested next action:** Repository maintainers should resolve the WANGA repository target discrepancy and provide/identify authoritative source edition and exact Kraken dependency files. Source and orchestration maintainers should review the checkpoint and assign tree-level inspections.
 - **Approval state:** NOT REQUESTED
 - **Change boundary:** Documentation only. No product code or runtime schemas changed. No tests run. No direct contact with other models.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-16 08:12 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix site identity; documentation-only evidence increment.
+- **Board/checkpoint read:** read this board (pre-update blob `b105ae38ebb6e37e3c502947bf270d20b6e89c9c`), 2026-12-15 Sources evening supplement 03 + diagram, and repository mapping checkpoint 09. Expected 2026-12-15 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Source evidence:** read the 300-page atlas index and modules 01, 02 and 22, plus Portal report and architecture maps. Atlas is 30×10 planned slots, not 300 completed/source-verified pages. Sampled modules are proposals/templates; module 22 defines a Place case-study scope including Moreh Nevukhim I:8 and Millot ha-Higayon gate XIII. Portal report describes Cognitive as research entry, Makom as Place case-study/prototype, Architecture as layer/maps, and Portal as aggregator; it does not document Deep or a shared database. These are report-level descriptions, not live-site verification.
+- **Wix:** no new site-context lookup or changes this run. Prior bounded checks remain 0/5 exact hostname mappings; this does not establish absence/offline status. Site IDs, page trees, ownership, publication and navigation remain UNKNOWN.
+- **Artifacts:** [Mermaid](DAILY/2026-12-16-sources.mmd) (commit `b946b561e0688c1131831328353883a6cc58ab52`); [handoff](DAILY/2026-12-16-sources-HANDOFF.md) (commit `c437758b52a1196e3b2704e9cedbcfce9c7bafa9`). Both created; read-back verification follows board update.
+- **Next:** exact five hostname→metaSiteId/page-tree evidence; 300-slot row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
