@@ -1,0 +1,18 @@
+flowchart TD
+  subgraph CORE["tribal-archery/-logicl-neural-order"]
+    IDX["MEDUZOT/index.json — 48 declared entries"]
+    ENG["MEDUZOT processor"]
+    KR["KRAKEN_0.7/run_demo.py"]
+    ORC["NEURAL_ORCHESTRATION/orchestrator.py"]
+    MODES["thought_modes module"]
+    IDX --> ENG
+    KR --> ENG
+    ORC --> MODES
+  end
+  MAM["tribal-archery/MAM-parsed — 24-book JSON formats"]
+  PARSE["tribal-archery/MAM-parse"]
+  DSG["AmbassadorOv/deterministic-source-guard"]
+  MAM -. "candidate source corpus; ingestion unverified" .-> IDX
+  PARSE -. "candidate parser/output relation; unverified" .-> MAM
+  DSG -. "candidate evidence-control role; implementation not scanned" .-> ORC
+  KR -. "direct Orchestrator integration not established" .-> ORC
