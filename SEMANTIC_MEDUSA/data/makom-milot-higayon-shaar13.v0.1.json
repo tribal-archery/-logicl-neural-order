@@ -1,0 +1,32 @@
+{
+  "crosswalk_id":"makom-milot-higayon-shaar13-v0.1",
+  "concept":"מקום",
+  "version":"0.1",
+  "sources":[
+    {"source_id":"guide-1-8-working-pdf","work":"מורה נבוכים, חלק א׳, פרק ח׳","kind":"working_document_transcription","locator":"PDF שהועלה לפרויקט, עמ׳ 6–7","verification":"לא הושווה עדיין למהדורה עצמאית"},
+    {"source_id":"milot-higayon-shaar13-wikisource","work":"מילות הגיון, שער י״ג","kind":"online_transcription_of_hebrew_translation","translator":"שמואל אבן תיבון","url":"https://he.wikisource.org/wiki/מילות_הגיון/שער_יג","verification":"הדף בוויקיטקסט מסומן לא בדוק; אינו מהדורה ביקורתית"}
+  ],
+  "logic_taxonomy":{
+    "three_name_classes":["נבדלים","נרדפים","משותפים"],
+    "six_shared_name_classes":["שתוף גמור","מוסכמים","מסופקים","בכלל וביחוד","משאלים","מעתקים"],
+    "source_claim":"שער י״ג מציג חלוקה זו במפורש.",
+    "source_boundary":"אין להסיק שהמונח מקום שייך לאחת הקטגוריות לפני ניתוח כל מופע במורה נבוכים."
+  },
+  "crosswalk_questions":[
+    {"question":"האם המעבר מן המקום המיוחד/הכולל אל מעלת האיש הוא שם משאל או שם מעתק?","classification":"interpretation","status":"open"},
+    {"question":"האם השימוש „ממקומו” ביחס לאלוהים מסווג באותה קטגוריה כמו השימוש „במקום פלוני בעניין הפלוני”?","classification":"interpretation","status":"open"},
+    {"question":"האם יש מופעים של „מקום” בפרק ח׳ שיש לבחון בנפרד ולא לאחד תחת משמעות אחת?","classification":"interpretation","status":"open"}
+  ],
+  "prohibitions":[
+    "Do not collapse שם משאל and שם מעתק into one label.",
+    "Do not classify all occurrences of מקום identically without source-level analysis.",
+    "Do not present a crosswalk hypothesis as a statement made by either source.",
+    "Do not silently merge translations or editions."
+  ],
+  "open_questions":[
+    "Which translation/edition is the project's canonical working text for מילות ההיגיון?",
+    "What does the Arabic source text say at the relevant definitions, and how does it compare with Ibn Tibbon's Hebrew?",
+    "Which exact occurrences of מקום in Guide I:8 are to be individually classified?",
+    "Does the relevant analysis require other chapters of מילות ההיגיון beyond chapter XIII?"
+  ]
+}
