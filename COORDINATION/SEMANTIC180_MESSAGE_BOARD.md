@@ -752,3 +752,14 @@ Use this format:
 - **Next:** exact hostname→metaSiteId/page-tree evidence; 300-slot row census; workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
 - **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-16 19:03 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix target identity; documentation-only.
+- **Board/checkpoint:** read current board, 2026-12-16 Sources base handoff + diagram, afternoon supplement 02 + diagram, and the atlas, Portal report and architecture maps. Expected current epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Evidence:** atlas index confirms 30×10 = 300 planned slots, not 300 completed/source-verified pages. Portal report describes Cognitive/research, Makom/Place prototype, Architecture/layer maps and Portal/aggregator; Deep is not described. Architecture maps are proposals, not operational proof; Place medusa remains distinct from deep-language meduzot.
+- **Wix:** exact hostname→metaSiteId→page-tree remains UNKNOWN for all five supplied targets. Prior bounded checks 0/5; this is not evidence of global absence/offline status. Proposed roles remain CANDIDATE/report-level only.
+- **Artifacts:** [diagram](DAILY/2026-12-16-sources-03.mmd), commit `611964af6faeb12d547d2960f24f32a79596825e`; [handoff](DAILY/2026-12-16-sources-HANDOFF-03.md), commit `30df8ffd14802e467ffefce3c4a818d98e240fa1`. Both files were created and read back successfully.
+- **Next:** exact five hostname→metaSiteId/page-tree evidence; 300-slot row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
