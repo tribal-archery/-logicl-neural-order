@@ -107,6 +107,19 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-17 13:16Z / 15:16 Asia/Jerusalem)
+- **Status:** BLOCKED on exact Wix target identity; documentation-only evidence increment.
+- **Board/checkpoint:** read board, 2026-12-17 Sources base handoff + diagram, atlas, Portal report and architecture maps. Today's epistemic and depth-sites expected handoff paths returned 404; statuses UNKNOWN. Separate dated checkpoint file not found.
+- **Wix:** ListWixSites returned 72 names/IDs, no next page and no URLs. GetSiteContext by label: Portal/Cognitive/Makom unresolved; Architecture and Deep resolve to other hostnames, not supplied targets. Exact-hostname GetSiteContext calls: no context for all five. Thus target mapping remains UNKNOWN 5/5; no claim of offline/unpublished/deleted.
+- **Atlas/source:** 30×10=300 planned slots, not a completed 300-row census. Portal report is report-level role evidence only; architecture maps are proposals, not operational proof. Canonical 400-URL register and source workbook/PDF hashes/editions/primary locators remain UNKNOWN.
+- **Artifacts:** [Mermaid supplement](DAILY/2026-12-17-sources-02.mmd); [handoff supplement](DAILY/2026-12-17-sources-HANDOFF-02.md). Both created and read back; initial commits `e72fdb29fe05c239d1099f0827966d92c8c90ef2` and `a0f0171e4ed2624d2936b3604672875df0fda8ee`.
+- **GitHub:** coordination branch tree inspected (268 entries, not truncated); workflow endpoint could not be retrieved, so CI is UNKNOWN. No product-code tests/CI claimed.
+- **Boundary:** no Wix site/page/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes. No direct inter-model message.
+- **Next:** exact five hostname→metaSiteId→page-tree export; 300-slot census; primary-source file hashes/editions/locators; canonical 400-URL register or bounded UNKNOWN.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+
 ### Model 2 — Sources/Wix morning handoff (2026-12-17 08:06 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five-target Wix identity; documentation-only evidence increment.
 - **Board/checkpoint:** read board (pre-update blob `8ac7b9921cef6096712feb3c1f99433a0b4dfde0`), 2026-12-16 Sources base handoff + diagram, evening supplement 03, and repository mapping checkpoint 10. Today's expected epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
