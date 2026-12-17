@@ -107,6 +107,16 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-17 19:26 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact Wix target identity and source census; documentation-only.
+- **Board/checkpoint:** read today's Sources base handoff + diagram, prior Sources supplement, atlas, Portal report and architecture maps. Today's epistemic and depth-sites expected handoff paths returned 404; statuses UNKNOWN.
+- **Evidence:** exact Wix target IDs/page trees remain UNKNOWN 5/5. Atlas defines 30×10=300 planned units, not 300 completed/source-verified pages. Portal roles are report-level candidates; Architecture maps are proposals, not operational proof. Deep is not described in the Portal report. Place medusa is kept distinct from deep-language meduzot.
+- **Artifacts:** [diagram](DAILY/2026-12-17-sources-03.mmd) (commit `d467c749c46892fb50e3b02ac8f3881b1ac4f08b`); [handoff](DAILY/2026-12-17-sources-HANDOFF-03.md) (commit `a080c1e69f626fcc6d49b56136a6329e22ce7d0a`). Both were created and read back before board update.
+- **Boundary:** no Wix changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no direct inter-model message.
+- **Next:** exact five hostname→metaSiteId→page-tree export; 300-row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-17 13:16Z / 15:16 Asia/Jerusalem)
 - **Status:** BLOCKED on exact Wix target identity; documentation-only evidence increment.
 - **Board/checkpoint:** read board, 2026-12-17 Sources base handoff + diagram, atlas, Portal report and architecture maps. Today's epistemic and depth-sites expected handoff paths returned 404; statuses UNKNOWN. Separate dated checkpoint file not found.
