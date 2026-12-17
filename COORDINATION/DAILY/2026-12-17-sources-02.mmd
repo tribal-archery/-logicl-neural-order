@@ -1,0 +1,19 @@
+%% Checked 2026-12-17 15:16 Asia/Jerusalem
+%% Sources/Wix workstream only. No live-site or runtime edges asserted.
+flowchart TD
+  USER["Five user-supplied Wix hostnames"] --> TARGETS["Exact hostname → metaSiteId → page-tree mapping"]
+  TARGETS -. "UNKNOWN: no exact match in current account context" .-> ACCOUNT["Wix connected-account inventory: 72 site names/IDs; no URLs in listing"]
+  PORTAL["SEMANTIC180_PORTAL_REPORT.md — report-level roles"]
+  ATLAS["SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+  MAPS["SEMANTIC180_ARCHITECTURE_MAPS.md — proposed architecture"]
+  PORTAL -. "report describes Portal/Cognitive/Makom/Architecture roles; live mapping CANDIDATE" .-> TARGETS
+  ATLAS --> CENSUS["300-row substantive/source-verified census UNKNOWN"]
+  MAPS -. "proposal, not operational proof" .-> TARGETS
+  WIX["GetSiteContext by label + exact hostname; ListWixSites"]
+  WIX -->|Portal/Cognitive/Makom: no context| P["3 targets UNKNOWN"]
+  WIX -->|Architecture: resolved URL differs| A["Non-match; target UNKNOWN"]
+  WIX -->|Deep: resolved URL differs| D["Non-match; target UNKNOWN"]
+  WIX -->|Exact hostnames: no context| TARGETS
+  EPI["2026-12-17 epistemic handoff: 404 / UNKNOWN"]
+  DEPTH["2026-12-17 depth-sites handoff: 404 / UNKNOWN"]
+  NOTE["NO-CHANGE: no Wix edits, no shared runtime changes"]
