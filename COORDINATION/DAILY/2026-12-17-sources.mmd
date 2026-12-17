@@ -1,0 +1,20 @@
+%% Checked 2026-12-17 08:06 Asia/Jerusalem
+%% Sources/Wix track only; no live-site or runtime integration asserted.
+flowchart TD
+  INPUT["Five user-supplied Wix hostnames"] --> TARGETS["Exact target hostname → Wix metaSiteId/page tree"]
+  TARGETS -. "UNKNOWN; no exact match established" .-> ACCOUNT["Connected Wix account context"]
+  LABELS["GetSiteContext display-name lookups"]
+  LABELS -->|Portal: no context| P["Portal target identity UNKNOWN"]
+  LABELS -->|Cognitive: no context| C["Cognitive target identity UNKNOWN"]
+  LABELS -->|Makom: no context| M["Makom target identity UNKNOWN"]
+  LABELS -->|Architecture resolves different URL| A["AI231 Logic Neuron Architecture — non-match"]
+  LABELS -->|Deep resolves different URL| D["Deep Reasoning Logic Principle — non-match"]
+  A -. "candidate name resemblance only; URL differs" .-> TARGETS
+  D -. "candidate name resemblance only; URL differs" .-> TARGETS
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md — report-level site roles"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+  ATLAS --> CENSUS["300-row completed/source-verified census UNKNOWN"]
+  PORTAL -. "Cognitive / Architecture / Makom / Portal described in report; not live target mapping" .-> TARGETS
+  MAPS -. "proposed architecture; not operational proof" .-> TARGETS
+  NOTE["NO-CHANGE: live Wix sites, page trees, shared runtime, Kraken, FEK/REL"]
