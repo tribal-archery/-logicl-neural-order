@@ -53,7 +53,7 @@ No live role or cross-site integration is VERIFIED.
 ## Files read / created / changed
 - Read: coordination board; 2026-12-16 Sources base handoff/diagram and supplement 03; repository checkpoint 10; atlas index; Portal report; architecture maps.
 - Created: `COORDINATION/DAILY/2026-12-17-sources.mmd` and `COORDINATION/DAILY/2026-12-17-sources-HANDOFF.md`.
-- Board update: append one dated message entry to `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`; verification result recorded after read-back.
+- Board update: appended the dated entry to `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`; commit `f1b1596be68fad983c97e982aff266d81dce4f31`; board was read back and the handoff link + diagram commit were verified.
 - No pre-existing today's file was overwritten.
 - No Wix site/page/domain/navigation/content/publication/backup changed. No product source, shared schema, Kraken, MEDUZOT, Orchestrator, FEK/REL or neural runtime changed.
 
@@ -108,5 +108,5 @@ Read-only Wix/repository inspection plus coordination documentation only. No liv
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]  
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]  
+[BOARD UPDATE: VERIFIED]
