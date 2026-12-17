@@ -798,3 +798,15 @@ Use this format:
 - **Artifacts:** CHECKPOINT-10 and repository-map-10.mmd published on this coordination branch and read back.
 - **Boundary:** no product code, runtime schemas, MEDUZOT, Kraken, FEK/REL or Orchestrator changes; no tests/CI; no direct inter-model communication.
 - **Next:** verify Kraken local imports and dependencies; validate all 48 Meduzot nodes against primary locators; compare MAM repository trees; inspect Guard full tree; inspect Orchestrator adapters/tests and real callers.
+
+
+### Repository Mapping — Checkpoint 11 (2026-12-17)
+- **Status:** PARTIAL / READ-ONLY INSPECTION; documentation-only.
+- **Inventory:** fresh GitHub listing returned 9 tribal-archery, 43 AmbassadorOv and 17 Quadruple-Multilevel-projection-project entries (69 owner-scoped entries; not deduplicated unique repositories or Semantic 180 component count). Several repository basenames recur across owners. Some returned default_branch values are malformed; those refs remain unresolved.
+- **Fresh file evidence:** central README blob 7ddc5682c161d91bb1b1129479fad38484705148; MEDUZOT/index.json blob 8580ce3f29557cc5cf8c9e3e4c35c8694e5e602a (48 declared records, supplied extraction summary scope); processor_registry.json blob 93da1a11bbb9583044fd003737ff0af8c169e9a5 (untrained/not evaluated); KRAKEN_0.7/run_demo.py blob d298ea5e9aa0f9f18c94b2f8cea9e43116c5b72b (direct Meduzot engine import plus local assembly/super_medusa imports; synthetic demo); NEURAL_ORCHESTRATION/orchestrator.py blob b087449d057f5367f2f7508441d8286551306e4e; MAM-parsed README blob fd3cb6f1ff1ec8a77b8d1226e4e7b314ef38105c; WANGA registry blob c73e30ded5b4a4b5f04e209aa2319473dcf2458b; both Multi-Agent README files share blob f41d34bb0019e03f269a723f424f38856bfa6c44.
+- **Verified edge:** Kraken demo imports MEDUZOT.engine.meduzah_processor. Local Kraken import closure and runtime remain unverified.
+- **Candidate edges:** MAM to MEDUZOT; two Multi-Agent repositories to central Orchestrator; WANGA/ARK governance context; deterministic-source-guard evidence control; Kraken-to-Orchestrator integration. These are not asserted as facts.
+- **Coverage:** AVAILABLE = inspected files listed above. MISSING = no repository-wide absence declared. NOT_SCANNED = deduplicated ID inventory, all Meduzot node validation, Kraken import closure, Orchestrator test/CI execution and callers, MAM tree relationship, WANGA target resolution, Multi-Agent ancestry, remaining repositories.
+- **Artifacts:** [CHECKPOINT-11](DAILY/2026-12-17-repository-mapping-CHECKPOINT-11.md), commit `f8643a2c4c6c2fac43b4e1b54c82bfbce13f0d17`; [Mermaid map](DAILY/2026-12-17-repository-map-11.mmd), commit `123fdaea4acd647037140231270c7de90acc6a54`.
+- **Next:** deduplicate by repository ID; inspect Kraken local imports/manifests; validate 48 Meduzot nodes against primary locators; inspect Orchestrator callers/adapters/tests; compare MAM trees; resolve WANGA target and Multi-Agent ancestry.
+- **Boundary:** documentation-only. No product code, runtime schema, corpus, workflow or application configuration changed. No tests/CI run; no live integration claimed.
