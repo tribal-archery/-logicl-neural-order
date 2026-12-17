@@ -107,6 +107,17 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix morning handoff (2026-12-17 08:06 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity; documentation-only evidence increment.
+- **Board/checkpoint:** read board (pre-update blob `8ac7b9921cef6096712feb3c1f99433a0b4dfde0`), 2026-12-16 Sources base handoff + diagram, evening supplement 03, and repository mapping checkpoint 10. Today's expected epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Wix evidence:** GetSiteContext by display label returned no context for Portal, Cognitive and Makom. “Architecture” resolved to AI231 Logic Neuron Architecture at `https://headless-jsrwwdyuozi-beywolf5-1408.wix-site-host.com/`, not the user-supplied Architecture hostname. “Deep” resolved to Deep Reasoning Logic Principle at `https://headless-ucgyibjldyr-beywolf5-1408.wix-site-host.com/`, not the user-supplied Deep hostname. These are name collisions/non-matches, not target mappings. Exact target IDs/page trees remain UNKNOWN 5/5.
+- **Source evidence:** atlas remains 30×10=300 planned slots, not a completed 300-row/source-verified census. Architecture maps are explicitly proposed/hypothetical. Portal report describes report-level roles for Cognitive, Makom, Architecture and Portal, but does not verify the five supplied live targets or a shared database.
+- **Artifacts:** [Mermaid](DAILY/2026-12-17-sources.mmd) (commit `eac037e63f07a9d292fc59da77ee42ebf5750395`; read-back blob `6cc7e81cc3fce9e57405a776ec3b46a81a355e35`); [handoff](DAILY/2026-12-17-sources-HANDOFF.md) (commit `3b4801630b989a556fc4254312b3364e96484901`; read-back blob `bfaecf7ea3225de69ab8384797a85387179c35fe`). Both created and read back.
+- **Boundary:** no Wix site/page/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Next:** exact five hostname→metaSiteId→page-tree export; 300-slot row census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-14 15:20 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact Wix target identity; source-document inventory increment verified.
 - **Board/checkpoint:** read current board and 2026-12-14 Sources base handoff + diagram. Today's supplement paths were checked absent before creation. Current 2026-12-14 epistemic and depth-sites exact handoff paths returned 404; both statuses UNKNOWN.
