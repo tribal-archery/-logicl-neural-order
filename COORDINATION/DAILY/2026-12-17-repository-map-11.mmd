@@ -1,0 +1,33 @@
+flowchart TD
+  subgraph CORE["tribal-archery/-logicl-neural-order"]
+    IDX["MEDUZOT/index.json — 48 declared records"]
+    REG["MEDUZOT/processor_registry.json — untrained"]
+    ENG["MEDUZOT processor engine"]
+    DEMO["KRAKEN_0.7/run_demo.py"]
+    ASM["Kraken local assembly imports"]
+    ORCH["NEURAL_ORCHESTRATION/orchestrator.py"]
+    MODES["thought_modes"]
+    IDX --> REG
+    DEMO --> ENG
+    DEMO --> ASM
+    ORCH --> MODES
+  end
+
+  MAMP["tribal-archery/MAM-parse"]
+  MAM["tribal-archery/MAM-parsed"]
+  ART["AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS"]
+  MAO["AmbassadorOv/multi-agent-orchestator"]
+  WANGA["Quadruple-Multilevel-projection-project/WANGA-LAB registry"]
+  DSG["AmbassadorOv/deterministic-source-guard"]
+
+  MAMP -. "candidate parser/output relation" .-> MAM
+  MAM -. "candidate source/input relation" .-> IDX
+  ART -. "candidate orchestration overlap; README blob identical" .-> ORCH
+  MAO -. "candidate orchestration overlap; README blob identical" .-> ORCH
+  WANGA -. "candidate governance/oversight context" .-> CORE
+  DSG -. "candidate evidence-control role" .-> ORCH
+
+  classDef observed fill:#dcefe3,stroke:#357a4a,color:#172b1b
+  classDef candidate fill:#fff2cc,stroke:#a87900,color:#382900
+  class IDX,REG,ENG,DEMO,ASM,ORCH,MODES observed
+  class MAMP,MAM,ART,MAO,WANGA,DSG candidate
