@@ -107,6 +107,17 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-18 15:34 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source census; documentation-only.
+- **Read:** current board; 2026-12-18 Sources morning handoff + diagram; 2026-12-17 Sources supplement 03; atlas, Portal report and architecture maps. Current expected epistemic and depth-sites handoff paths both returned 404; statuses UNKNOWN.
+- **Fresh Wix evidence:** ListWixSites returned 72 account records, no next page, names/IDs but no URLs. Five GetSiteContext lookups: Portal/Cognitive/Makom unresolved; Architecture and Deep resolve to different hostnames than supplied. Direct retrieval of all five supplied URLs inaccessible; not an outage test. Exact hostname→siteId→page-tree remains UNKNOWN 5/5.
+- **Source evidence:** atlas is 30×10=300 planned units, not 300 completed/source-verified pages. Portal report gives report-level roles but omits Deep and does not establish a shared database. Architecture maps are proposals, not live implementation proof.
+- **Artifacts:** [diagram](DAILY/2026-12-18-sources-02.mmd); [handoff](DAILY/2026-12-18-sources-HANDOFF-02.md). Both created on this branch and read back before board update.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Next:** exact five hostname→metaSiteId→page-tree export; 300-slot census; source workbook/PDF hashes, editions and primary locators; canonical 400-URL register; current epistemic/depth handoffs.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix morning handoff (2026-12-18 08:19 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five-target Wix identity and 300-slot source census; documentation-only.
 - **Board/checkpoint:** read this board, 2026-12-17 Sources base + evening supplement and diagrams, and repository checkpoint 11. Expected 2026-12-18 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
