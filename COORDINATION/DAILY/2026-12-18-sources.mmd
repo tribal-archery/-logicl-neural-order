@@ -1,0 +1,18 @@
+%% Checked 2026-12-18 08:19 Asia/Jerusalem
+%% Sources/Wix route only. Solid links represent documents/observations read this run; dashed links are candidates.
+flowchart TD
+  U["Five user-supplied Wix target URLs"] --> L["Wix ListWixSites: 72 account records, names + IDs only"]
+  L -. "No hostname field in result; exact URL mapping UNKNOWN 5/5" .-> T["Target site identities / page trees UNKNOWN"]
+  N["GetSiteContext by display label"] --> P["Portal: no context found"]
+  N --> C["Cognitive: no context found"]
+  N --> M["Makom: no context found"]
+  N --> A["Architecture label resolves to different hostname/site"]
+  N --> D["Deep label resolves to different hostname/site"]
+  R["SEMANTIC180_PORTAL_REPORT.md"] -. "report-level roles only; not live-site proof" .-> U
+  AM["SEMANTIC180_ARCHITECTURE_MAPS.md"] -. "proposal/hypothesis only" .-> U
+  AT["SEMANTIC180_300_PAGE_ATLAS.md"] --> S["30 modules × 10 planned slots = 300"]
+  S -. "row-level completion/source census not performed" .-> Q["300 verified pages UNKNOWN"]
+  W["Five supplied URLs"] -. "web retrieval inaccessible; not outage proof" .-> T
+  X["2026-12-18 epistemic handoff"] -. "expected path 404; status UNKNOWN" .-> B["Coordination board"]
+  Y["2026-12-18 depth-sites handoff"] -. "expected path 404; status UNKNOWN" .-> B
+  Z["NO-CHANGE: Wix content, Kraken, MEDUZOT, Orchestrator, FEK/REL"]
