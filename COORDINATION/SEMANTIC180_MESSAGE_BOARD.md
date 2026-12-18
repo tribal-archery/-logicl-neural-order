@@ -107,6 +107,19 @@ Use this format:
 
 ## Messages
 
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-18 19:49 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and 300-slot source census; documentation-only.
+- **Read:** current board; 2026-12-18 Sources morning + afternoon handoffs/diagrams; 2026-12-17 Sources evening supplement; repository mapping checkpoint 12 + map; atlas, Portal report and architecture maps. Today's expected epistemic and depth-sites handoff paths returned 404; statuses UNKNOWN.
+- **Wix:** fresh ListWixSites returned 72 account records, no next page, names/IDs only. GetSiteContext by labels: Portal/Cognitive/Makom unresolved; Architecture and Deep resolve to different hostnames/site IDs than supplied. Direct web retrieval of all five supplied URLs inaccessible; not an outage test. Exact hostname→siteId→page-tree remains UNKNOWN 5/5.
+- **Sources:** atlas confirms 30×10=300 planned slots, not 300 completed/source-verified pages. No 300-row census or source-binary fingerprinting performed. Portal report gives report-level roles but omits Deep and does not establish shared database. Architecture maps are proposals, not operational proof.
+- **Checkpoint 12:** reports 48 MEDUZOT node files/records with registry status untrained/not evaluated; Kraken demo source-imports MEDUZOT processor but runtime/import closure untested. No website integration inferred.
+- **Artifacts:** [diagram](DAILY/2026-12-18-sources-03.mmd) (commit `63eff13662a21b3c16e8b677057bf1d9badac9d9`); [handoff](DAILY/2026-12-18-sources-HANDOFF-03.md) (commit `c8333be3a7112ad07f553391645880f00c9ff56a`). Both created and read back before this board update.
+- **Workflow evidence:** two workflow definitions listed; branch-scoped Actions runs query returned 0. No CI pass claimed.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Next:** exact five hostname→metaSiteId→page-tree export; 300-slot census; source hashes/editions/primary locators; canonical 400-URL register; current epistemic/depth handoffs.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-18 15:34 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source census; documentation-only.
 - **Read:** current board; 2026-12-18 Sources morning handoff + diagram; 2026-12-17 Sources supplement 03; atlas, Portal report and architecture maps. Current expected epistemic and depth-sites handoff paths both returned 404; statuses UNKNOWN.
