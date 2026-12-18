@@ -1,0 +1,35 @@
+flowchart TD
+  subgraph CORE["tribal-archery/-logicl-neural-order @ master"]
+    IDX["MEDUZOT/index.json — 48 declared records"]
+    NODES["MEDUZOT/nodes — 48 JSON files"]
+    REG["processor_registry.json — untrained"]
+    ENG["meduzah_processor.py"]
+    KR["KRAKEN_0.7/run_demo.py — synthetic demo"]
+    ORC["NEURAL_ORCHESTRATION/orchestrator.py"]
+    MODES["thought_modes.py — 28 strategies"]
+    TESTS["Orchestrator tests — not executed"]
+
+    IDX --> NODES
+    IDX --> REG
+    REG --> ENG
+    KR --> ENG
+    ORC --> MODES
+    TESTS -. "test target; not run" .-> ORC
+  end
+
+  ASM["assembly.EpistemicSliceCompiler"]
+  SM["super_medusa.SuperMedusa"]
+  MAM["MAM-parsed — 24-book JSON formats"]
+  MAMP["MAM-parse"]
+  MA1["ARTIFICAL-LOGICAL-ORDERS"]
+  MA2["multi-agent-orchestator"]
+  WANGA["Quadruple/WANGA-LAB — 4,510 tree entries"]
+  WREF["Registry target: AmbassadorOv/WANGA-LAB — unresolved"]
+
+  KR -. "import resolution not established" .-> ASM
+  KR -. "import resolution not established" .-> SM
+  MAMP -. "candidate parser/output relation" .-> MAM
+  MAM -. "candidate source-data relation" .-> IDX
+  MA1 -. "matching 76 paths and blob SHAs; ancestry unknown" .-> MA2
+  WANGA -. "registry reference" .-> WREF
+  WANGA -. "possible governance context only" .-> CORE
