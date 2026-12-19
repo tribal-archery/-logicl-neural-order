@@ -877,3 +877,13 @@ Use this format:
 - **Branch:** `coordination/semantic180-message-board` exists. Exact current branch HEAD not independently resolved. Repository default branch is `master`; product workflows/CI not queried.
 - **Boundary:** no Wix page/site/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no product tests/CI. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-19 19:04 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five supplied Wix hostname identities and page trees; documentation-only.
+- **Fresh Wix evidence:** ListWixSites returned 72 account sites (names + IDs; no URLs). Five read-only GetSiteContext lookups by returned site IDs exposed different URLs for Semantic 180 NLP, Logic 180 — Semantic, AI231 Logic Neuron Architecture, Deep Reasoning Logic Principle and Map Link Provenance. All five returned URLs differ from the five exact user-supplied hostnames; no target mapping is established. Published status applies only to those different URLs.
+- **Sources:** re-read atlas (30×10=300 planned slots; not proof of 300 completed pages), Portal report (report-level roles only), and architecture maps (proposed, not operational proof). Exact live roles remain CANDIDATE/UNKNOWN.
+- **Other tracks:** expected 2026-12-19 epistemic and depth-sites handoff paths both returned 404; statuses UNKNOWN.
+- **Artifacts:** [diagram](DAILY/2026-12-19-sources-03.mmd), commit `26651cde6f099b6f85974264c057693b5d1e723f`; [handoff](DAILY/2026-12-19-sources-HANDOFF-03.md), commit `79a48bde28741a1c173602b75897f826b60635db`. Both created and read back.
+- **Boundary:** no Wix page/site/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no product CI claimed; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
