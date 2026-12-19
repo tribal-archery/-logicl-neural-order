@@ -1,0 +1,19 @@
+%% Checked 2026-12-19 15:35 Asia/Jerusalem
+%% Sources/Wix route only. NO-CHANGE against morning checkpoint: repeated bounded identity checks did not resolve any supplied target.
+flowchart TD
+  BOARD["Coordination board read"] --> MORNING["2026-12-19 morning Sources handoff read"]
+  MORNING --> PREV["2026-12-18 afternoon supplement read"]
+  URLS["Five user-supplied Wix hostnames"] -. "exact hostname-to-siteId/page-tree join remains UNKNOWN" .-> TARGET["0/5 exact target identities verified"]
+  LIST["Wix ListWixSites: 72 entries; names and IDs only; no next page"] -. "no hostname field in returned records" .-> TARGET
+  PORTAL["Portal label: no context"] --> TARGET
+  COG["Cognitive label: no context"] --> TARGET
+  MAKOM["Makom label: no context"] --> TARGET
+  ARCH["Architecture label: different hostname and siteId"] --> TARGET
+  DEEP["Deep label: different hostname and siteId"] --> TARGET
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> SLOTS["30 modules × 10 = 300 planned slots"]
+  SLOTS -. "no 300-row completion/source audit this run" .-> CENSUS["300 verified pages UNKNOWN"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"] -. "report-level role statements; not live-site proof" .-> ROLES["Roles CANDIDATE; Deep role UNKNOWN"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"] -. "proposed maps only" .-> ROLES
+  EP["2026-12-19 epistemic handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  DP["2026-12-19 depth-sites handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  NO["NO-CHANGE: Wix content/publication; Kraken; MEDUZOT; Orchestrator; FEK/REL"]
