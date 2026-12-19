@@ -1,0 +1,18 @@
+%% Checked 2026-12-19 19:04 Asia/Jerusalem
+%% Sources/Wix only. Solid edges are direct read observations; dashed edges are candidate or unresolved joins.
+flowchart TD
+  BOARD["Coordination board read; 2026-12-19 morning + afternoon handoffs read"] --> PREV["Previous Sources checkpoints compared"]
+  INV["Wix ListWixSites: 72 account entries; names + IDs; no URLs"] -. "cannot join hostnames" .-> TARGET["Five supplied hostnames → exact site IDs/page trees UNKNOWN"]
+  U["Five user-supplied hostnames"] -. "no literal match established" .-> TARGET
+  S180["Semantic 180 NLP; ID 09b78352…"] -. "different URL: headless-xodcleepvjy…" .-> TARGET
+  L180["Logic 180 — Semantic; ID b1873fa9…"] -. "different URL: headless-uiqmktuzhfx…" .-> TARGET
+  ARCH["AI231 Logic Neuron Architecture; ID 835eac24…"] -. "different URL: headless-jsrwwdyuozi…" .-> TARGET
+  DEEP["Deep Reasoning Logic Principle; ID e0d939ae…"] -. "different URL: headless-ucgyibjldyr…" .-> TARGET
+  MAP["Map Link Provenance; ID f3a43d48…"] -. "different URL: headless-smcvcvopnwd…" .-> TARGET
+  AT["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> SLOTS["30 modules × 10 = 300 planned units"]
+  SLOTS -. "row-level completion/source audit not done" .-> CENSUS["300 verified units UNKNOWN"]
+  PR["docs/SEMANTIC180_PORTAL_REPORT.md"] -. "report-level descriptions, not live-site identity" .-> ROLES["Website roles CANDIDATE"]
+  AM["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"] -. "proposed architecture, not runtime proof" .-> ROLES
+  EP["Epistemic handoff path 2026-12-19"] -. "404; status UNKNOWN" .-> BOARD
+  DP["Depth-sites handoff path 2026-12-19"] -. "404; status UNKNOWN" .-> BOARD
+  N["NO-CHANGE: Wix pages/content/publication; Kraken/MEDUZOT/Orchestrator; FEK/REL"]
