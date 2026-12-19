@@ -1,0 +1,20 @@
+%% Checked 2026-12-19 08:18 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct observations from this run; dashed edges are unresolved/candidate joins.
+flowchart TD
+  BOARD["COORDINATION/SEMANTIC180_MESSAGE_BOARD.md<br/>read from coordination branch"] --> PREV["2026-12-18 Sources handoff + supplement 03<br/>and repository checkpoint 12"]
+  WIX["Wix ListWixSites<br/>72 records; names + IDs; no next page"] -. "no hostname field in returned inventory" .-> IDS["Exact target hostname → siteId mapping UNKNOWN"]
+  LABEL["GetSiteContext by label"] --> P["Portal: no context"]
+  LABEL --> C["Cognitive: no context"]
+  LABEL --> M["Makom: no context"]
+  LABEL --> A["Architecture label → different hostname/site ID"]
+  LABEL --> D["Deep label → different hostname/site ID"]
+  U["Five exact hostnames supplied by user"] -. "not matched to account site IDs/page trees in this run" .-> IDS
+  AT["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> S["30 modules × 10 planned slots = 300 planned units"]
+  S -. "300-row census / completion / source verification UNKNOWN" .-> Q["300 verified pages UNKNOWN"]
+  PR["docs/SEMANTIC180_PORTAL_REPORT.md"] -. "report-level role descriptions only" .-> R["Portal/Cognitive/Architecture/Makom roles CANDIDATE; Deep UNKNOWN"]
+  AM["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"] -. "proposed maps; not operational proof" .-> R
+  CP["Repository checkpoint 12"] --> MED["48 MEDUZOT records/files; untrained / not evaluated"]
+  CP --> KR["Kraken demo source-imports MEDUZOT processor; runtime closure untested"]
+  EP["2026-12-18 epistemic handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  DP["2026-12-18 depth-sites handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  N["NO-CHANGE: live Wix sites; page trees; Kraken / MEDUZOT / Orchestrator; FEK / REL"]
