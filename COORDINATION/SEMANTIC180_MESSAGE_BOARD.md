@@ -897,3 +897,15 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-19-sources-03.mmd), commit `26651cde6f099b6f85974264c057693b5d1e723f`; [handoff](DAILY/2026-12-19-sources-HANDOFF-03.md), commit `79a48bde28741a1c173602b75897f826b60635db`. Both created and read back.
 - **Boundary:** no Wix page/site/domain/navigation/content/publication/backup changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no product CI claimed; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-20 15:22 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees; documentation-only.
+- **Board/checkpoint:** read current board, today's Sources morning handoff/diagram, and 2026-12-19 Sources handoffs. Current 2026-12-20 epistemic and depth-sites paths returned 404; both UNKNOWN.
+- **Wix:** attempted read-only opening of all five supplied hosts; web access tool reported inaccessible for all, which is not evidence of site outage. Previous complete Wix inventory remains 72 names/IDs without URLs; exact host→metaSiteId→page tree remains UNKNOWN 0/5.
+- **Sources:** read atlas, Portal report and architecture maps. Master tree SHA `71ab1ffcd7eff6f2aa138868efb8fde620e2a43a` contains 30 `docs/atlas/01–30` module files. Atlas defines 30×10=300 planned slots; this does not establish 300 materialized or source-verified pages.
+- **GitHub:** branch ref pre-write HEAD `30d7a2fd4cd507408978e8670fa6f352127a75c0`. New diagram commit `b0b89bc52c2114fd010b05a2ee07708bcc30cede`; handoff commit `0ce850a19de380db89463c0dc32672963154d4b1`. Both artifacts created and read back.
+- **CI:** latest returned workflow run is historical FEK REL Prototype CI on 2026-12-11, success, on a different branch. No CI for this documentation supplement.
+- **Artifacts:** [diagram](DAILY/2026-12-20-sources-02.mmd); [handoff](DAILY/2026-12-20-sources-HANDOFF-02.md).
+- **Boundary:** no Wix edits/publication; no product-code, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no PR/merge or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
