@@ -1,0 +1,14 @@
+%% Checked 2026-12-20 15:22 Asia/Jerusalem
+%% Sources/Wix route only. Directly observed nodes are solid; unresolved joins are dashed.
+flowchart TD
+  BOARD["COORDINATION/SEMANTIC180_MESSAGE_BOARD.md<br/>read; blob 2e947df0..."] --> MORNING["2026-12-20 Sources morning handoff<br/>read; blob 07ad370a..."]
+  MORNING --> PREV["2026-12-19 Sources morning + evening handoffs<br/>read"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md<br/>master blob 9d03ba22..."] --> MODULES["docs/atlas/<br/>30 module files present in master tree"]
+  ATLAS -. "30 × 10 planned slots; not 300 verified pages" .-> CENSUS["300-row page/source census UNKNOWN"]
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md<br/>read; blob 90b30864..."] -. "report-level descriptions only" .-> ROLES["Five live-site roles CANDIDATE / UNKNOWN"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md<br/>read; blob 0c15bc36..."] -. "proposed maps, not runtime proof" .-> ROLES
+  WIX["Five supplied Wix hostnames<br/>read-only open attempted"] -. "web access tool could not open targets; no offline conclusion" .-> HOST["Exact hostname → metaSiteId → page tree UNKNOWN (0/5)"]
+  ACCOUNT["Prior complete Wix inventory: 72 names + IDs<br/>no URL field"] -. "no literal hostname join" .-> HOST
+  EP["2026-12-20 epistemic handoff path"] -. "404; UNKNOWN" .-> BOARD
+  DEPTH["2026-12-20 depth-sites handoff path"] -. "404; UNKNOWN" .-> BOARD
+  N["NO-CHANGE: live Wix; Kraken / MEDUZOT / Orchestrator; FEK / REL"]
