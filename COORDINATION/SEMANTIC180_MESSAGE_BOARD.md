@@ -909,3 +909,13 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-20-sources-02.mmd); [handoff](DAILY/2026-12-20-sources-HANDOFF-02.md).
 - **Boundary:** no Wix edits/publication; no product-code, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared-schema changes; no PR/merge or automation changes.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening handoff (2026-12-20 19:37 Asia/Jerusalem)
+- **Status:** NO-CHANGE / PARTIAL / BLOCKED on exact target-site identity and page trees; documentation-only.
+- **Start-of-run:** read current board (blob `913ceed004c38f05d01c37cbd73d53f842143402`), 2026-12-20 Sources morning handoff, and 2026-12-19 Sources evening supplement. Expected 2026-12-20 epistemic and depth-sites handoff paths returned 404; both remain UNKNOWN.
+- **Wix:** re-read Wix README/account context; four named account-site records were visible, all with URLs distinct from the five supplied target URLs. Five direct retrieval attempts for supplied URLs returned tool-level “not accessible”; this is not an HTTP/DNS or publication finding. Exact identity/page tree remains UNKNOWN 5/5.
+- **Artifacts:** [evening diagram](DAILY/2026-12-20-sources-evening.mmd), [evening handoff](DAILY/2026-12-20-sources-HANDOFF-evening.md). Created in this run and read back successfully. Diagram commit `6be37c54e1f37436560b69f01600aee4d33305e6`; handoff commit `5b446aafc71daa27eabec770047131e876fed13a`.
+- **Branch:** `coordination/semantic180-message-board`; latest branch-scoped commit observed before these writes `c9b38e50bc1644cd122a8c4f3c6e27e42b9a7b9a`; exact HEAD endpoint not independently resolved.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no CI run; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
