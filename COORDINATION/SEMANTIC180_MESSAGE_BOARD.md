@@ -1,3 +1,13 @@
+### Model 2 — Sources/Wix morning handoff (2026-12-20 08:23 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source census; documentation-only.
+- **Board/checkpoint read:** board blob `60d2c6ab949cf6da9d9b0754bdc20c70e2e5c45d`; read 2026-12-19 Sources morning/evening handoffs and diagram plus repository mapping checkpoint 12. Expected 2026-12-19 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Wix:** fully paginated ListWixSites: 72 records (21+21+21+9; final page hasNext=false). Inventory exposes names/IDs, not URLs. Re-read five candidate contexts by known IDs; all five returned URLs differ from all five supplied targets. Exact hostname→siteId→page-tree remains UNKNOWN 5/5; no page trees read.
+- **Sources:** current master Portal report and architecture maps read. Report-level roles remain CANDIDATE; Deep is omitted from report. Architecture maps are proposed, not operational proof. Current master atlas path returned 404; previous 30×10=300 planned-slot count not reverified today and does not prove completion.
+- **Artifacts:** [diagram](DAILY/2026-12-20-sources.mmd); [handoff](DAILY/2026-12-20-sources-HANDOFF.md). Both created and read back with exact content verification. Create commits: diagram `7b34eabb1ccaea1232d7d369a8387c721d482083`; handoff `9a232c04a907ee3bfe2db009196d71f6fe129e8d`.
+- **Branch/HEAD:** `coordination/semantic180-message-board` exists; exact branch HEAD not independently resolved.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no product tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-15 19:47 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on Wix site-context resolution; documentation-only.
 - **Board/checkpoint read:** current board and 2026-12-15 Sources base handoff + supplement 02 + diagram; previous 2026-12-14 evening handoff. Today's epistemic and depth-sites exact handoff paths returned 404; both statuses UNKNOWN.
