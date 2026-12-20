@@ -1,0 +1,18 @@
+%% Checked 2026-12-20 08:23 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct reads in this run; dashed edges are unresolved/candidate relations.
+flowchart TD
+  BOARD["COORDINATION/SEMANTIC180_MESSAGE_BOARD.md<br/>read; blob 60d2c6ab949cf6da9d9b0754bdc20c70e2e5c45d"] --> PREV["2026-12-19 Sources morning + evening handoffs<br/>read"]
+  CP["2026-12-18 repository mapping checkpoint 12"] --> MED["48 MEDUZOT records/files reported<br/>untrained / not evaluated"]
+  CP --> KR["Kraken demo imports MEDUZOT processor<br/>runtime closure not tested"]
+  WIX["Wix ListWixSites<br/>4 pages: 21 + 21 + 21 + 9 = 72 account records"] --> IDS["Account inventory exposes names + IDs<br/>not target hostnames"]
+  TARGET["Five user-supplied hostnames"] -. "literal hostname match not established" .-> UNKNOWN["Exact hostname → siteId → page-tree UNKNOWN (0/5)"]
+  IDS -. "no URL field; no exact join" .-> UNKNOWN
+  CAND["Five candidate account-site contexts re-read by siteId"] --> DIFF["All five returned URLs differ from supplied targets"]
+  DIFF -. "name resemblance is not identity proof" .-> UNKNOWN
+  PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md<br/>read on master; blob 90b308..."] --> ROLES["Report-level roles: Portal / Cognitive / Makom / Architecture"]
+  ROLES -. "Deep omitted; no live-site validation" .-> ROLESTATUS["Roles CANDIDATE; Deep UNKNOWN"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md<br/>read on master; blob 0c15bc..."] -. "proposed maps, not operational proof" .-> ROLESTATUS
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md<br/>master path returned 404 in this run"] -. "prior handoff reports 30 × 10 planned slots; not reverified today" .-> SLOTS["300-slot completion / source verification UNKNOWN"]
+  EP["2026-12-19 epistemic handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  DP["2026-12-19 depth-sites handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  N["NO-CHANGE: Wix content/publication; Kraken; MEDUZOT; Orchestrator; FEK/REL"]
