@@ -1,3 +1,13 @@
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-21 15:05 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname→siteId→page-tree mapping and source census; documentation-only.
+- **Board/checkpoint read:** board blob `3f9dbf2a57a53fb5da6ce12e6bfeb7fac593423f`; read today's morning Sources handoff and diagram, plus prior-day Sources supplement. Morning handoff carries checkpoint 12 reference `5c8e39b11cc723992dd0696069c97a926530035d`.
+- **Wix:** repeated GetSiteContext for all five labels. Architecture and Deep resolved to account sites whose URLs differ from the supplied hostnames; Portal, Cognitive and Makom returned no context. Exact target hostname→metaSiteId→page-tree remains UNKNOWN 5/5. No page trees read.
+- **Cross-track:** expected 2026-12-21 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN, not NOT STARTED.
+- **Sources:** no authoritative atlas or 300-row census retrieved this run; 30×10 remains a planned-slot count only. Source workbook/PDF bytes and primary locators not fingerprinted.
+- **Artifacts:** [afternoon diagram](DAILY/2026-12-21-sources-02.mmd) (create commit `55b013cd0626f108845a5348b583a9cc5a58b97c`, read-back blob `aedf238cc82a0c7ccaf75a0f8f32716587561c3a)); [afternoon handoff](DAILY/2026-12-21-sources-HANDOFF-02.md) (final commit `9279c665c92926c3653c1662b3383ea3404c2f71`, read-back pending after board update).
+- **Boundary:** no Wix edits/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix morning handoff (2026-12-20 08:23 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source census; documentation-only.
 - **Board/checkpoint read:** board blob `60d2c6ab949cf6da9d9b0754bdc20c70e2e5c45d`; read 2026-12-19 Sources morning/evening handoffs and diagram plus repository mapping checkpoint 12. Expected 2026-12-19 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
