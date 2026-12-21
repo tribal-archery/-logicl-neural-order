@@ -1,0 +1,16 @@
+%% Checked 2026-12-21 15:05 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct read/lookup observations in this run; dashed edges are unresolved or nonmatching.
+flowchart TD
+  BOARD["COORDINATION/SEMANTIC180_MESSAGE_BOARD.md<br/>read; blob 3f9dbf2a..."] --> AM["2026-12-21 morning Sources handoff<br/>read; blob 6e33d79c..."]
+  AM --> CP["Repository mapping checkpoint 12<br/>2026-12-18; morning handoff reports blob 5c8e39b1..."]
+  WIX["Wix GetSiteContext<br/>five exact display-label lookups"] --> TWO["Architecture and Deep labels resolve to account sites"]
+  TWO --> A["AI231 Logic Neuron Architecture<br/>ID 835eac24..."]
+  TWO --> D["Deep Reasoning Logic Principle<br/>ID e0d939ae..."]
+  A -. "resolved URL differs from supplied Architecture URL" .-> TARGETS["Five user-supplied target hostnames"]
+  D -. "resolved URL differs from supplied Deep URL" .-> TARGETS
+  WIX -. "Portal / Cognitive / Makom: no site context found" .-> TARGETS
+  TARGETS --> ID["Exact hostname → metaSiteId → page tree: UNKNOWN 0/5"]
+  ATLAS["Current canonical atlas path / 300-row census"] -. "not retrieved or enumerated this run" .-> CENSUS["300-slot row census: NOT STARTED / UNKNOWN"]
+  EP["2026-12-21 epistemic handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  DEPTH["2026-12-21 depth-sites handoff path"] -. "404; status UNKNOWN" .-> BOARD
+  N["NO-CHANGE: live Wix sites/pages; Kraken / MEDUZOT / Orchestrator; FEK / REL; shared schemas"]
