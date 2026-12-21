@@ -77,7 +77,7 @@ A missing handoff path does not prove that another workstream did no work. No di
 - 300-row census: NOT RUN.
 - Source workbook/PDF SHA-256, edition and primary locator audit: NOT RUN.
 - Live navigation, link integrity, security, mobile/desktop, regression, Kraken runtime, product tests and CI: NOT RUN.
-- Diagram creation: GitHub create-file operation returned commit SHA above. Read-back verification is required before READY.
+- Diagram creation: GitHub create-file operation returned commit SHA above. Read-back verification completed: both the diagram and this handoff were fetched from the branch and their expected content was confirmed.
 
 ## 8. Change table
 | Change | Evidence / file | Check | Impact on other tracks |
@@ -127,5 +127,5 @@ No Wix site, page, domain, navigation, content, publication or backup was change
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]
+[HANDOFF: READY]
 [BOARD UPDATE: BLOCKED]
