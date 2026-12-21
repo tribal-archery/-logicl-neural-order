@@ -1,0 +1,16 @@
+%% Checked 2026-12-21 08:23 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct reads/resolutions in this run; dashed edges are candidate/non-matching or unresolved.
+flowchart TD
+  BOARD["COORDINATION/SEMANTIC180_MESSAGE_BOARD.md<br/>read on coordination branch; blob 5f5492cf..."] --> PREV["2026-12-20-sources-HANDOFF.md<br/>read; blob 07ad370a..."]
+  PREV --> CP["Checkpoint 12<br/>2026-12-18; blob 5c8e39b1..."]
+  BOARD -. "today's epistemic/depth handoff paths: 404" .-> TRACKS["Epistemic and depth-sites status UNKNOWN"]
+  LABELS["Wix GetSiteContext lookups<br/>Portal / Architecture / Cognitive / Deep / Makom"] --> RES["2 labels resolved to account contexts;<br/>3 labels returned no context"]
+  RES --> ARCH["Architecture label → AI231 Logic Neuron Architecture<br/>ID 835eac24..."]
+  RES --> DEEP["Deep label → Deep Reasoning Logic Principle<br/>ID e0d939ae..."]
+  ARCH -. "returned URL differs from supplied Architecture hostname" .-> TARGETS["Five supplied target hostnames"]
+  DEEP -. "returned URL differs from supplied Deep hostname" .-> TARGETS
+  RES -. "Portal / Cognitive / Makom: no context found" .-> TARGETS
+  WEB["Direct web open attempts on all five supplied URLs"] -. "not accessible via web; no availability inference" .-> TARGETS
+  TARGETS --> UNKNOWN["Exact hostname → metaSiteId → page-tree: UNKNOWN 0/5"]
+  ATLAS["Current atlas search in central repository<br/>no matching file result"] -. "does not prove global absence" .-> ATLASSTATE["Current atlas location/content UNKNOWN"]
+  NO["NO-CHANGE: no Wix page/content/publication edits;<br/>no Kraken/FEK/REL/shared code changes"]
