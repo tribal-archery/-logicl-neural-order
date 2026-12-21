@@ -1,0 +1,19 @@
+%% Checked 2026-12-21 19:54 Asia/Jerusalem
+%% Sources/Wix route only. Directly inspected document facts are solid; unresolved site identity/roles are dashed.
+flowchart TD
+  BOARD["Coordination board read; current blob 1c902bbc..."] --> PREV["2026-12-21 afternoon Sources handoff 02 read"]
+  PREV --> CP["Checkpoint reference 12: prior handoff cites blob 5c8e39b1...; checkpoint path itself not found in current branch"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"] --> R1["Report assigns Cognitive: entry / thesis"]
+  REPORT --> R2["Report assigns Makom: Place case study"]
+  REPORT --> R3["Report assigns Architecture: layer and architecture maps"]
+  REPORT --> R4["Report says Portal aggregates three spaces"]
+  REPORT -. "Deep not described" .-> UNKNOWN["Deep role: UNKNOWN"]
+  COG["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"] --> URL["Lists exact user Cognitive hostname as public demonstration URL"]
+  URL -. "document URL association; Wix siteId/page-tree not established" .-> TARGET["Five user-supplied Wix targets"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"] --> PROPOSAL["Architecture maps explicitly proposed, not operational proof"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> COUNT["30 modules × 10 planned slots = 300; not 300 verified pages"]
+  TARGET -. "exact site identity/page-tree UNKNOWN 5/5" .-> SITEID["Wix identity mapping"]
+  EP["2026-12-21 epistemic handoff"] -. "404; UNKNOWN" .-> BOARD
+  DEPTH["2026-12-21 depth-sites handoff"] -. "404; UNKNOWN" .-> BOARD
+  WEB["Five supplied hostnames opened; tool reports inaccessible"] --> ACCESS["Fetch limitation; not proof of offline/unpublished"]
+  N["NO-CHANGE: Wix sites/pages, Kraken, MEDUZOT, Orchestrator, FEK/REL, shared schemas"]
