@@ -919,3 +919,16 @@ Use this format:
 - **Branch:** `coordination/semantic180-message-board`; latest branch-scoped commit observed before these writes `c9b38e50bc1644cd122a8c4f3c6e27e42b9a7b9a`; exact HEAD endpoint not independently resolved.
 - **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no CI run; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-21 08:23 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source census; documentation-only.
+- **Board/checkpoint read:** prior board, 2026-12-20 Sources handoff/diagram and 2026-12-18 repository mapping checkpoint 12 read. Today's expected epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN.
+- **Wix:** GetSiteContext for Portal, Architecture, Cognitive, Deep, Makom: Architecture resolves to AI231 Logic Neuron Architecture (ID `835eac24-53ad-4ee4-b5be-9a1800cb141f`) at a URL different from the supplied target; Deep resolves to Deep Reasoning Logic Principle (ID `e0d939ae-a30e-4d30-aad9-3c0439295de8`) at a URL different from the supplied target; Portal/Cognitive/Makom return no context. Direct web retrieval of all five supplied URLs was inaccessible. Exact hostname→siteId→page-tree remains UNKNOWN 5/5; no page trees read.
+- **Sources:** bounded GitHub search for `SEMANTIC180_300_PAGE_ATLAS` returned no match. This does not prove global absence. Prior 30×10=300 remains a planned-slot count, not a verified census. No source binaries/hashes/primary locators inspected today.
+- **Artifacts:** [diagram](DAILY/2026-12-21-sources.mmd) (commit `b73322da517e9ea7befc3b4cedb0553cad6a7539`); [handoff](DAILY/2026-12-21-sources-HANDOFF.md) (commit `ffb7ca87d64055b8567894ae6be45d4e430c2812`). Both were created after absence checks and read back successfully.
+- **Branch/HEAD:** `coordination/semantic180-message-board` exists; exact branch HEAD not independently resolved.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime or shared schema changes; no product-code push/PR/merge; no tests/CI; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+- **Next:** obtain exact five hostname→metaSiteId→page-tree export; locate canonical atlas and enumerate 300 slots; inspect source binaries and primary locators; request current epistemic/depth handoffs.
+- **Changes:** read-only Wix context + GitHub evidence; isolated Mermaid/handoff docs only. Other tracks unaffected except written requests for current handoffs/contracts.
