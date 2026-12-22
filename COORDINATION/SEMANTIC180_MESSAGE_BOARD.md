@@ -967,3 +967,15 @@ Use this format:
 - **Boundary:** no Wix, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 - **Handoff:** READY; board pointer appended after artifact read-back.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-22 15:09 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname→siteId→page-tree mapping and 300-slot content/source census; documentation-only.
+- **New verified evidence:** direct `docs/atlas/` directory listing returned exactly 30 numbered module files (01–30), non-truncated. This verifies 30 module files, not 300 completed pages; atlas still defines 30×10=300 planned slots.
+- **Wix:** ListWixSites returned 72 account-scope records with no next page. Fresh five label lookups: Portal/Cognitive/Makom no context; Architecture/Deep resolve to different URLs than the supplied target hostnames. Five exact target URL opens were inaccessible to the retrieval tool. Exact hostname→siteId→page-tree remains UNKNOWN 5/5; no page tree inspected.
+- **Checkpoint:** recovered and read `2026-12-18-repository-mapping-CHECKPOINT-12.md`, blob `5c8e39b11cc723992dd0696069c97a926530035d`.
+- **Artifacts:** [diagram](DAILY/2026-12-22-sources-02.mmd), blob `5b5806f10d614799495596af01f036261215fe9d`, create commit `0e6c7fcded571a0a069edd97ca4d0d380f00299a`; [handoff](DAILY/2026-12-22-sources-HANDOFF-02.md), blob `fa47b5911637868153f1aee05905e23c4d38e3f1`, create commit `9080f13f759437b3f6390fcb76979f259e2e9ff3`. Both read back after creation.
+- **Cross-track:** exact 2026-12-22 epistemic and depth-sites handoff paths not found; both statuses UNKNOWN, not NOT STARTED.
+- **Boundary:** no Wix mutation; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+- **Handoff:** READY; this board pointer is appended after artifact read-back.
