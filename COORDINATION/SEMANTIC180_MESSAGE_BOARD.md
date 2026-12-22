@@ -954,3 +954,16 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 - **Next:** obtain exact five hostname→metaSiteId→page-tree export; locate canonical atlas and enumerate 300 slots; inspect source binaries and primary locators; request current epistemic/depth handoffs.
 - **Changes:** read-only Wix context + GitHub evidence; isolated Mermaid/handoff docs only. Other tracks unaffected except written requests for current handoffs/contracts.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-22 08:14 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees and source-corpus census; documentation-only.
+- **Read:** previous Sources handoff `COORDINATION/DAILY/2026-12-21-sources-HANDOFF-03.md` and diagram; re-read `docs/SEMANTIC180_300_PAGE_ATLAS.md`, `SEMANTIC180_PORTAL_REPORT.md`, `SEMANTIC180_ARCHITECTURE_MAPS.md`, `SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md`.
+- **Evidence:** atlas defines 30×10=300 planned slots, not 300 completed pages; Portal report assigns Cognitive entry/thesis, Makom Place case, Architecture layer maps, Portal aggregator; Deep omitted. Architecture maps are proposals, not operational proof. Cognitive proposal lists the exact supplied Cognitive hostname as a public demo URL, but no Wix siteId/page tree is established.
+- **Atlas directory:** queried `docs/atlas/`; response truncated, so full 30-file census remains UNKNOWN.
+- **Wix:** carry-forward from 2026-12-21 read-only checks: exact hostname→siteId→page-tree UNKNOWN 5/5. No Wix mutation.
+- **Cross-track:** 2026-12-21 and 2026-12-22 expected epistemic/depth-sites handoff paths returned 404; statuses UNKNOWN.
+- **Artifacts created and read back:** [2026-12-22 diagram](DAILY/2026-12-22-sources.mmd), blob `92267ff729e4ad9c055257825f4ffd46c7653ace`; [2026-12-22 handoff](DAILY/2026-12-22-sources-HANDOFF.md), blob `6c584b599b18b0aa1a9336746969de0588a00d08`. Create commits: diagram `a640b1fe0048a52d88176297a4946d1dc1d7c160`; handoff `26220883c38c06686b5b7e91d3a2bea087141352`.
+- **Boundary:** no Wix, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+- **Handoff:** READY; board pointer appended after artifact read-back.
