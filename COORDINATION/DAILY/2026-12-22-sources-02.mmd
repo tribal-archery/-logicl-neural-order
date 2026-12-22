@@ -1,0 +1,16 @@
+%% Checked 2026-12-22 15:09 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct repository/listing observations; dotted edges are unresolved.
+flowchart TD
+  BOARD["Coordination board read; 2026-12-22 morning entry verified"] --> BASE["2026-12-22 morning Sources handoff + diagram read"]
+  CP["Repository mapping checkpoint 12"] --> CPREAD["Exact checkpoint path recovered and read"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> PLAN["30 modules × 10 planned slots = 300 planned units"]
+  DIR["docs/atlas/ directory listing"] --> MODULES["30 numbered module files observed; full listing not truncated"]
+  PLAN --> MODULES
+  MODULES -. "file presence only; not 300 completed pages" .-> CENSUS["300-row content/source census UNKNOWN"]
+  WIXLIST["Wix account inventory: 72 site names/IDs"] -. "inventory provides no matching target hostnames" .-> TARGETS["Five user-supplied target URLs"]
+  CTX["Five GetSiteContext label lookups"] -. "3 no-context; 2 resolve to different URLs" .-> TARGETS
+  WEB["Five exact URL opens"] -. "retrieval tool inaccessible; site state UNKNOWN" .-> TARGETS
+  TARGETS -. "hostname → siteId → page tree UNKNOWN 5/5" .-> TREES["Page trees not inspected"]
+  EP["2026-12-22 epistemic handoff"] -. "exact path not found; UNKNOWN" .-> BOARD
+  DEPTH["2026-12-22 depth-sites handoff"] -. "exact path not found; UNKNOWN" .-> BOARD
+  NOCHANGE["NO-CHANGE: Wix content, Kraken, MEDUZOT, Orchestrator, FEK/REL, shared schemas"]
