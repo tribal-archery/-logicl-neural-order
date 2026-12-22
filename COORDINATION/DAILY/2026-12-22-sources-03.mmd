@@ -1,0 +1,18 @@
+%% Checked 2026-12-22 19:47 Asia/Jerusalem
+%% Sources/Wix route only. No live target page tree was accessible in this run.
+flowchart TD
+  BOARD["Coordination board read: VERIFIED"] --> PRIOR["2026-12-22 morning handoff + afternoon supplement 02 read"]
+  CHECKPOINT["2026-12-18 checkpoint 12 read"] --> HIST["Historical repository baseline; not current runtime proof"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> SLOTS["30 modules x 10 = 300 PLANNED slots; not 300 completed pages"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"] --> PROPOSAL["Proposed maps; not operational proof"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"] --> ROLES["Report-level role evidence only; Portal discrepancy; Deep omitted"]
+  COG["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"] --> COGURL["Cognitive hostname referenced as public-demo URL"]
+  PORTAL["Portal supplied hostname"] -. "CANDIDATE; exact URL open inaccessible; Wix label lookup no context" .-> UNKNOWN["Exact hostname to Wix siteId to page tree: UNKNOWN 5/5"]
+  ARCH["Architecture supplied hostname"] -. "CANDIDATE; exact URL open inaccessible; label resolved to different URL" .-> UNKNOWN
+  COGURL -. "document URL reference only; not Wix identity proof" .-> UNKNOWN
+  DEEP["Deep supplied hostname"] -. "CANDIDATE; exact URL open inaccessible; label resolved to different URL" .-> UNKNOWN
+  MAKOM["Makom supplied hostname"] -. "CANDIDATE; exact URL open inaccessible; Wix label lookup no context" .-> UNKNOWN
+  COGSITE["Cognitive supplied hostname"] -. "CANDIDATE; exact URL open inaccessible; Wix label lookup no context" .-> UNKNOWN
+  EP["2026-12-22 epistemic handoff path"] -. "404; UNKNOWN" .-> BOARD
+  DEPTH["2026-12-22 depth-sites handoff path"] -. "404; UNKNOWN" .-> BOARD
+  NOCHANGE["NO-CHANGE: no Wix content or shared architecture modified"]
