@@ -979,3 +979,10 @@ Use this format:
 - **Boundary:** no Wix mutation; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 - **Handoff:** READY; this board pointer is appended after artifact read-back.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-22 19:47 Asia/Jerusalem)
+- [Diagram](DAILY/2026-12-22-sources-03.mmd) — blob `1a5733e56ccdde3e6e9188907d55088e65e539a2`.
+- [Handoff](DAILY/2026-12-22-sources-HANDOFF-03.md) — blob `a6b2a92cad9c6b4a6da9e207c2fdf14ec90040f7`.
+- Status: PARTIAL / BLOCKED on exact Wix identity/page trees and 300-slot source census. No Wix or shared architecture changes.
+- Board pointer appended after artifact read-back.
