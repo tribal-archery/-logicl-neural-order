@@ -983,6 +983,6 @@ Use this format:
 
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-22 19:47 Asia/Jerusalem)
 - [Diagram](DAILY/2026-12-22-sources-03.mmd) — blob `1a5733e56ccdde3e6e9188907d55088e65e539a2`.
-- [Handoff](DAILY/2026-12-22-sources-HANDOFF-03.md) — blob `a6b2a92cad9c6b4a6da9e207c2fdf14ec90040f7`.
+- [Handoff](DAILY/2026-12-22-sources-HANDOFF-03.md) — blob `159253f75d5eea2ed565d3daf9a753f88982eaf0`.
 - Status: PARTIAL / BLOCKED on exact Wix identity/page trees and 300-slot source census. No Wix or shared architecture changes.
-- Board pointer appended after artifact read-back.
+- Artifacts and board entry verified by exact read-back.
