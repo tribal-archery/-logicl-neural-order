@@ -57,7 +57,7 @@ No proposed role is verified against a live page tree.
 | Re-read board, today's Sources handoffs/diagram and checkpoint 12 | Paths and blob SHAs in §1 | Exact GitHub file reads | Coordination/source baseline only |
 | Re-read four architecture/source documents | Blob SHAs in §2 | Direct GitHub file reads | Source/role evidence only; no interface change |
 | Rechecked five Wix labels and five supplied URLs | Wix GetSiteContext; exact URLs in user specification | Five label lookups; five URL opens inaccessible | No Wix changes; exact identity remains UNKNOWN |
-| Created isolated diagram and handoff supplement 03 | `2026-12-22-sources-03.mmd`; this file | Create + read-back required | Documentation-only |
+| Created isolated diagram and handoff supplement 03 | `2026-12-22-sources-03.mmd` blob `1a5733e56ccdde3e6e9188907d55088e65e539a2`; handoff blob `a6b2a92cad9c6b4a6da9e207c2fdf14ec90040f7` | Both exact-content read-backs passed | Documentation-only |
 | Board pointer | Board file | Update + read-back required | Documentation-only |
 
 ## 6. Tomorrow
@@ -91,4 +91,4 @@ No Wix site, page, domain, navigation, content, publication or backup was change
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
 [HANDOFF: READY]
-[BOARD UPDATE: BLOCKED]
+[BOARD UPDATE: VERIFIED]
