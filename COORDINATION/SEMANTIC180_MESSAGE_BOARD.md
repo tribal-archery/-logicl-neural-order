@@ -1,3 +1,19 @@
+### Model 2 — Sources/Wix evening supplement 04 (2026-12-23 19:17 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five Wix hostname→metaSiteId→page-tree mapping and original primary-source provenance; 300-slot identifier/heading index completed.
+- **Board/prior work:** read this board, 2026-12-23 morning handoff + diagram, afternoon supplement 03 + diagram, prototype supplement diagram, 2026-12-22 evening handoff + diagram, and Checkpoint 12.
+- **Wix:** fresh ListWixSites returned 72 names/IDs, hasNext=false; no public URLs in listing. GetSiteContext: Portal/Cognitive/Makom no context; Architecture and Deep resolve to different hostnames from supplied targets. All five literal URL opens inaccessible to public retrieval. Exact target identity/page trees UNKNOWN 5/5; no Wix page tree read or mutation.
+- **New source index:** read all 30 `docs/atlas/01–30` module files; extracted 10 headings/Page IDs from each. Created `COORDINATION/DAILY/2026-12-23-sources-300-slot-index.csv`: 300 data rows, 300 unique Page IDs, 301 lines; exact read-back verified. This is a planned-slot/heading index, not 300 completed pages or source-verified studies. CSV blob `6b9133f236f8afdb44ada38375db70039d48ea28`; create commit `efa02fd068daabd63913856fa8068ef8fceb7135`.
+- **Library provenance:** exact-title search did not return the named AntiDrift workbook, 175-term workbook, 176-page logic PDF or 34-page Makom PDF. Related Library items include a 5-tab link-index workbook, a 44-page Moreh Nevuchim working extract and a 61-page conversation-export PDF. Original bytes/primary passage locators and SHA-256 remain BLOCKED; no global absence claim.
+- **Roles:** Portal report-level role says aggregator, differing from user's proposed entry/coordinator role; Cognitive=entry/thesis, Makom=Place case, Architecture=layer maps, Deep omitted. These remain report claims, not live-site verification. Architecture maps are proposals, not operational proof.
+- **Cross-track:** 2026-12-23 epistemic and depth-sites expected handoff paths returned 404; both UNKNOWN, not NOT STARTED. Makom prototype local maxDepth=3 remains a coordination question for depth-sites; no change made.
+- **GitHub:** branch-scoped HEAD before this handoff was `703b535a345a8a996cee03cef41baf0b3fdde018`; default branch master. Read `.github/workflows/place-medusa-pages.yml` and `prototype-ci.yml`. Branch-filtered Actions query returned 0 runs; CI for this documentation supplement NOT VERIFIED. No product tests.
+- **Artifacts:** [300-slot index](DAILY/2026-12-23-sources-300-slot-index.csv); [diagram](DAILY/2026-12-23-sources-04.mmd), final blob `f3df3a7ee755186e05223711643f3e2019713f2a`; [handoff](DAILY/2026-12-23-sources-HANDOFF-04.md), blob `de4f78c6ee683349c6a7799eebc8a19c48cbf533`. Handoff and diagram created/read back; board pointer now added below.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [300-slot index](DAILY/2026-12-23-sources-300-slot-index.csv) · [diagram](DAILY/2026-12-23-sources-04.mmd) · [handoff](DAILY/2026-12-23-sources-HANDOFF-04.md)
+
+
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-21 19:54 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five-target Wix identity/page trees; new source-document role evidence recorded; documentation-only.
 - **Board/checkpoint read:** board blob `1c902bbc537ab8a9fc240b4288e08e88a4c99f44`; read today's afternoon Sources handoff 02 and diagram. Checkpoint-12 SHA `5c8e39b11cc723992dd0696069c97a926530035d` is referenced by the prior handoff but the checkpoint path returned 404 in this run.
