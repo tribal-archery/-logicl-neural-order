@@ -1,0 +1,20 @@
+%% Checked 2026-12-23 15:42 Asia/Jerusalem
+%% Sources/Wix route only. Solid edges are direct file/account observations; dotted edges are candidates or unresolved.
+flowchart TD
+  WIX["Connected Wix account: 72 site records; hasNext=false"] --> LOOKUPS["Exact display-name lookups: 3 no-context; 2 resolve to different hostnames"]
+  LOOKUPS -. "not matches for supplied URLs" .-> TARGETS["Five user-supplied Semantic 180 hostnames"]
+  WEB["Public URL opens: all 5 tool-inaccessible"] -. "site state remains UNKNOWN" .-> TARGETS
+  COG["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"] -->|"VERIFIED: contains exact Cognitive hostname string"| COGURL["Cognitive URL reference only"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"] -->|"CANDIDATE: report-level role claims"| ROLES["Cognitive entry; Makom case study; Architecture maps; Portal aggregator; Deep UNKNOWN"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"] --> PLAN["30 modules × 10 = 300 planned slots; not 300 verified pages"]
+  DIR["docs/atlas/ directory on coordination branch"] --> MODULES["30 numbered module files observed"]
+  REG["docs/atlas/02-source-registry.md"] --> FIELDS["Proposed fields: source_id, edition_id, locator, quotation, checksum"]
+  MED["docs/atlas/13-medusa-unit.md"] --> BOUND["Proposal only; visual medusa is not proof of trained neural network"]
+  PLACE["docs/atlas/22-case-makom.md"] --> PLACEBOUND["Place research proposal; validation pending"]
+  REPORT -->|"VERIFIED: report links prototype"| PROTO["Makom prototype branch"]
+  PROTO --> CODE["makom-network.mjs: 10 nodes / 11 edges / 4 logical processors"]
+  CODE --> TEST["4 test cases present; NOT RUN"]
+  CODE --> DEPTH["prototype-local maxDepth default 3"]
+  DEPTH -. "coordination request only" .-> DEPTHTRACK["Depth-sites status UNKNOWN"]
+  EPI["Epistemic handoff 2026-12-23"] -. "exact path 404; UNKNOWN" .-> BOARD["Coordination board"]
+  DEPTHTRACK -. "exact handoff path 404; UNKNOWN" .-> BOARD
