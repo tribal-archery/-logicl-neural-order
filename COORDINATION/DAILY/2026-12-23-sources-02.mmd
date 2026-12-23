@@ -1,0 +1,12 @@
+flowchart TD
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"]
+  PROTO["prototype/makom-semantic-neural-demo/SEMANTIC180_MAKOM_PROTOTYPE"]
+  REPORT -->|"VERIFIED: report links prototype"| PROTO
+  CODE["makom-network.mjs\n10 nodes / 11 edges / 4 logical processors"]
+  TEST["makom-network.test.mjs\n4 test cases present; NOT RUN"]
+  PROTO --> CODE
+  PROTO --> TEST
+  CODE -->|"CANDIDATE: runtime behavior requires execution"| OUT["Makom deterministic spreading-activation graph\nnot a trained neural network"]
+  LIMIT["maxDepth default = 3"]
+  CODE --> LIMIT
+  LIMIT -.->|"coordination request for recursive depth track; no change made"| DEPTH["Depth-sites interface/status UNKNOWN"]
