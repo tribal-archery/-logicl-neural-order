@@ -42,6 +42,17 @@ flowchart TD
   COGPROP --> COGREF["Cognitive hostname cited as public-demo URL in document only"]
   COGREF -. "CANDIDATE: document reference is not Wix identity" .-> UNKNOWN
 
+  LIB["Library exact-title search"]
+  INDEX["All_Project_Links_Master_Index.xlsx: 5 tabs; registry/index workbook"]
+  WORKPDF["מורה נבוכים pdf - חיפוש ב-Google.pdf: 44 pages"]
+  CHATPDF["Conversation-export PDF: 61 pages"]
+  MISS["Exact-title matches for named AntiDrift workbook, 175-term workbook, 176-page PDF and 34-page Makom PDF: not returned"]
+  LIB --> INDEX
+  LIB --> WORKPDF
+  LIB --> CHATPDF
+  LIB --> MISS
+  INDEX --> LIMIT["Workbook notes: term index ≠ primary-text verification; some source files listed but not raw-byte accessible"]
+
   EP["2026-12-23 epistemic handoff path: NOT FOUND"]
   DEPTH["2026-12-23 depth-sites handoff path: NOT FOUND"]
   EP -. "UNKNOWN; 404 is not proof of no work" .-> BOARD
