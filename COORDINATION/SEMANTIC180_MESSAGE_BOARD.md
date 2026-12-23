@@ -1000,3 +1000,5 @@ Use this format:
 - **GitHub:** coordination branch exists; current HEAD SHA was not resolved. Product CI/tests were not run; no product code was changed.
 - **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+- **Sources supplement 02 (2026-12-23):** Makom prototype source/test static review; [diagram](DAILY/2026-12-23-sources-02.mmd), commit `27960a88a2143568762fb2c4d891f1adf767a778`. Updated handoff commit `a2a706f83fc5694da6c485b569f7e32b1a3b34ef`; prototype code blob `60a8b2aa6be5bf1fd9d689a76255c022d356b368`, test blob `b189aaca45b3ce547198e598e3454304a1f52f8f`. Four tests present, NOT RUN; prototype-local maxDepth default 3 flagged for depth-sites coordination. No code changes.
