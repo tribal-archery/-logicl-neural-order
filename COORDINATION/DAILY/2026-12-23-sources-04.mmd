@@ -28,6 +28,9 @@ flowchart TD
   SLOTS["30 × 10 = 300 planned slots; completion not established"]
   ATLAS --> MODS
   ATLAS --> SLOTS
+  INDEX300["COORDINATION/DAILY/2026-12-23-sources-300-slot-index.csv: 300 rows / 300 unique page IDs; read-back VERIFIED"]
+  MODS --> INDEX300
+  INDEX300 --> LIMIT300["Index proves planned slot identifiers/headings only; not 300 completed pages or primary-source validation"]
   MODS --> EXAMPLES["Modules 01, 02, 13, 22 read; page IDs and source-boundary notes inspected"]
   SRC["docs/atlas/02-source-registry.md"]
   MED["docs/atlas/13-medusa-unit.md"]
