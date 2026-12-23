@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Semantic 180 hostnames"]
+    P["Portal URL\nidentity UNKNOWN"]
+    A["Architecture URL\nidentity UNKNOWN"]
+    C["Cognitive URL\nidentity UNKNOWN"]
+    D["Deep URL\nidentity UNKNOWN"]
+    M["Makom URL\nidentity UNKNOWN"]
+  end
+  PROP["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"]
+  PROP -->|"VERIFIED: document names Cognitive URL"| C
+  INV["Connected Wix account inventory\n72 site names and IDs; URL not in list response"]
+  README["Wix account context\nfirst 10 sites include different hostnames"]
+  INV --- README
+  WEB["Public URL opens: tool-inaccessible for all 5\nnot evidence of offline/deleted status"]
+  TARGETS --- WEB
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md\nmaster path returned 404 today"]
+  ATLAS -.->|"UNKNOWN: source path not resolved"| INV
