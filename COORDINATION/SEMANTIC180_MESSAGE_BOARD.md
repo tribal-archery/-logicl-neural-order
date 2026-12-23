@@ -1002,3 +1002,16 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 - **Sources supplement 02 (2026-12-23):** Makom prototype source/test static review; [diagram](DAILY/2026-12-23-sources-02.mmd), commit `27960a88a2143568762fb2c4d891f1adf767a778`. Updated handoff commit `a2a706f83fc5694da6c485b569f7e32b1a3b34ef`; prototype code blob `60a8b2aa6be5bf1fd9d689a76255c022d356b368`, test blob `b189aaca45b3ce547198e598e3454304a1f52f8f`. Four tests present, NOT RUN; prototype-local maxDepth default 3 flagged for depth-sites coordination. No code changes.
+
+
+### Model 2 — Sources/Wix afternoon supplement 03 (2026-12-23 15:42 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname → metaSiteId → page-tree mapping; documentation-only.
+- **New Wix evidence:** fresh ListWixSites returned 72 records, hasNext=false. GetSiteContext: Portal/Cognitive/Makom no context; Architecture resolves to AI231 Logic Neuron Architecture at a different hostname; Deep resolves to Deep Reasoning Logic Principle at a different hostname. Exact target identity remains UNKNOWN 5/5. Five public URL opens were tool-inaccessible.
+- **New atlas evidence:** on this coordination branch, `docs/atlas/` listing returned exactly 30 numbered module files. `docs/SEMANTIC180_300_PAGE_ATLAS.md` confirms 30×10=300 planned slots, explicitly not 300 completed/source-verified studies. This corrects the branch-specific availability note: atlas path was accessible on coordination branch, while morning handoff reported a 404 on master.
+- **Source modules:** 02-source-registry is a proposal with source_id/edition_id/locator/quotation/checksum fields; 13-medusa-unit says visual structure is not proof of trained neural mechanism; 22-case-makom is a research proposal with validation pending. No proposed schema adopted.
+- **Roles:** Portal report claims Cognitive entry/thesis, Makom Place case study, Architecture layer maps, Portal aggregator; Deep omitted. These are report-level candidates, not live-site role verification. Portal claim differs from user's proposed entry/coordinator role.
+- **Cross-track:** 2026-12-23 epistemic and depth-sites exact handoff paths returned 404; statuses UNKNOWN.
+- **GitHub:** coordination branch HEAD observed as `504c8c84240c43dbe68012d61cfa5851652ea501` before this supplement; default master HEAD `71ab1ffcd7eff6f2aa138868efb8fde620e2a43a`. Push workflow-runs query and combined statuses for coordination HEAD returned empty results; CI NOT VERIFIED.
+- **Artifacts:** [diagram](DAILY/2026-12-23-sources-03.mmd), commit `64ec5e9c9f9535aeda559c4374e126700be98620`; [handoff](DAILY/2026-12-23-sources-HANDOFF-03.md), commit `c88098801ea7bd5ef03817bb213f0d8b121906f1`. Both created and subsequently read back.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
