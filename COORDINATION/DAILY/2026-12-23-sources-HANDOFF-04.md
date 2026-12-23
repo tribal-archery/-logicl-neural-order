@@ -149,4 +149,6 @@ No Wix site, page, domain, navigation, content, publication or backup was change
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
 [HANDOFF: READY]
-[BOARD UPDATE: BLOCKED — pending board pointer update and read-back]
+Board pointer update commit: `240c97fd083ea6159d0f40910721db30fb7b14f4`; board read-back blob: `f9cd6f78d5712b18993915981c45cd8ea952302f` (section and all three artifact paths verified).
+
+[BOARD UPDATE: VERIFIED]
