@@ -1,0 +1,50 @@
+%% Checked 2026-12-23 19:17 Asia/Jerusalem
+%% Sources/Wix route only. Only evidence read in this run is represented.
+flowchart TD
+  BOARD["Coordination board read: VERIFIED"]
+  PRIOR["2026-12-23 morning handoff + afternoon supplement 03 read"]
+  CHECK["2026-12-18 Checkpoint 12 read"]
+  BOARD --> PRIOR
+  BOARD --> CHECK
+
+  WIXINV["Wix ListWixSites: 72 names/IDs; hasNext=false; no public URLs in result"]
+  WIXINV --> ACCOUNT["Connected account inventory only; not a complete namespace-wide hostname map"]
+
+  subgraph TARGETS["Five supplied Semantic 180 hostnames"]
+    P["Portal — supplied hostname"]
+    A["Architecture — supplied hostname"]
+    C["Cognitive — supplied hostname"]
+    D["Deep — supplied hostname"]
+    M["Makom — supplied hostname"]
+  end
+  P -. "CANDIDATE: label lookup no context; URL open inaccessible" .-> UNKNOWN["Exact hostname → metaSiteId → page tree: UNKNOWN 5/5"]
+  A -. "CANDIDATE: label resolves to a different hostname; URL open inaccessible" .-> UNKNOWN
+  C -. "CANDIDATE: label lookup no context; URL open inaccessible" .-> UNKNOWN
+  D -. "CANDIDATE: label resolves to a different hostname; URL open inaccessible" .-> UNKNOWN
+  M -. "CANDIDATE: label lookup no context; URL open inaccessible" .-> UNKNOWN
+
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"]
+  MODS["docs/atlas/: 30 numbered module files VERIFIED"]
+  SLOTS["30 × 10 = 300 planned slots; completion not established"]
+  ATLAS --> MODS
+  ATLAS --> SLOTS
+  MODS --> EXAMPLES["Modules 01, 02, 13, 22 read; page IDs and source-boundary notes inspected"]
+  SRC["docs/atlas/02-source-registry.md"]
+  MED["docs/atlas/13-medusa-unit.md"]
+  SRC --> EXAMPLES
+  MED --> EXAMPLES
+
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"]
+  COGPROP["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"]
+  REPORT --> ROLES["Report-level role claims only; Portal discrepancy; Deep omitted"]
+  MAPS --> PROPOSAL["Proposed architecture, not operational proof"]
+  COGPROP --> COGREF["Cognitive hostname cited as public-demo URL in document only"]
+  COGREF -. "CANDIDATE: document reference is not Wix identity" .-> UNKNOWN
+
+  EP["2026-12-23 epistemic handoff path: NOT FOUND"]
+  DEPTH["2026-12-23 depth-sites handoff path: NOT FOUND"]
+  EP -. "UNKNOWN; 404 is not proof of no work" .-> BOARD
+  DEPTH -. "UNKNOWN; 404 is not proof of no work" .-> BOARD
+
+  NOCHANGE["NO-CHANGE: read-only checks and coordination documentation only"]
