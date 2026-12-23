@@ -45,6 +45,18 @@
 - Current Wix documentation describes Headless as a decoupled frontend/backend connected through APIs, with Wix CMS/business data managed separately. This is generic Wix product documentation and does not prove this project's five sites share a backend or integration. See https://support.wix.com/en/article/wix-headless-an-overview and https://dev.wix.com/docs/overview/platform-overview/development-paths.
 - All five supplied URLs failed public retrieval in this run; no content extraction or link/navigation audit was possible.
 
+### Makom prototype — source-level inspection
+- Re-read `docs/SEMANTIC180_PORTAL_REPORT.md` in full (blob `90b30864857be89bcbdf1d41f6b9763ff780ab01`), especially §6–7:
+  - The report describes a `SEMANTIC180_MAKOM_PROTOTYPE` on branch `prototype/makom-semantic-neural-demo`.
+  - Report roles: Cognitive = entry/thesis; Makom = Place case study; Architecture = layers/meduzot/relations/templates/maps; Portal aggregates those three spaces through navigation and links and explicitly is not already one shared database.
+  - Deep is not named in the report's three-site role list; Deep role remains UNKNOWN.
+- Inspected prototype source `SEMANTIC180_MAKOM_PROTOTYPE/makom-network.mjs`, blob `60a8b2aa6be5bf1fd9d689a76255c022d356b368`, and test file `makom-network.test.mjs`, blob `b189aaca45b3ce547198e598e3454304a1f52f8f`.
+- Source declares 10 nodes, 11 typed edges, four **logical software processors**, and source-anchor records. Its header explicitly calls it a small deterministic spreading-activation graph, **not a trained neural network**.
+- `activate()` defaults to `maxDepth = 3`; this is a property of this prototype implementation only. It does not establish the depth-site architecture or authorize changing it. It is a concrete compatibility question for the depth-sites track because the user's target requires recursive depth without a fixed global cap.
+- Four Node test cases are present in the test file, but they were **not executed** in this run. Static source inspection only; no runtime behavior is marked VERIFIED.
+- Source anchors include references to Shulchan Aruch Orach Chaim 396:1, Rambam Hilchot Shabbat 12:8, Shabbat 5a, Rambam Hilchot Shabbat 13:2, and related passages. The code's own notes require checking some exact wording/context against primary editions. These are source locators recorded by code, not independently verified quotations in this run.
+- No code, test, schema, processor or shared interface was changed.
+
 ## 3. Cross-track status
 | Track | Status | Evidence |
 |---|---|---|
@@ -60,17 +72,17 @@
 |---|---|---|---|
 | Read connected Wix site inventory | Wix `ListWixSites`, 72 records | Pagination reports `hasNext=false` | Identity evidence only; no Wix mutation |
 | Read account-level Wix context | Wix `WixREADME` | Four relevant named records' URLs differ from supplied hostnames | No cross-track interface change |
-| Re-read three source documents | Blob SHAs in §2 | Direct GitHub file reads | Role/proposal evidence only |
+| Re-read three source documents and full Portal report role section | Blob SHAs in §2 and prototype section | Direct GitHub file reads | Role/proposal evidence only |\n| Inspect Makom prototype source and test file | `makom-network.mjs` / `makom-network.test.mjs`, blob SHAs in prototype section | Static review; four tests present but NOT RUN | Read-only evidence; flags maxDepth=3 for depth-sites coordination only |
 | Check atlas and cross-track handoff paths | GitHub file reads | 404 recorded as UNKNOWN | No inference about missing work |
 | Attempt five public URL opens | Supplied URLs | All retrievals tool-inaccessible | No claim that sites are offline |
-| Create daily diagram and handoff | `COORDINATION/DAILY/2026-12-23-sources.mmd`; this file | Must read back exact contents | Documentation-only |
+| Create daily diagram and handoff | `2026-12-23-sources.mmd` and this file | Read-back passed | Documentation-only |\n| Add Makom prototype source diagram | `2026-12-23-sources-02.mmd` | Read-back pending | Documentation-only; no depth implementation change |
 
 ## 5. Tomorrow
 1. **P0 — Wix identity:** obtain exact hostname → metaSiteId → page-tree export for all five targets, or explicit account/owner access evidence. Acceptance: literal hostname match and readable page tree for each target; no name-based inference. Owner: site owner + Model 2.
 2. **P1 — 300-slot census:** recover the authoritative atlas path/version and enumerate 300 unique planned slots with artifact locator and status (SUBSTANTIVE / SCAFFOLD / MISSING / SOURCE-VERIFIED). Acceptance: 300 unique rows; planned vs completed clearly separated. Owner: Model 2.
 3. **P1 — Primary-source provenance:** supply workbook/PDF bytes; record SHA-256, edition/creator/date, page/section and exact primary passage locator. Owner: source owner + Model 2.
 4. **P1 — Role reconciliation:** compare the five report-level role claims with actual site page trees; keep all unproven roles CANDIDATE/UNKNOWN. Owner: Model 2 + site owner.
-5. **P1 — Cross-track evidence:** publish current epistemic and depth-sites handoffs with branch, commit, artifact and test evidence. Owners: respective tracks.
+5. **P1 — Cross-track evidence:** publish current epistemic and depth-sites handoffs with branch, commit, artifact and test evidence. Owners: respective tracks.\n6. **P1 — Makom depth compatibility:** depth-sites owner to state whether prototype-local `maxDepth=3` is retained as a bounded demo or replaced/isolated from the requested recursive-depth contract; no unilateral change requested. Owner: depth-sites track.
 
 ## 6. 48-hour window
 **Why:** exact site identity/page trees and source-binary provenance require account-scope or owner-side evidence that is not exposed by the current inventory response.  
