@@ -986,3 +986,17 @@ Use this format:
 - [Handoff](DAILY/2026-12-22-sources-HANDOFF-03.md) — blob `159253f75d5eea2ed565d3daf9a753f88982eaf0`.
 - Status: PARTIAL / BLOCKED on exact Wix identity/page trees and 300-slot source census. No Wix or shared architecture changes.
 - Artifacts and board entry verified by exact read-back.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-23 08:19 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target hostname → Wix siteId → page-tree mapping; documentation-only.
+- **Board/prior work:** read this board and `COORDINATION/DAILY/2026-12-22-sources-HANDOFF.md` (blob `6c584b599b18b0aa1a9336746969de0588a00d08`). The prior P0 site-identity task remains BLOCKED; 300-slot census and primary-source provenance remain IN PROGRESS/BLOCKED; roles remain unverified against live page trees.
+- **Checkpoint:** expected `2026-12-22-sources-CHECKPOINT.md` returned 404; checkpoint read BLOCKED.
+- **Wix:** `ListWixSites` returned 72 site names/IDs (hasNext=false), not public URLs. `WixREADME` confirms four named candidate sites have URLs different from the five supplied targets. This is bounded evidence for those four records, not proof of absence of the five targets from all Wix accounts/namespaces. Exact target hostname→siteId→page-tree remains UNKNOWN 5/5; no page trees read.
+- **Public URLs:** all five user-supplied hostname opens were tool-inaccessible. This is not evidence of offline/unpublished/deleted status. The exact Cognitive hostname is explicitly referenced in `docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md` (blob `d831156c4033f304e101e1dd95099a54baf5fddb`), verified as document content only.
+- **Sources:** re-read Portal report (blob `90b30864857be89bcbdf1d41f6b9763ff780ab01`), Architecture maps (blob `0c15bc3603c8969fb7545c5d82830f37b1a68fd9`), Cognitive proposal (blob above). The 300-page atlas path on master returned 404 today; prior 30×10=300 remains a previously reported planned-slot count, not a current census or completion claim.
+- **Cross-track:** 2026-12-23 epistemic and depth-sites handoff paths returned 404; both statuses UNKNOWN, not NOT STARTED.
+- **Artifacts:** [diagram](DAILY/2026-12-23-sources.mmd) — commit `a17b8d5adc7e45a43c251b1c88e182edaa82e937`; [handoff](DAILY/2026-12-23-sources-HANDOFF.md) — commit `ca1e356249c3e73dd68019de8ca9489179d26fcd`. Both read back and passed title/content-presence checks.
+- **GitHub:** coordination branch exists; current HEAD SHA was not resolved. Product CI/tests were not run; no product code was changed.
+- **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
