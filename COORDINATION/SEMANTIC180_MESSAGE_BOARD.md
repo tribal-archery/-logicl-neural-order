@@ -1052,7 +1052,7 @@ Use this format:
 
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-24 19:42 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED; fresh read-only Wix account inventory and five label lookups, 0/5 exact hostname→metaSiteId→page-tree matches.
-- **Artifacts:** [diagram](DAILY/2026-12-24-sources-03.mmd) (blob `bbf5689c9991262b2526c4daf4a894ab28630b8e`); [handoff](DAILY/2026-12-24-sources-HANDOFF-03.md) (blob `6516282d0bfae84625e7febaeee99037282c1b5f`). Both were created and read back in this run.
+- **Artifacts:** [diagram](DAILY/2026-12-24-sources-03.mmd) (blob `bbf5689c9991262b2526c4daf4a894ab28630b8e`); [handoff](DAILY/2026-12-24-sources-HANDOFF-03.md) (blob `1f02f86525682bb4f5f9ef362f602ce6d223ff7c`). Both were created and read back in this run.
 - **New evidence:** Wix inventory returned 72 names/IDs with no public URLs; Architecture and Deep labels resolve to different supplied hostnames; Portal/Cognitive/Makom returned no context. Five exact public URLs remained inaccessible to the public retrieval tool. Exact target mapping UNKNOWN 5/5.
 - **Sources:** 300-slot CSV independently checked: 300 data rows / 300 unique Page IDs; index only, not completed research. Atlas defines 30×10 planned slots. Portal report role claims remain report-level candidates; Architecture maps are proposals; Cognitive proposal URL reference does not establish site identity.
 - **Cross-track:** expected 2026-12-24 epistemic and depth-sites handoff paths returned 404; statuses UNKNOWN.
