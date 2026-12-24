@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — checked 2026-12-24 15:03"]
+    P["Portal — exact target identity UNKNOWN"]
+    A["Architecture — exact target identity UNKNOWN"]
+    C["Cognitive — exact target identity UNKNOWN"]
+    D["Deep — exact target identity UNKNOWN"]
+    M["Makom — exact target identity UNKNOWN"]
+  end
+  WIX["GetSiteContext by display label"]
+  P -. "no context found" .-> WIX
+  C -. "no context found" .-> WIX
+  M -. "no context found" .-> WIX
+  A -. "label resolves to different hostname" .-> WIX
+  D -. "label resolves to different hostname" .-> WIX
+  WEB["Public retrieval: all five literal URLs inaccessible to this retrieval tool"]
+  TARGETS --- WEB
+  NOTE["NO-CHANGE: no hostname→metaSiteId→page-tree relation verified; no page content or cross-site link verified"]
