@@ -159,5 +159,5 @@ No Wix page/site/domain/navigation/content/publication or backup was changed. No
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]  
-[BOARD UPDATE: BLOCKED — pending artifact creation/read-back and board pointer verification]
+[HANDOFF: READY]  
+[BOARD UPDATE: VERIFIED — board pointer read back after update]
