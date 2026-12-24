@@ -1,0 +1,22 @@
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — checked 2026-12-24"]
+    P["Portal hostname — identity UNKNOWN"]
+    A["Architecture hostname — identity UNKNOWN"]
+    C["Cognitive hostname — identity UNKNOWN"]
+    D["Deep hostname — identity UNKNOWN"]
+    M["Makom hostname — identity UNKNOWN"]
+  end
+  INV["Wix ListWixSites: 72 names/IDs; hasNext=false; no URLs in response"]
+  INV -. "does not resolve target hostnames" .-> TARGETS
+  PROP["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"]
+  PROP -->| "VERIFIED: document names supplied Cognitive URL" | C
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md"]
+  REPORT -->| "VERIFIED: report-level role claims only" | ROLES["Cognitive entry; Makom Place case; Architecture layer maps; Portal aggregates; Deep omitted"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"]
+  ATLAS -->| "VERIFIED: 30 modules × 10 planned slots" | SLOTS["300 planned units; not 300 completed studies"]
+  CSV["2026-12-23-sources-300-slot-index.csv"]
+  CSV -->| "VERIFIED: 300 unique Page IDs / 300 data rows" | SLOTS
+  WEB["Five public URL opens — inaccessible to retrieval tool"]
+  TARGETS --- WEB
+  EPI["2026-12-24 epistemic handoff: UNKNOWN (404)"]
+  DEPTH["2026-12-24 depth-sites handoff: UNKNOWN (404)"]
