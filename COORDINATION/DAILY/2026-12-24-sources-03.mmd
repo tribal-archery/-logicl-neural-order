@@ -1,0 +1,27 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — checked 2026-12-24 19:42 Asia/Jerusalem"]
+    P["Portal — identity/page tree UNKNOWN"]
+    A["Architecture — identity/page tree UNKNOWN"]
+    C["Cognitive — identity/page tree UNKNOWN"]
+    D["Deep — identity/page tree UNKNOWN"]
+    M["Makom — identity/page tree UNKNOWN"]
+  end
+  CTX["Wix GetSiteContext by display label"]
+  P -. "no context found" .-> CTX
+  C -. "no context found" .-> CTX
+  M -. "no context found" .-> CTX
+  A -. "candidate non-match: returned URL differs" .-> CTX
+  D -. "candidate non-match: returned URL differs" .-> CTX
+  INV["Wix account inventory — 72 names/IDs; no URLs in returned fields"]
+  SRC["docs/SEMANTIC180_PORTAL_REPORT.md"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md"]
+  COG["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md"]
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md"]
+  CSV["300-slot CSV — 300 rows, 300 unique Page IDs"]
+  ROLE["Report-level role claims only — CANDIDATE; Deep omitted"]
+  SRC -. "contains role descriptions" .-> ROLE
+  MAPS -. "explicitly proposal / hypothesis" .-> ROLE
+  COG -. "lists Cognitive URL as demo reference only" .-> C
+  ATLAS -->|"VERIFIED: 30 modules × 10 planned slots"| CSV
+  TARGETS ---|"no page tree / live links verified"| UNKNOWN["Cross-site relations UNKNOWN"]
+  INV ---|"no exact hostname match established"| UNKNOWN
