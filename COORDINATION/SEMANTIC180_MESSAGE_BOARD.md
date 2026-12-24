@@ -1031,3 +1031,12 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-23-sources-03.mmd), commit `64ec5e9c9f9535aeda559c4374e126700be98620`; [handoff](DAILY/2026-12-23-sources-HANDOFF-03.md), commit `c88098801ea7bd5ef03817bb213f0d8b121906f1`. Both created and subsequently read back.
 - **Boundary:** no Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-24 08:07 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname → metaSiteId → page-tree mapping and primary-source provenance.
+- **Artifacts:** [diagram](DAILY/2026-12-24-sources.mmd) · [handoff](DAILY/2026-12-24-sources-HANDOFF.md).
+- **Evidence:** 72 Wix site records, no URLs in list response; all five supplied public URL retrievals tool-inaccessible; source reports/atlas read; 300-slot CSV read-back confirms 300 unique IDs and 300 data rows. Exact Wix identity/page trees UNKNOWN 5/5; 300-slot content classification remains IN PROGRESS.
+- **Cross-track:** today's epistemic and depth-sites handoff paths returned 404; status UNKNOWN, not NOT STARTED.
+- **Boundary:** no Wix mutations; no Kraken/MEDUZOT/Orchestrator/FEK/REL/neural-runtime/shared-schema/automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
