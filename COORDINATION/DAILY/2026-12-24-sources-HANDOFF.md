@@ -74,7 +74,7 @@ This is a retrieval limitation, not proof that any site is offline, unpublished,
 | Re-read source reports and atlas | Four source files and blob SHAs above | Direct GitHub file reads | Evidence about proposal/report content only |
 | Re-verify 300-slot index | `2026-12-23-sources-300-slot-index.csv` | 300 data rows and 300 unique IDs | Source inventory only; no schema adoption |
 | Read GitHub workflows | Two workflow files and blob SHAs above | Workflow definitions read; no run verified | No workflow changes |
-| Create today's diagram and handoff | `2026-12-24-sources.mmd`; this file | GitHub read-back required after creation | Documentation-only |
+| Create today's diagram and handoff | `2026-12-24-sources.mmd`; this file | GitHub read-back passed | Documentation-only |
 
 ## 5. Tomorrow
 1. **P0 — exact Wix identity/page trees.** Required result: owner-side export mapping each literal hostname to metaSiteId and page tree. Dependency: site-owner/account access. Acceptance: 5/5 literal hostname matches plus readable tree, or explicit per-target access failure. Priority: P0. Owner: site owner + Model 2.
