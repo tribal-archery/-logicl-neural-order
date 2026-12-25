@@ -1,0 +1,28 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — checked 2026-12-25 15:40 Asia/Jerusalem"]
+    P["Portal — supplied hostname identity UNKNOWN"]
+    A["Architecture — supplied hostname identity UNKNOWN"]
+    C["Cognitive — supplied hostname identity UNKNOWN"]
+    D["Deep — supplied hostname identity UNKNOWN"]
+    M["Makom — supplied hostname identity UNKNOWN"]
+  end
+  INV["Wix ListWixSites — complete pagination: 72 sites"]
+  INV --> CANDS["Name-filtered candidates only: Semantic 180 NLP; Logic 180 — Semantic; Deep Reasoning Logic Principle; AI231 Logic Neuron Architecture"]
+  CANDS -. "CANDIDATE/non-match: returned hostname differs from supplied targets" .-> TARGETS
+  CTX["Wix GetSiteContext: 5 labels + 4 candidate IDs"]
+  P -. "no context found" .-> CTX
+  C -. "no context found" .-> CTX
+  M -. "no context found" .-> CTX
+  A -. "resolves to AI231 Logic Neuron Architecture; URL mismatch" .-> CTX
+  D -. "resolves to Deep Reasoning Logic Principle; URL mismatch" .-> CTX
+  WEB["Public web open: all five supplied URLs inaccessible to retrieval tool"]
+  TARGETS --- WEB
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level role claims"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps, not runtime proof"]
+  ATLAS -->|VERIFIED document structure| CSV["300-slot index: prior verified 300 rows / unique IDs"]
+  REPORT -. "CANDIDATE role descriptions; Portal conflict and Deep omitted" .-> TARGETS
+  MAPS -. "proposal only" .-> TARGETS
+  EPI["2026-12-25 epistemic handoff — 404; underlying work UNKNOWN"]
+  DEPTH["2026-12-25 depth-sites handoff — 404; underlying work UNKNOWN"]
+  NOTE["NO-CHANGE to target identity/page-tree mapping; no live page tree or cross-site link verified"]
