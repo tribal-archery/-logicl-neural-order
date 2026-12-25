@@ -1081,3 +1081,16 @@ Use this format:
 - **GitHub:** coordination branch HEAD before this run `0bba5794f8650a36898ff553f50849e34583c3ed`; default branch master. Workflow definitions read; no CI result for today's documentation verified.
 - **Boundary:** documentation-only. No Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-25 19:08 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target hostname→metaSiteId→page-tree mapping; documentation-only.
+- **Artifacts:** [diagram](DAILY/2026-12-25-sources-03.mmd) (commit `eca50814542cb098d0bb6c59766ac20e74ba4b2c`); [handoff](DAILY/2026-12-25-sources-HANDOFF-03.md) (commit `526956760c142852ee2dcbe5a961fdb562f247b4`).
+- **Wix:** repeated complete 72-site inventory and 9 GetSiteContext checks. Portal/Cognitive/Makom labels have no context; Architecture and Deep resolve to different URLs. All five supplied URLs remain inaccessible to public retrieval. Exact hostname→siteId→page-tree UNKNOWN 5/5; no target page tree read or Wix mutation.
+- **Sources:** re-read 300-page atlas, Portal report and architecture maps. Atlas is 30×10 planned slots, not 300 completed/source-verified studies; report roles and architecture maps remain document-level CANDIDATE, not live-site proof.
+- **Cross-track/checkpoint:** expected 2026-12-25 epistemic and depth-sites handoff paths and Sources checkpoint path returned 404; underlying track work/checkpoint status UNKNOWN.
+- **GitHub:** coordination branch ref before this supplement `bb0ac04c92b8a1179cfadd885186ae338b7e22d9`. Workflow definitions read; branch-filtered Actions query returned 0 runs; CI for this documentation supplement NOT VERIFIED.
+- **Boundary:** documentation-only. No Wix changes/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2026-12-25-sources-03.mmd) · [handoff](DAILY/2026-12-25-sources-HANDOFF-03.md)
