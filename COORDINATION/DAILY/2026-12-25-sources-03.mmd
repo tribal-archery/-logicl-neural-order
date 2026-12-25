@@ -1,0 +1,28 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — checked 2026-12-25 19:08 Asia/Jerusalem"]
+    P["Portal — target identity UNKNOWN"]
+    A["Architecture — target identity UNKNOWN"]
+    C["Cognitive — target identity UNKNOWN"]
+    D["Deep — target identity UNKNOWN"]
+    M["Makom — target identity UNKNOWN"]
+  end
+  INV["Wix ListWixSites — 72 records / 4 pages"]
+  CTX["GetSiteContext — 5 labels + 4 known candidate IDs"]
+  INV --> CTX
+  CTX -. "Portal / Cognitive / Makom: no context" .-> TARGETS
+  CTX -. "Architecture label resolves to AI231 Logic Neuron Architecture; URL mismatch" .-> A
+  CTX -. "Deep label resolves to Deep Reasoning Logic Principle; URL mismatch" .-> D
+  CAND["Other candidate records: Semantic 180 NLP; Logic 180 — Semantic"]
+  CAND -. "candidate URLs differ from supplied target hostnames" .-> TARGETS
+  WEB["Public retrieval: all five supplied URLs inaccessible to this tool"]
+  TARGETS --- WEB
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30 × 10 planned slots"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level claims"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+  ATLAS -->|VERIFIED document structure only| SOURCE["Source/architecture documentation"]
+  REPORT -. "CANDIDATE role descriptions; not live-site proof" .-> TARGETS
+  MAPS -. "CANDIDATE proposed relationships; not runtime proof" .-> TARGETS
+  EPI["2026-12-25 epistemic handoff path: 404; work status UNKNOWN"]
+  DEPTH["2026-12-25 depth-sites handoff path: 404; work status UNKNOWN"]
+  CHECK["2026-12-25 sources checkpoint path: 404; checkpoint UNKNOWN"]
+  NOTE["NO-CHANGE: no exact hostname→metaSiteId→page-tree mapping; no site page trees or cross-site links verified"]
