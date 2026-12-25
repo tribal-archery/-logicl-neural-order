@@ -1,0 +1,34 @@
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — checked 2026-12-25 08:15 Asia/Jerusalem"]
+    P["Portal hostname — exact site identity/page tree UNKNOWN"]
+    A["Architecture hostname — exact site identity/page tree UNKNOWN"]
+    C["Cognitive hostname — exact site identity/page tree UNKNOWN"]
+    D["Deep hostname — exact site identity/page tree UNKNOWN"]
+    M["Makom hostname — exact site identity/page tree UNKNOWN"]
+  end
+  CTX["Wix GetSiteContext by display label — read-only"]
+  P -. "no context found" .-> CTX
+  C -. "no context found" .-> CTX
+  M -. "no context found" .-> CTX
+  A -. "CANDIDATE non-match: resolved URL differs from supplied URL" .-> CTX
+  D -. "CANDIDATE non-match: resolved URL differs from supplied URL" .-> CTX
+  WEB["Public URL retrieval — all five targets inaccessible to this retrieval tool"]
+  TARGETS --- WEB
+
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — blob 9d03ba22..."]
+  CSV["2026-12-23-sources-300-slot-index.csv — blob 6b9133f..."]
+  ATLAS -->|"VERIFIED: 30 modules × 10 planned slots"| CSV
+  COUNT["VERIFIED index structure: 300 rows, 300 unique Page IDs; no substantive page audit"]
+  CSV --> COUNT
+
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level descriptions"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposals/hypotheses"]
+  COGDOC["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md — Cognitive URL reference"]
+  ROLES["CANDIDATE only: report describes Cognitive entry, Makom Place case, Architecture maps, Portal aggregator; Deep omitted"]
+  REPORT -.-> ROLES
+  MAPS -. "explicitly proposed, not operational proof" .-> ROLES
+  COGDOC -. "VERIFIED URL mention only; not site identity" .-> C
+
+  EPI["2026-12-25 epistemic handoff — unavailable (404); work status UNKNOWN"]
+  DEPTH["2026-12-25 depth-sites handoff — unavailable (404); work status UNKNOWN"]
+  NOTE["NO-CHANGE: no new hostname→siteId→page-tree mapping or live cross-site relation verified"]
