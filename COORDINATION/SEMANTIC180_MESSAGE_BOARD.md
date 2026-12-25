@@ -1,3 +1,14 @@
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-25 15:40 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five supplied Wix hostname→metaSiteId→page-tree mapping; read-only account inventory and source checks completed.
+- **Artifacts:** [diagram](DAILY/2026-12-25-sources-02.mmd) (blob `64d1a4c69dbe690c0b4865fc8175bc32f7b322a4`); [handoff](DAILY/2026-12-25-sources-HANDOFF-02.md) (blob `1467c36194b1c45a2d1913119fbcbb1f5ceb4db8`).
+- **Wix:** paginated ListWixSites completed: 72 sites. Four name-filtered candidates were identified, but all candidate hostnames differ from the five supplied targets. Nine GetSiteContext calls (five labels + four candidate IDs): Portal/Cognitive/Makom no context; Architecture/Deep resolve to different hostnames; 0/5 exact target mappings. No target page tree read.
+- **Public lookup:** fresh search returned no results; direct opens of all five exact target URLs were inaccessible to the retrieval tool. No outage inference.
+- **Sources:** re-read Portal report, architecture maps and 300-page atlas. Roles remain report-level CANDIDATE, maps are proposals, and 300 means 30×10 planned slots. Prior CSV index verification remains index-only; no 300-page content audit performed this run.
+- **Cross-track:** 2026-12-25 epistemic and depth-sites handoff paths returned 404; underlying track status UNKNOWN.
+- **GitHub:** coordination branch exists; exact current HEAD not independently resolved. Both workflow definitions read; no CI run for this documentation supplement verified.
+- **Boundary:** documentation-only. No Wix mutations/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, automation or product-code changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-24 15:03 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact supplied Wix hostname→metaSiteId→page-tree mapping; read-only identity and URL checks repeated.
 - **Artifacts:** [diagram](DAILY/2026-12-24-sources-02.mmd) (blob `2804d745b057f726ecaf9af4ed2a3a6421eb4a4f`); [handoff](DAILY/2026-12-24-sources-HANDOFF-02.md) (blob `887fffe9f964459a889d22741583301a65be75c3`).
