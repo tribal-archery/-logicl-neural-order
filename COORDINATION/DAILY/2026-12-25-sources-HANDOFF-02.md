@@ -75,7 +75,7 @@ A 404 on a handoff path does not establish that the corresponding track did no w
 ## 4. Today's afternoon artifacts
 
 - Diagram: `COORDINATION/DAILY/2026-12-25-sources-02.mmd`; create commit `543f1cb4e7fe2480ca807ecf3f98ffc0aa53a080`.
-- Handoff: this file; create commit `31b2b0864bcc7f337085866397682c07d91a2ed5`; read-back blob `1467c36194b1c45a2d1913119fbcbb1f5ceb4db8`.
+- Handoff: this file; finalization commit `439fc462beb8eff61c2a880d0cc984342d227c4e`; final blob `bd04aa788f966c9730d972f88f67bafdc6dee35a`.
 - No Wix page/site/content, product source, shared schema or runtime component changed.
 
 ## 5. Change table
