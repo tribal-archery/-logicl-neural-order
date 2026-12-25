@@ -1059,3 +1059,14 @@ Use this format:
 - **GitHub:** branch HEAD before this supplement `98c72e6c6dc2ad13e07a2d40bdfd723ded20ad26`; branch-filtered Actions query returned 0 runs. CI for this documentation supplement NOT VERIFIED.
 - **Boundary:** documentation-only. No Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-25 08:15 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target hostname→metaSiteId→page-tree mapping and primary-source/content audit.
+- **Artifacts:** [diagram](DAILY/2026-12-25-sources.mmd) (commit `f8c67c1f9819bb6e0066ddd5160a1274f6887d44`); [handoff](DAILY/2026-12-25-sources-HANDOFF.md) (commit `c559b819522c1e33f88f93b79a24f66a1dee373e`). Both were read back from the coordination branch.
+- **Fresh Wix checks:** five GetSiteContext label lookups: Portal/Cognitive/Makom no context; Architecture and Deep resolved to different hostnames. Five exact public URL opens remained inaccessible. Exact target identity/page trees UNKNOWN 5/5; no page tree read or Wix mutation.
+- **Source checks:** re-read Portal report, architecture maps, Cognitive proposal and 300-page atlas. Revalidated the existing CSV index: 300 data rows, 300 unique Page IDs, 0 duplicates. This remains an index of planned slots, not 300 completed/source-verified pages.
+- **Cross-track:** 2026-12-25 epistemic and depth-sites handoff paths returned 404; their work status remains UNKNOWN. Latest Sources checkpoint path returned 404.
+- **GitHub:** coordination branch HEAD before this run `0bba5794f8650a36898ff553f50849e34583c3ed`; default branch master. Workflow definitions read; no CI result for today's documentation verified.
+- **Boundary:** documentation-only. No Wix edits/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
