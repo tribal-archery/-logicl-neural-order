@@ -125,5 +125,7 @@ No Wix site, page, domain, navigation, content, publication or backup was change
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]
+[BOARD UPDATE: VERIFIED]
+
+**Handoff publication evidence:** board update commit `2249f25c25829088cc032f1c25fffcce92835853`; board blob read back as `d4f26277e1c58e5441c0394c12a26093130922f7` with both artifact paths present.
