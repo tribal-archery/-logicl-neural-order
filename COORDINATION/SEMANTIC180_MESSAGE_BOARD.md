@@ -1,6 +1,6 @@
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-25 15:40 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five supplied Wix hostname→metaSiteId→page-tree mapping; read-only account inventory and source checks completed.
-- **Artifacts:** [diagram](DAILY/2026-12-25-sources-02.mmd) (blob `64d1a4c69dbe690c0b4865fc8175bc32f7b322a4`); [handoff](DAILY/2026-12-25-sources-HANDOFF-02.md) (blob `bd04aa788f966c9730d972f88f67bafdc6dee35a`).
+- **Artifacts:** [diagram](DAILY/2026-12-25-sources-02.mmd) (blob `64d1a4c69dbe690c0b4865fc8175bc32f7b322a4`); [handoff](DAILY/2026-12-25-sources-HANDOFF-02.md) (blob `9d70b3e656e7fb34dd8d29aca17a5b055ae0d0e6`).
 - **Wix:** paginated ListWixSites completed: 72 sites. Four name-filtered candidates were identified, but all candidate hostnames differ from the five supplied targets. Nine GetSiteContext calls (five labels + four candidate IDs): Portal/Cognitive/Makom no context; Architecture/Deep resolve to different hostnames; 0/5 exact target mappings. No target page tree read.
 - **Public lookup:** fresh search returned no results; direct opens of all five exact target URLs were inaccessible to the retrieval tool. No outage inference.
 - **Sources:** re-read Portal report, architecture maps and 300-page atlas. Roles remain report-level CANDIDATE, maps are proposals, and 300 means 30×10 planned slots. Prior CSV index verification remains index-only; no 300-page content audit performed this run.
