@@ -1,0 +1,42 @@
+flowchart TD
+  subgraph WIX["Wix account evidence — checked 2026-12-26 08:19 Asia/Jerusalem"]
+    INV["ListWixSites — 72 account sites / 4 pages"]
+    P["Portal target hostname — identity UNKNOWN"]
+    A["Architecture target hostname — identity UNKNOWN"]
+    C["Cognitive target hostname — identity UNKNOWN"]
+    D["Deep target hostname — identity UNKNOWN"]
+    M["Makom target hostname — identity UNKNOWN"]
+    CTX["GetSiteContext on all 5 exact supplied hostnames — no context found"]
+    WEB["Public open of all 5 supplied URLs — retrieval tool inaccessible"]
+    INV -. "No exact hostname mapping established" .-> P
+    INV -. "No exact hostname mapping established" .-> A
+    INV -. "No exact hostname mapping established" .-> C
+    INV -. "No exact hostname mapping established" .-> D
+    INV -. "No exact hostname mapping established" .-> M
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  subgraph DOCS["Repository source documents — read on coordination branch"]
+    ATLAS["SEMANTIC180_300_PAGE_ATLAS — 30 modules × 10 planned slots"]
+    REPORT["SEMANTIC180_PORTAL_REPORT — report-level role statements"]
+    MAPS["SEMANTIC180_ARCHITECTURE_MAPS — proposed architecture, not runtime proof"]
+    COG["SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL — supplied Cognitive URL referenced"]
+    INDEX["300-slot CSV — prior index evidence; no body audit this run"]
+    ATLAS --> INDEX
+    REPORT -. "CANDIDATE role claims" .-> P
+    REPORT -. "CANDIDATE role claims" .-> C
+    REPORT -. "CANDIDATE role claims" .-> A
+    MAPS -. "proposal only; no verified live links" .-> WIX
+    COG -. "document URL reference only" .-> C
+  end
+  EPI["2026-12-25 epistemic handoff path — 404; work status UNKNOWN"]
+  DEPTH["2026-12-25 depth-sites handoff path — 404; work status UNKNOWN"]
+  NOTE["NO-CHANGE: exact target identity, page trees, cross-site links and live roles remain unverified"]
