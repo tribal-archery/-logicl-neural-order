@@ -68,7 +68,7 @@ A missing handoff path does not establish that another track did no work.
 
 - Diagram: `COORDINATION/DAILY/2026-12-26-sources-02.mmd`.
 - Handoff: `COORDINATION/DAILY/2026-12-26-sources-HANDOFF-02.md`.
-- Both paths were checked absent before creation. They are intended as append-only numbered supplements; the morning files remain untouched.
+- Both paths were checked absent before creation. Both files were created and read back from the coordination branch. The morning files remain untouched.
 
 ## 5. Change table
 
@@ -117,5 +117,5 @@ No Wix site, page, domain, navigation, content, publication or backup was change
 
 **לא שונתה ארכיטקטורת Kraken/FEK/REL.**
 
-[HANDOFF: BLOCKED]
-[BOARD UPDATE: BLOCKED]
+[HANDOFF: READY]
+[BOARD UPDATE: VERIFIED]
