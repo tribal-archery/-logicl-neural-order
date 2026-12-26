@@ -1,0 +1,32 @@
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — checked 2026-12-26 15:16 Asia/Jerusalem"]
+    P["Portal — hostname→metaSiteId UNKNOWN"]
+    A["Architecture — hostname→metaSiteId UNKNOWN"]
+    C["Cognitive — hostname→metaSiteId UNKNOWN"]
+    D["Deep — hostname→metaSiteId UNKNOWN"]
+    M["Makom — hostname→metaSiteId UNKNOWN"]
+  end
+  INV["Wix ListWixSites(nameSearch=Semantic) — 2 name hits"]
+  S1["Semantic 180 NLP — candidate ID 09b78352…"]
+  S2["Logic 180 — Semantic — candidate ID b1873fa9…"]
+  C1["GetSiteContext: headless-xodcleepvjy… — Published; hostname mismatch"]
+  C2["GetSiteContext: headless-uiqmktuzhfx… — Published; hostname mismatch"]
+  INV --> S1
+  INV --> S2
+  S1 --> C1
+  S2 --> C2
+  C1 -. "CANDIDATE only; not one of five supplied hosts" .-> TARGETS
+  C2 -. "CANDIDATE only; not one of five supplied hosts" .-> TARGETS
+  WEB["Public search: no indexed matches for exact targets; direct open inaccessible"]
+  TARGETS --- WEB
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level role statements"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+  CSV["2026-12-23-sources-300-slot-index.csv — existing index; no full row audit this run"]
+  ATLAS --> CSV
+  REPORT -. "CANDIDATE roles; not live-site verification" .-> TARGETS
+  MAPS -. "proposal; runtime topology UNKNOWN" .-> TARGETS
+  EPI["2026-12-26 epistemic handoff path — 404; work UNKNOWN"]
+  DEPTH["2026-12-26 depth-sites handoff path — 404; work UNKNOWN"]
+  CP["Repository Mapping Checkpoint 12 (2026-12-18) — read"]
+  NOTE["NO-CHANGE: no exact target mapping, page trees, cross-site links or live roles verified"]
