@@ -1,0 +1,39 @@
+flowchart TD
+  subgraph WIX["Wix account checks — 2026-12-26 19:53 Asia/Jerusalem"]
+    INV["ListWixSites first page — 21 records; pagination continues"]
+    SEM["ListWixSites(nameSearch=Semantic) — 2 records"]
+    P["Portal supplied hostname — identity UNKNOWN"]
+    A["Architecture supplied hostname — identity UNKNOWN"]
+    C["Cognitive supplied hostname — identity UNKNOWN"]
+    D["Deep supplied hostname — identity UNKNOWN"]
+    M["Makom supplied hostname — identity UNKNOWN"]
+    CTX["GetSiteContext by labels: Portal/Cognitive/Makom no context; Architecture/Deep resolve to other hostnames"]
+    PUB["Public URL opens — all five inaccessible to retrieval tool"]
+    INV --> SEM
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+    P --> PUB
+    A --> PUB
+    C --> PUB
+    D --> PUB
+    M --> PUB
+  end
+  subgraph REPO["Coordination repository — branch HEAD before this handoff: 8a3e9dc"]
+    BOARD["SEMANTIC180_MESSAGE_BOARD.md — read"]
+    MORNING["2026-12-26-sources-HANDOFF.md — prior checkpoint"]
+    AFTERNOON["2026-12-26-sources-HANDOFF-02.md — prior checkpoint"]
+    ATLAS["300-page atlas: 30×10 planned slots, not completed pages"]
+    REPORT["Portal report roles: report-level claims only"]
+    MAPS["Architecture maps: proposal, not runtime proof"]
+    BOARD --> MORNING
+    BOARD --> AFTERNOON
+    ATLAS -. "index/planning evidence" .-> REPORT
+    REPORT -. "CANDIDATE roles; live roles UNKNOWN" .-> P
+    MAPS -. "proposed topology only" .-> A
+  end
+  EPI["2026-12-26 epistemic handoff — 404; track status UNKNOWN"]
+  DEPTH["2026-12-26 depth-sites handoff — 404; track status UNKNOWN"]
+  NOTE["NO-CHANGE: exact hostname→siteId→page-tree mapping remains UNKNOWN 5/5; no live site links verified"]
