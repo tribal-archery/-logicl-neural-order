@@ -1094,3 +1094,16 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [diagram](DAILY/2026-12-25-sources-03.mmd) · [handoff](DAILY/2026-12-25-sources-HANDOFF-03.md)
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-26 08:19 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname→metaSiteId→page-tree mapping; documentation-only.
+- **Artifacts:** [diagram](DAILY/2026-12-26-sources.mmd) (blob `f2c9d26ac295167440cfd2a6ce58a1b936bfaa44`); [handoff](DAILY/2026-12-26-sources-HANDOFF.md) (blob `182fc62ce4d652870552e232631981828e62f595`).
+- **Fresh Wix checks:** ListWixSites returned 72 sites over four pages; exact-hostname GetSiteContext returned no context for all five targets; all five public retrieval attempts were tool-inaccessible. Exact target identity/page trees remain UNKNOWN 5/5.
+- **Sources:** re-read atlas, Portal report, architecture maps and Cognitive proposal. Atlas remains 30×10 planned units, not 300 completed studies; roles remain report-level CANDIDATE; architecture maps are proposals. Existing 300-slot index identified but not row-audited this run.
+- **Cross-track:** expected 2026-12-25 epistemic and depth-sites handoffs returned 404; underlying work status UNKNOWN. Latest accessible checkpoint is repository-mapping Checkpoint 12 (2026-12-18); no newer Sources checkpoint found.
+- **GitHub:** coordination branch start HEAD `b3afdbc2dfed4728360e54b48a796b40a5c05bae`; both workflow files read; branch-filtered Actions query returned 0 runs, so CI for this documentation handoff is NOT VERIFIED.
+- **Boundary:** no Wix mutations/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, automation or product-code changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2026-12-26-sources.mmd) · [handoff](DAILY/2026-12-26-sources-HANDOFF.md)
