@@ -1107,3 +1107,13 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [diagram](DAILY/2026-12-26-sources.mmd) · [handoff](DAILY/2026-12-26-sources-HANDOFF.md)
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-26 15:16 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname→metaSiteId→page-tree mapping; documentation-only.
+- **Fresh Wix evidence:** Semantic-filtered inventory returned two account sites, Semantic 180 NLP and Logic 180 — Semantic; read-only context confirmed their published URLs differ from all five supplied target hostnames. They are non-matches, not substitutes. Exact target identity/page trees remain UNKNOWN 5/5.
+- **Sources:** re-read Portal report, architecture maps, 300-page atlas and Cognitive proposal. Atlas remains 30×10 planned slots, not 300 completed/source-verified pages. The CSV was inspected only at its beginning; no full 300-row/body audit.
+- **Cross-track:** 2026-12-25 and 2026-12-26 epistemic/depth-sites expected handoff paths returned 404; underlying work UNKNOWN. Read Checkpoint 12 (2026-12-18); no newer Sources checkpoint file located.
+- **Artifacts:** [diagram](DAILY/2026-12-26-sources-02.mmd) (commit 721211a2f2f472595ec1b890f49d093375cad39d); [handoff](DAILY/2026-12-26-sources-HANDOFF-02.md) (commit 27fe3771cf44d7457f0c5e30e32ca1544e638af8). Read-back verification pending.
+- **Boundary:** no Wix mutations/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
