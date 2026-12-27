@@ -1,0 +1,37 @@
+flowchart TD
+  subgraph WIX["Wix account lookup — 2026-12-27 08:52 Asia/Jerusalem"]
+    S["Semantic-filtered Wix inventory: 2 records"]
+    N1["Semantic 180 NLP — candidate non-match"]
+    N2["Logic 180 — Semantic — candidate non-match"]
+    P["Portal supplied hostname — UNKNOWN"]
+    A["Architecture supplied hostname — UNKNOWN"]
+    C["Cognitive supplied hostname — UNKNOWN"]
+    D["Deep supplied hostname — UNKNOWN"]
+    M["Makom supplied hostname — UNKNOWN"]
+    CTX["GetSiteContext by exact URL: no context for all 5"]
+    WEB["Direct public retrieval: inaccessible for all 5"]
+    S --> N1
+    S --> N2
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  subgraph REPO["Coordination repository — read-only evidence"]
+    BOARD["SEMANTIC180_MESSAGE_BOARD.md — read"]
+    PRIOR["2026-12-26 Sources handoff 03 + diagram — read"]
+    CP["Repository-mapping Checkpoint 12 — read"]
+    WF1["place-medusa-pages.yml — read"]
+    WF2["prototype-ci.yml — read"]
+    BOARD --> PRIOR
+    BOARD --> CP
+  end
+  EPI["2026-12-27 epistemic handoff — 404; status UNKNOWN"]
+  DEPTH["2026-12-27 depth-sites handoff — 404; status UNKNOWN"]
+  NOTE["NO-CHANGE: exact hostname → metaSiteId → page-tree remains UNKNOWN 5/5; no live-site relation verified"]
