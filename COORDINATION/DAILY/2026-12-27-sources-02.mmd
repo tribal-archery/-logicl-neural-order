@@ -1,0 +1,24 @@
+%% Checked 2026-12-27 15:44 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — exact identity unresolved"]
+    P["Portal hostname — UNKNOWN"]
+    A["Architecture hostname — UNKNOWN"]
+    C["Cognitive hostname — UNKNOWN"]
+    D["Deep hostname — UNKNOWN"]
+    M["Makom hostname — UNKNOWN"]
+    X["GetSiteContext by exact URL: no context for 5/5"]
+    P --> X
+    A --> X
+    C --> X
+    D --> X
+    M --> X
+  end
+  subgraph SOURCES["Repository source documents read in this run"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots; not 300 completed studies"]
+    F["docs/atlas/01-foundation.md — research architecture proposal"]
+    SR["docs/atlas/02-source-registry.md — research architecture proposal"]
+    PM["docs/SEMANTIC180_PORTAL_REPORT.md — report-level role claims only"]
+    AM["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps, not runtime proof"]
+    CP["docs/SEMANTIC180_COGNITIVE_AUTONOMY_PROPOSAL.md — public demo URL reference only"]
+  end
+  REL["NO-CHANGE: no verified live website-to-source, site-to-site, neural or Kraken relation established in this run"]
