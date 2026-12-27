@@ -1147,3 +1147,13 @@ Use this format:
 - Cross-track epistemic and depth-sites handoffs were not retrievable (404); underlying work UNKNOWN.
 - No Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code push/PR/merge; no direct inter-model message.
 - Not changed: לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-27 19:20 Asia/Jerusalem)
+- Status: PARTIAL / BLOCKED on exact five supplied Wix hostname → metaSiteId → page-tree mapping (UNKNOWN 5/5).
+- Fresh Wix name-filtered inventory: Portal/Cognitive/Makom 0 matches; Architecture and Deep labels each resolve to a different published hostname; Semantic filter returns two non-target records. Exact supplied URL context checks returned no context; direct retrieval of all five URLs unavailable.
+- Re-read 300-page atlas, Portal report and architecture maps. Atlas remains 30×10 planned units, not 300 completed/source-verified studies. Roles and maps remain document-level candidates/proposals.
+- Cross-track epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- Artifacts: [diagram](DAILY/2026-12-27-sources-03.mmd); [handoff](DAILY/2026-12-27-sources-HANDOFF-03.md). Both created on coordination branch; read-back verified in this run.
+- No Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code changes or direct inter-model message.
+- לא שונתה ארכיטקטורת Kraken/FEK/REL.
