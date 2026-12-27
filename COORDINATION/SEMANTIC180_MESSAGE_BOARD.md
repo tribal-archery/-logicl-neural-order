@@ -1127,3 +1127,14 @@ Use this format:
 - **Artifacts:** [diagram](DAILY/2026-12-26-sources-02.mmd) (commit 721211a2f2f472595ec1b890f49d093375cad39d); [handoff](DAILY/2026-12-26-sources-HANDOFF-02.md) (commit 27fe3771cf44d7457f0c5e30e32ca1544e638af8). Both files were created and read back; handoff/diagram blob verification completed.
 - **Boundary:** no Wix mutations/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-27 08:52 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED on exact five-target Wix hostname → metaSiteId → page-tree mapping; documentation-only.
+- **Artifacts:** [diagram](DAILY/2026-12-27-sources.mmd) (blob `1fc6821d915b9981adf09e01cd0c01007cc7dd2f`); [handoff](DAILY/2026-12-27-sources-HANDOFF.md) (read-back verified; latest handoff blob SHA recorded in the branch file).
+- **Wix:** exact-URL GetSiteContext attempted for all five supplied targets; 5/5 returned no context. Semantic-filtered ListWixSites returned two named records, neither verified as a target. Direct public retrieval of all five URLs was inaccessible to the retrieval tool. Exact hostname→siteId→page-tree remains UNKNOWN 5/5; no page tree or live content was inspected.
+- **Sources/checkpoint:** read 2026-12-26 Sources evening supplement 03 and diagram, plus repository-mapping Checkpoint 12 (2026-12-18). Prior commitments remain open: 300-slot content audit and primary-source provenance not completed/verified in this run; roles remain unverified against live trees.
+- **Cross-track:** 2026-12-27 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN, not NOT STARTED.
+- **GitHub:** coordination branch existence verified; exact branch HEAD unresolved. Read both workflow definitions on master. No CI result for this documentation handoff verified.
+- **Boundary:** no Wix mutation/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, automation or product-code changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
