@@ -1138,3 +1138,12 @@ Use this format:
 - **GitHub:** coordination branch existence verified; exact branch HEAD unresolved. Read both workflow definitions on master. No CI result for this documentation handoff verified.
 - **Boundary:** no Wix mutation/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, automation or product-code changes. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-27 15:44 Asia/Jerusalem)
+- [Diagram](DAILY/2026-12-27-sources-02.mmd) — created and read back; blob `d5bac7c9b3ba596d74f27c14b894e23bb2878c0a`.
+- [Handoff](DAILY/2026-12-27-sources-HANDOFF-02.md) — created and read back; blob `d992a7b94fc570f0bbfef7dbd8a5e7bd84f345f2`.
+- Status: PARTIAL / BLOCKED on exact five supplied Wix hostname → metaSiteId → page-tree mapping (UNKNOWN 5/5). Source documents/modules were re-read; atlas remains 30×10 planned slots, not 300 completed/source-verified studies.
+- Cross-track epistemic and depth-sites handoffs were not retrievable (404); underlying work UNKNOWN.
+- No Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code push/PR/merge; no direct inter-model message.
+- Not changed: לא שונתה ארכיטקטורת Kraken/FEK/REL.
