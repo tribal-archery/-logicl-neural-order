@@ -1,0 +1,29 @@
+%% Checked 2026-12-27 19:20:58 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five supplied Semantic 180 Wix targets — identity check"]
+    P["Portal supplied host — UNKNOWN"]
+    A["Architecture supplied host — UNKNOWN"]
+    C["Cognitive supplied host — UNKNOWN"]
+    D["Deep supplied host — UNKNOWN"]
+    M["Makom supplied host — UNKNOWN"]
+    X["GetSiteContext by exact supplied URL: no context 5/5"]
+    P --> X
+    A --> X
+    C --> X
+    D --> X
+    M --> X
+  end
+  subgraph ACCOUNT["Connected Wix account — name-filtered read-only results"]
+    A2["AI231 Logic Neuron Architecture — candidate non-match"]
+    D2["Deep Reasoning Logic Principle — candidate non-match"]
+    O["Their published URLs differ from the supplied Architecture and Deep hosts"]
+    A2 -. "CANDIDATE identity only" .-> O
+    D2 -. "CANDIDATE identity only" .-> O
+  end
+  subgraph SOURCES["Repository source documents read this run"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+    PORT["docs/SEMANTIC180_PORTAL_REPORT.md — report claims only"]
+    MAP["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+  end
+  CROSS["Epistemic and depth-sites dated handoffs: NOT FOUND; underlying work UNKNOWN"]
+  RESULT["NO-CHANGE: no supplied target page tree, live role, source-to-site relation, neural relation or Kraken integration verified"]
