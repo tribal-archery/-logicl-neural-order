@@ -1,0 +1,34 @@
+%% Checked 2026-12-28 15:43 Asia/Jerusalem
+flowchart TD
+  subgraph WIX["Five user-supplied Wix targets — exact hostname context check"]
+    P["Portal — UNKNOWN"]
+    A["Architecture — UNKNOWN"]
+    C["Cognitive — UNKNOWN"]
+    D["Deep — UNKNOWN"]
+    M["Makom — UNKNOWN"]
+    CTX["GetSiteContext(siteName = exact hostname): no context, 5/5"]
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+  end
+  INV["Connected Wix inventory: 72 site records; no exact hostname mapping exposed"]
+  AA["AI231 Logic Neuron Architecture — different URL"]
+  DD["Deep Reasoning Logic Principle — different URL"]
+  AA -. "CANDIDATE non-match only" .-> A
+  DD -. "CANDIDATE non-match only" .-> D
+
+  subgraph SOURCES["Repository source audit — verified in this run"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30 modules × 10 planned units"]
+    MODS["docs/atlas/01–30 — all 30 module files present"]
+    SLOTS["Numbered sections 1–300; 10 per module; sequential"]
+    REG["docs/atlas/02-source-registry.md — proposed source_id / edition_id / locator / quotation / checksum fields"]
+    PRIMARY["Primary source passages and edition-level validation — UNKNOWN"]
+    ATLAS -->|"VERIFIED: atlas links modules"| MODS
+    MODS -->|"VERIFIED: section numbering 1–300"| SLOTS
+    MODS -->|"VERIFIED: module 02 contains registry schema proposal"| REG
+    REG -. "CANDIDATE: proposed traceability contract, not populated records" .-> PRIMARY
+  end
+  CROSS["Epistemic / depth-sites 2026-12-28 handoff paths: 404; underlying work UNKNOWN"]
+  RESULT["No live site role, page tree, cross-site relation, neural relation or Kraken integration verified"]
