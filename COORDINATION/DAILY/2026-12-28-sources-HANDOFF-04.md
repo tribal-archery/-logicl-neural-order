@@ -101,5 +101,5 @@ Required because the missing target identity blocks live page inspection, while 
 ## 9. Token estimate
 No authoritative token counter is available. Estimated work: approximately 3,000–4,500 tokens.
 
-[HANDOFF: BLOCKED]
+[HANDOFF: READY]
 [BOARD UPDATE: BLOCKED]
