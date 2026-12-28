@@ -1168,3 +1168,16 @@ Use this format:
 - **GitHub:** coordination branch pre-write HEAD `3383597d2f0fd4fa6f9410d218e364fd8dbcef1a`; workflows read on master; branch-filtered Actions query returned 0 runs, so CI for this handoff NOT VERIFIED.
 - **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-28 15:43 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five Wix hostname→metaSiteId→page-tree mapping UNKNOWN 5/5; all 30 atlas modules and 300 numbered slots structurally checked.
+- **Artifacts:** [diagram](DAILY/2026-12-28-sources-02.mmd); [handoff](DAILY/2026-12-28-sources-HANDOFF-02.md).
+- **Wix:** fresh ListWixSites returned 72 records; exact hostname GetSiteContext lookups returned no context 5/5. Architecture/Deep labels resolve to different URLs; Portal/Cognitive/Makom no context. No page trees inspected.
+- **Sources:** 30/30 `docs/atlas/01–30` module files present; 10 numbered sections each, sequential 1–300. Atlas describes planned units, not completed/source-verified studies. Source registry remains a proposal; primary locators not verified.
+- **Cross-track:** 2026-12-28 epistemic/depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch HEAD before supplement `0a5a7191ec05946c28ca5e9a13e224fb43a0c1b5`; workflow files read; Actions push-event query returned 0 runs; CI NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product-code or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [afternoon diagram](DAILY/2026-12-28-sources-02.mmd) · [afternoon handoff](DAILY/2026-12-28-sources-HANDOFF-02.md)
