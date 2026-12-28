@@ -1,0 +1,30 @@
+%% Checked 2026-12-28 08:38 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact URL context check"]
+    P["Portal URL — UNKNOWN"]
+    A["Architecture URL — UNKNOWN"]
+    C["Cognitive URL — UNKNOWN"]
+    D["Deep URL — UNKNOWN"]
+    M["Makom URL — UNKNOWN"]
+    CTX["GetSiteContext by exact URL: no context returned, 5/5"]
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+  end
+  subgraph ACCOUNT["Connected Wix account — verified named records, not target matches"]
+    AA["AI231 Logic Neuron Architecture"]
+    DD["Deep Reasoning Logic Principle"]
+    AA -. "CANDIDATE non-match: different published URL" .-> A
+    DD -. "CANDIDATE non-match: different published URL" .-> D
+  end
+  subgraph SOURCES["Repository source artifacts read in this run"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30 modules × 10 planned slots"]
+    PORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level claims"]
+    MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+    CSV["2026-12-23-sources-300-slot-index.csv — 300 rows, 300 unique Page IDs"]
+    CSV -. "CANDIDATE: module references recorded in index" .-> ATLAS
+  end
+  CROSS["2026-12-28 epistemic / depth-sites handoff paths: NOT FOUND; work UNKNOWN"]
+  RESULT["NO-CHANGE: no exact target page tree, live role, cross-site relation, neural relation or Kraken integration verified"]
