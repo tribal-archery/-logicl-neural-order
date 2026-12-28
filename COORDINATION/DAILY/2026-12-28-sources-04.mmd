@@ -1,0 +1,33 @@
+%% Checked 2026-12-28 19:36 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact hostname checks"]
+    P["Portal URL — UNKNOWN"]
+    A["Architecture URL — UNKNOWN"]
+    C["Cognitive URL — UNKNOWN"]
+    D["Deep URL — UNKNOWN"]
+    M["Makom URL — UNKNOWN"]
+    CTX["GetSiteContext with exact URL as siteName: no context, 5/5"]
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+  end
+  INV["Connected Wix account inventory — VERIFIED: 72 named site records"]
+  AA["AI231 Logic Neuron Architecture — VERIFIED account record; URL differs"]
+  DD["Deep Reasoning Logic Principle — VERIFIED account record; URL differs"]
+  AA -. "CANDIDATE non-match only" .-> A
+  DD -. "CANDIDATE non-match only" .-> D
+  INV --> AA
+  INV --> DD
+  ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — VERIFIED: 30 × 10 planned slots"]
+  REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — document claims only"]
+  MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps, not operational proof"]
+  REG["docs/atlas/02-source-registry.md — proposed traceability fields"]
+  PRIMARY["Primary editions and exact passage locators — UNKNOWN"]
+  ATLAS --> REG
+  REG -. "CANDIDATE schema proposal" .-> PRIMARY
+  REPORT -. "CANDIDATE role assertions" .-> TARGETS
+  MAPS -. "CANDIDATE architecture proposal" .-> TARGETS
+  CROSS["2026-12-28 epistemic and depth-sites handoff paths — 404; work status UNKNOWN"]
+  RESULT["NO-CHANGE to verified site/source graph: no target page tree, live role, cross-site edge or site integration verified"]
