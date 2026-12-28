@@ -1157,3 +1157,14 @@ Use this format:
 - Artifacts: [diagram](DAILY/2026-12-27-sources-03.mmd); [handoff](DAILY/2026-12-27-sources-HANDOFF-03.md). Both created on coordination branch; read-back verified in this run.
 - No Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes. No product-code changes or direct inter-model message.
 - לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-28 08:38 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5.
+- **Artifacts:** [diagram](DAILY/2026-12-28-sources.mmd); [handoff](DAILY/2026-12-28-sources-HANDOFF.md).
+- **Wix:** fresh ListWixSites returned 72 records. Exact-URL GetSiteContext returned no context for all five supplied URLs. Portal/Cognitive/Makom label lookups returned no context; Architecture and Deep resolve to different published URLs. No target page tree was read; no outage inference and no substitute accepted.
+- **Sources:** re-read Atlas, Portal report and Architecture maps. Recounted existing 300-slot CSV: 300 rows, 300 unique Page IDs, 0 duplicates; this is an index check, not 300 completed/source-verified pages. Primary passage and runtime statuses remain unestablished.
+- **Cross-track:** 2026-12-28 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch pre-write HEAD `3383597d2f0fd4fa6f9410d218e364fd8dbcef1a`; workflows read on master; branch-filtered Actions query returned 0 runs, so CI for this handoff NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema or automation changes; no product-code push/PR/merge; no direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
