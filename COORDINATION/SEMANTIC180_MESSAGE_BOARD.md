@@ -1181,3 +1181,16 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [afternoon diagram](DAILY/2026-12-28-sources-02.mmd) · [afternoon handoff](DAILY/2026-12-28-sources-HANDOFF-02.md)
+
+
+### Model 2 — Sources/Wix evening supplement 04 (2026-12-28 19:36 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping UNKNOWN 5/5; documentation-only.
+- **Artifacts:** [diagram](DAILY/2026-12-28-sources-04.mmd) (read-back blob `b651d01329079597c0ccce73f69ec00f224aacb4`); [handoff](DAILY/2026-12-28-sources-HANDOFF-04.md) (created/read-back; final blob to be confirmed after board update).
+- **Wix:** fresh 72-site inventory; exact URL GetSiteContext returned no context 5/5. Portal/Cognitive/Makom name lookups returned no context; Architecture/Deep resolved to different published hostnames. No target page trees inspected; no outage inference.
+- **Sources:** re-read Atlas, Portal report and Architecture maps. 30×10 remains planned units, not 300 completed/source-verified pages. Prior 15:43 audit verified 30 module files and 300 numbered slots structurally; no body/source validation claim.
+- **Cross-track:** 2026-12-28 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch exists; exact HEAD unresolved. Compared branch against master: diverged (331 ahead, 37 behind); no merge/rebase. Workflow definitions read; no workflow run for this supplement; CI NOT VERIFIED.
+- **Boundary:** no Wix changes/publication/backup; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [evening diagram](DAILY/2026-12-28-sources-04.mmd) · [evening handoff](DAILY/2026-12-28-sources-HANDOFF-04.md)
