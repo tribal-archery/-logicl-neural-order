@@ -1,0 +1,30 @@
+%% Checked 2026-12-29 19:17 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact URL checks"]
+    P["Portal — UNKNOWN"]
+    A["Architecture — UNKNOWN"]
+    C["Cognitive — UNKNOWN"]
+    D["Deep — UNKNOWN"]
+    M["Makom — UNKNOWN"]
+    WEB["Public retrieval: all five exact URLs inaccessible to this tool"]
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  subgraph ACCOUNT["Connected Wix account — 72 records"]
+    S180["Semantic 180 NLP — ID 09b78352 — published at different hostname"]
+    ARCH["AI231 Logic Neuron Architecture — ID 835eac24 — different hostname"]
+    DEEP["Deep Reasoning Logic Principle — ID e0d939ae — different hostname"]
+    S180 -. "CANDIDATE non-match" .-> P
+    ARCH -. "CANDIDATE non-match" .-> A
+    DEEP -. "CANDIDATE non-match" .-> D
+  end
+  subgraph SOURCES["Repository sources read"]
+    ATLAS["300-page Atlas — 30×10 planned slots"]
+    REPORT["Portal report — three-site roles in document; not live-site proof"]
+    MAPS["Architecture maps — proposals, not operational proof"]
+  end
+  CROSS["Epistemic and depth-sites handoff paths: NOT FOUND; underlying work UNKNOWN"]
+  RESULT["NO-CHANGE to sites or shared architecture; target identities/page trees still UNKNOWN 5/5"]
