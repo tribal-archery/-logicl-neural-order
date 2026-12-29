@@ -1,0 +1,30 @@
+%% Checked 2026-12-29 08:47 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact URL lookup"]
+    P["Portal — UNKNOWN"]
+    A["Architecture — UNKNOWN"]
+    C["Cognitive — UNKNOWN"]
+    D["Deep — UNKNOWN"]
+    M["Makom — UNKNOWN"]
+    CTX["GetSiteContext(siteName=exact URL): no context returned, 5/5"]
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+  end
+  subgraph ACCOUNT["Connected Wix account — 72 records; named candidates are not target matches"]
+    S180["Semantic 180 NLP — published account record"]
+    ARCH["AI231 Logic Neuron Architecture — published account record"]
+    DEEP["Deep Reasoning Logic Principle — published account record"]
+    S180 -. "CANDIDATE non-match: different hostname" .-> P
+    ARCH -. "CANDIDATE non-match: different hostname" .-> A
+    DEEP -. "CANDIDATE non-match: different hostname" .-> D
+  end
+  subgraph SOURCES["Repository documents read in this run"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+    PORTAL["docs/SEMANTIC180_PORTAL_REPORT.md — report-level roles and prototype boundaries"]
+    MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps, not operational proof"]
+  end
+  CROSS["2026-12-29 epistemic / depth-sites handoff paths: NOT FOUND; underlying work UNKNOWN"]
+  RESULT["NO-CHANGE: no exact target site identity, page tree, live role, cross-site relation or runtime integration verified"]
