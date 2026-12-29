@@ -1,0 +1,35 @@
+%% Checked 2026-12-29 15:19 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact URL lookup"]
+    P["Portal — UNKNOWN"]
+    A["Architecture — UNKNOWN"]
+    C["Cognitive — UNKNOWN"]
+    D["Deep — UNKNOWN"]
+    M["Makom — UNKNOWN"]
+    LOOKUP["GetSiteContext(siteName=exact URL): no context returned, 5/5"]
+    P --> LOOKUP
+    A --> LOOKUP
+    C --> LOOKUP
+    D --> LOOKUP
+    M --> LOOKUP
+  end
+  subgraph ACCOUNT["Connected Wix account inventory — 72 records"]
+    S["Semantic 180 NLP — published account record; different hostname"]
+    L["Logic 180 — Semantic — published account record; different hostname"]
+    AR["AI231 Logic Neuron Architecture — published account record; different hostname"]
+    DP["Deep Reasoning Logic Principle — published account record; different hostname"]
+  end
+  S -. "CANDIDATE non-match" .-> P
+  L -. "CANDIDATE non-match" .-> P
+  AR -. "CANDIDATE non-match" .-> A
+  DP -. "CANDIDATE non-match" .-> D
+  subgraph REPO["Source documents read on coordination branch"]
+    ATLAS["docs/SEMANTIC180_300_PAGE_ATLAS.md — 30×10 planned slots"]
+    MAPS["docs/SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps"]
+    REPORT["docs/SEMANTIC180_PORTAL_REPORT.md — report-level role claims"]
+    REGISTER["components/SEMANTIC_180_COMPONENT_REGISTER_V0_1.md — responsibility register, not implementation inventory"]
+    BLUEPRINT["research/SEMANTIC_180_ORGANIZED_ARCHITECTURAL_BLUEPRINT_HE_EN_V0_2.md — planning proposal"]
+    CHECK["Checkpoint 12 — historical evidence-bounded snapshot"]
+  end
+  UNKNOWN["UNKNOWN: target page trees, live site roles, source-to-site bindings, inter-site links, and site-to-Kraken integration"]
+  LOOKUP --> UNKNOWN
