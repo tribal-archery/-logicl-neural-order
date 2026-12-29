@@ -1194,3 +1194,14 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [evening diagram](DAILY/2026-12-28-sources-04.mmd) · [evening handoff](DAILY/2026-12-28-sources-HANDOFF-04.md)
+
+
+### Model 2 — Sources/Wix morning handoff (2026-12-29 08:47 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping UNKNOWN 5/5.
+- **Artifacts:** [diagram](DAILY/2026-12-29-sources.mmd) (create commit `08dfb56794c54e29dc78deaa6b6bd64594950ceb)); [handoff](DAILY/2026-12-29-sources-HANDOFF.md) (create commit `58ab5158e7051a4ec6467b84fab1f3c621a45197`).
+- **Wix:** fresh full inventory returned 72 records. Exact GetSiteContext lookups for all five supplied URLs returned no context; public retrieval of all five URLs was inaccessible. Named connected-account records Semantic 180 NLP, AI231 Logic Neuron Architecture, and Deep Reasoning Logic Principle have different published hostnames and are not accepted as substitutes. No target page tree was read.
+- **Sources:** re-read Atlas (30×10 planned slots, not 300 completed/source-verified pages), Portal report (report-level role claims differ from proposed five-site roles), Architecture maps (proposals, not operational proof), and Checkpoint 12 (historical read-only state). No 300 body audit or primary-source byte/passage audit this run.
+- **Cross-track:** 2026-12-29 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** repository metadata and coordination branch existence verified; branch HEAD SHA unresolved. Workflow definitions read; branch-filtered Actions query returned 0 runs; CI NOT VERIFIED.
+- **Boundary:** no Wix changes/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflows or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
