@@ -1218,3 +1218,16 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [afternoon diagram](DAILY/2026-12-29-sources-02.mmd) · [afternoon handoff](DAILY/2026-12-29-sources-HANDOFF-02.md)
+
+
+### Model 2 — Sources/Wix evening supplement 05 (2026-12-29 19:17 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname→metaSiteId→page-tree mapping remains UNKNOWN 5/5.
+- **Artifacts:** [diagram](DAILY/2026-12-29-sources-05.mmd); [handoff](DAILY/2026-12-29-sources-HANDOFF-05.md).
+- **Wix:** fresh ListWixSites returned 72 records, hasNext=false. Five label lookups: Portal/Cognitive/Makom no context; Architecture/Deep resolve to different hostnames. Rechecked Semantic 180 NLP, AI231 Logic Neuron Architecture and Deep Reasoning Logic Principle; all published account URLs differ from supplied targets. Public retrieval of all five exact target URLs was inaccessible; no outage inference. No page tree read.
+- **Sources:** re-read 300-page Atlas (30×10 planned slots, not 300 completed studies), Portal report (three-site report roles, not live-site proof), and architecture maps (proposals, not operational proof). No 300 body or primary passage audit this run.
+- **Cross-track:** 2026-12-29 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch exists; branch HEAD SHA not resolved. Re-read both workflow definitions. No CI run triggered; CI NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2026-12-29-sources-05.mmd) · [handoff](DAILY/2026-12-29-sources-HANDOFF-05.md)
