@@ -1205,3 +1205,16 @@ Use this format:
 - **GitHub:** repository metadata and coordination branch existence verified; branch HEAD SHA unresolved. Workflow definitions read; branch-filtered Actions query returned 0 runs; CI NOT VERIFIED.
 - **Boundary:** no Wix changes/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflows or automation changes. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-29 15:19 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping UNKNOWN 5/5; read-only Wix/source checks and documentation-only supplement.
+- **Artifacts:** [diagram](DAILY/2026-12-29-sources-02.mmd) (blob `375981e3c3015d975698a26c7c60bbb4dc55e1a5`); [handoff](DAILY/2026-12-29-sources-HANDOFF-02.md) (blob `9e0c612e27fd61ec88fae8673b36ec27335dc9d7`).
+- **Wix:** fresh full inventory returned 72 records; exact-URL GetSiteContext returned no context 5/5; public retrieval of all five targets inaccessible. Four connected-account Semantic/Architecture/Deep records were checked and have different hostnames; no substitute accepted.
+- **Sources:** read Atlas, Portal report, Architecture maps, component responsibility register, organized architecture blueprint, 300-slot CSV index and Checkpoint 12. Atlas remains 30×10 planned slots, not 300 completed/source-verified pages. No fresh full body or primary-passage audit claimed.
+- **Cross-track:** today's epistemic and depth-sites handoff paths not present in daily listing; underlying work UNKNOWN.
+- **GitHub:** coordination branch-scoped reads succeeded; exact branch HEAD unresolved. No CI or product tests verified for this documentation supplement.
+- **Boundary:** no Wix changes; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [afternoon diagram](DAILY/2026-12-29-sources-02.mmd) · [afternoon handoff](DAILY/2026-12-29-sources-HANDOFF-02.md)
