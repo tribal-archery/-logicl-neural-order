@@ -1,0 +1,27 @@
+%% Checked 2026-12-30 19:48 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact identity/page trees not verified"]
+    P["Portal\nheadless-wyonleurfce-artsemcontract-140e.wix-site-host.com\nUNKNOWN"]
+    A["Architecture\nheadless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com\nUNKNOWN"]
+    C["Cognitive\nheadless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com\nUNKNOWN"]
+    D["Deep\nheadless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com\nUNKNOWN"]
+    M["Makom\nheadless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com\nUNKNOWN"]
+  end
+  subgraph ACCOUNT["Connected Wix account — fresh read-only checks"]
+    INV["ListWixSites\n72 records; hasNext=false"]
+    ARCH["AI231 Logic Neuron Architecture\n835eac24-53ad-4ee4-b5be-9a1800cb141f"]
+    DEEP["Deep Reasoning Logic Principle\ne0d939ae-a30e-4d30-aad9-3c0439295de8"]
+    S180["Semantic 180 NLP\n09b78352-313f-4e72-8782-67c3575624f1"]
+    L180["Logic 180 — Semantic\nb1873fa9-eb93-414b-99dc-b115b510bfb4"]
+  end
+  INV --> ARCH
+  INV --> DEEP
+  INV --> S180
+  INV --> L180
+  A -. "GetSiteContext label resolves to different published URL; CANDIDATE non-match" .-> ARCH
+  D -. "GetSiteContext label resolves to different published URL; CANDIDATE non-match" .-> DEEP
+  P -. "exact label lookup: no context; UNKNOWN" .-> INV
+  C -. "exact label lookup: no context; UNKNOWN" .-> INV
+  M -. "exact label lookup: no context; UNKNOWN" .-> INV
+  P -. "no hostname→siteId mapping; UNKNOWN" .-> S180
+  P -. "no hostname→siteId mapping; UNKNOWN" .-> L180
