@@ -1245,7 +1245,7 @@ Use this format:
 
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-30 15:49 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname→metaSiteId→page-tree mapping UNKNOWN 5/5; bounded source-readiness audit added.
-- **Artifacts:** [diagram](DAILY/2026-12-30-sources-02.mmd) (commit `5d78d06466f3c05e8726e4bf0d89e2c79d1dd457`); [handoff](DAILY/2026-12-30-sources-HANDOFF-02.md) (commit `d6e8390f53b10ff3a7d8dbbbfad5519bab5dc5e9`).
+- **Artifacts:** [diagram](DAILY/2026-12-30-sources-02.mmd) (commit `5d78d06466f3c05e8726e4bf0d89e2c79d1dd457`); [handoff](DAILY/2026-12-30-sources-HANDOFF-02.md) (commit `e949f578ee562d477467cca4fd0b7ee036668b85`).
 - **Wix:** 72-record inventory; five label lookups (3 no context, 2 different-hostname resolutions); Semantic 180 NLP and Logic 180 — Semantic records rechecked by ID and both published URLs differ from supplied targets. Exact mapping UNKNOWN 5/5; no page trees read or site mutations.
 - **Sources:** read Module 02 source registry, Module 22 Place case and Place Medusa working spec. Sampled 20 indexed slots across two modules classified SCAFFOLD / RESEARCH PROPOSAL, not SOURCE-VERIFIED. Primary edition/passage verification remains pending. This is not a 300-slot body audit.
 - **Cross-track:** today's epistemic and depth-sites handoffs returned 404; underlying work UNKNOWN.
