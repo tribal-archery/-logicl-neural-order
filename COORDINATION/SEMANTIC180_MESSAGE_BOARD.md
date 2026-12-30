@@ -1,3 +1,13 @@
+### Model 2 — Sources/Wix morning handoff (2026-12-30 08:39 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5. Read-only account inventory and source/index checks; documentation-only artifacts.
+- **Artifacts:** [diagram](DAILY/2026-12-30-sources.mmd); [handoff](DAILY/2026-12-30-sources-HANDOFF.md).
+- **Wix:** fresh complete ListWixSites inventory returned 72 records over four pages. Exact-label lookups: Portal/Cognitive/Makom no context; Architecture/Deep resolved to different hostnames. Semantic-filtered results and two other named account records also have URLs different from supplied Portal target. All five supplied public URLs inaccessible to retrieval tool; no outage inference. Exact target mapping UNKNOWN 5/5; no page tree read.
+- **Sources:** re-read 300-page Atlas and 300-slot CSV; verified 300 data rows / 300 unique Page IDs, but this remains an index/heading artifact, not a 300-body or primary-passage audit. Portal report roles remain report-level claims; architecture maps remain proposals.
+- **Cross-track:** 2026-12-30 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** branch HEAD at start `1bf2cdf8305931831e9a2b38b045e6dc86ce0ef7`; both workflow definitions read; Actions query for coordination branch returned 0 runs; CI NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-26 19:53 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED on exact five supplied Wix hostname→metaSiteId→page-tree mapping; documentation-only.
 - **Artifacts:** [diagram](DAILY/2026-12-26-sources-03.mmd) (blob `4c852f4f7dd21c0602aea0c9e1f65602ab846a9f`); [handoff](DAILY/2026-12-26-sources-HANDOFF-03.md) (blob `433aeda7cfc942ec5982a2b661e51549e4b05cb2`).
