@@ -1,0 +1,36 @@
+%% Checked 2026-12-30 15:49 +0200
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — identity checks"]
+    P["Portal — supplied hostname; siteId/page tree UNKNOWN"]
+    A["Architecture — supplied hostname; siteId/page tree UNKNOWN"]
+    C["Cognitive — supplied hostname; siteId/page tree UNKNOWN"]
+    D["Deep — supplied hostname; siteId/page tree UNKNOWN"]
+    M["Makom — supplied hostname; siteId/page tree UNKNOWN"]
+  end
+  subgraph ACCOUNT["Connected Wix account — current read-only evidence"]
+    S180["Semantic 180 NLP — ID 09b78352 — published URL differs"]
+    L180["Logic 180 — Semantic — ID b1873fa9 — published URL differs"]
+    ARCH["AI231 Logic Neuron Architecture — ID 835eac24 — different URL"]
+    DEEP["Deep Reasoning Logic Principle — ID e0d939ae — different URL"]
+  end
+  S180 -. "CANDIDATE non-match; not a substitute" .-> P
+  L180 -. "CANDIDATE non-match; not a substitute" .-> P
+  ARCH -. "CANDIDATE non-match; not a substitute" .-> A
+  DEEP -. "CANDIDATE non-match; not a substitute" .-> D
+  subgraph DOCS["Source documents read this run"]
+    ATLAS["300-page Atlas — 30×10 planned slots"]
+    REG["Module 02 source registry — proposal; generic page templates"]
+    PLACE["Place Medusa spec — working specification; primary-text checks pending"]
+    MAKOM["Module 22 Place case — research proposal; validation pending"]
+    MAPS["Architecture maps — proposal/hypothesis, not runtime proof"]
+  end
+  REG -. "CANDIDATE source framework" .-> ATLAS
+  PLACE -. "CANDIDATE working source map" .-> MAKOM
+  P -. "UNKNOWN page/source binding" .-> ATLAS
+  A -. "UNKNOWN page/source binding" .-> MAPS
+  C -. "UNKNOWN page/source binding" .-> MAPS
+  D -. "UNKNOWN page/source binding" .-> MAPS
+  M -. "UNKNOWN page/source binding" .-> PLACE
+  EPI["2026-12-30 epistemic handoff: NOT FOUND; work UNKNOWN"]
+  DEPTH["2026-12-30 depth-sites handoff: NOT FOUND; work UNKNOWN"]
+  OUT["NO-CHANGE to Wix sites or shared architecture; no target page trees verified"]
