@@ -1,0 +1,44 @@
+%% Checked 2026-12-30 08:39 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact identity checks"]
+    P["Portal\nheadless-wyonleurfce-artsemcontract-140e.wix-site-host.com\nidentity/page tree: UNKNOWN"]
+    A["Architecture\nheadless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com\nidentity/page tree: UNKNOWN"]
+    C["Cognitive\nheadless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com\nidentity/page tree: UNKNOWN"]
+    D["Deep\nheadless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com\nidentity/page tree: UNKNOWN"]
+    M["Makom\nheadless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com\nidentity/page tree: UNKNOWN"]
+    WEB["Public retrieval: five exact URLs inaccessible to this tool"]
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  subgraph ACCOUNT["Connected Wix account — complete read-only inventory"]
+    INV["ListWixSites: 72 records, 4 pages, hasNext=false"]
+    S180["Semantic 180 NLP\nID 09b78352\npublished URL differs from supplied Portal"]
+    ARCH["AI231 Logic Neuron Architecture\nID 835eac24\nresolved URL differs from supplied Architecture"]
+    DEEP["Deep Reasoning Logic Principle\nID e0d939ae\nresolved URL differs from supplied Deep"]
+    INV --> S180
+    INV --> ARCH
+    INV --> DEEP
+    S180 -. "CANDIDATE non-match; not a substitute" .-> P
+    ARCH -. "CANDIDATE non-match; not a substitute" .-> A
+    DEEP -. "CANDIDATE non-match; not a substitute" .-> D
+    INV -. "No exact match established" .-> C
+    INV -. "No exact match established" .-> M
+  end
+  subgraph SOURCES["Repository source evidence read"]
+    ATLAS["SEMANTIC180_300_PAGE_ATLAS\n30 modules × 10 planned slots"]
+    INDEX["300-slot CSV\n300 rows / 300 unique Page IDs\nheadings indexed; bodies and primary passages not audited"]
+    REPORT["SEMANTIC180_PORTAL_REPORT\nreport-level role claims only"]
+    MAPS["SEMANTIC180_ARCHITECTURE_MAPS\nproposal/hypothesis maps, not runtime proof"]
+    ATLAS --> INDEX
+    REPORT -. "CANDIDATE role statements" .-> P
+    REPORT -. "CANDIDATE role statements" .-> A
+    REPORT -. "CANDIDATE role statements" .-> C
+    REPORT -. "CANDIDATE role statements" .-> M
+    MAPS -. "proposed architecture only" .-> TARGETS
+  end
+  EPI["2026-12-30 epistemic handoff path: NOT FOUND; track work UNKNOWN"]
+  DEPTH["2026-12-30 depth-sites handoff path: NOT FOUND; track work UNKNOWN"]
+  OUT["No verified five-site relationship or live role; no site/page/runtime change"]
