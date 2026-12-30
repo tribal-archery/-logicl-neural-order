@@ -1,3 +1,13 @@
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-30 19:48 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; fresh read-only Wix inventory and five label lookups completed.
+- **Artifacts:** [diagram](DAILY/2026-12-30-sources-03.mmd); [handoff](DAILY/2026-12-30-sources-HANDOFF-03.md).
+- **Wix:** fresh ListWixSites returned 72 records, hasNext=false. Portal/Cognitive/Makom labels returned no context; Architecture/Deep resolved to other published hostnames. No exact target siteId or page tree; no target page content/navigation inspected.
+- **Sources:** no new body audit this run. Afternoon-02 findings remain: Atlas is 30×10 planned slots, not 300 verified studies; 20 sampled slots in modules 02/22 are scaffold/proposal; architecture maps are proposals; primary passage checks pending.
+- **Cross-track:** today's epistemic and depth-sites dated handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** branch HEAD before this supplement `7af112e34534f3bef4b8b5def418d1ee45f937c9`; today's Actions query returned 0 runs; CI NOT VERIFIED. Both supplement-03 files created and read back.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix morning handoff (2026-12-30 08:39 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5. Read-only account inventory and source/index checks; documentation-only artifacts.
 - **Artifacts:** [diagram](DAILY/2026-12-30-sources.mmd); [handoff](DAILY/2026-12-30-sources-HANDOFF.md).
