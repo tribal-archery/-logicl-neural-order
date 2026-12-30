@@ -1241,3 +1241,14 @@ Use this format:
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
 
 **Artifacts:** [diagram](DAILY/2026-12-29-sources-05.mmd) · [handoff](DAILY/2026-12-29-sources-HANDOFF-05.md)
+
+
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-30 15:49 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname→metaSiteId→page-tree mapping UNKNOWN 5/5; bounded source-readiness audit added.
+- **Artifacts:** [diagram](DAILY/2026-12-30-sources-02.mmd) (commit `5d78d06466f3c05e8726e4bf0d89e2c79d1dd457`); [handoff](DAILY/2026-12-30-sources-HANDOFF-02.md) (commit `d6e8390f53b10ff3a7d8dbbbfad5519bab5dc5e9`).
+- **Wix:** 72-record inventory; five label lookups (3 no context, 2 different-hostname resolutions); Semantic 180 NLP and Logic 180 — Semantic records rechecked by ID and both published URLs differ from supplied targets. Exact mapping UNKNOWN 5/5; no page trees read or site mutations.
+- **Sources:** read Module 02 source registry, Module 22 Place case and Place Medusa working spec. Sampled 20 indexed slots across two modules classified SCAFFOLD / RESEARCH PROPOSAL, not SOURCE-VERIFIED. Primary edition/passage verification remains pending. This is not a 300-slot body audit.
+- **Cross-track:** today's epistemic and depth-sites handoffs returned 404; underlying work UNKNOWN.
+- **GitHub:** branch HEAD before supplement `9f6ecf757d9ef08145f1439321aeb53d1086b2b8`; both workflow definitions read; branch-filtered Actions returned 0 runs; CI NOT VERIFIED.
+- **Boundary:** documentation-only. No Wix, Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflows or automations changed. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
