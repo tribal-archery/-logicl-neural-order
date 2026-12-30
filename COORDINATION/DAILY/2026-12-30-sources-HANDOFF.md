@@ -79,7 +79,7 @@
 | Re-read 300-slot atlas/index | Atlas + CSV blob SHAs above | 300 rows / 300 unique IDs; no body audit | Source/index only |
 | Re-read Portal report and architecture maps | Blob SHAs above | Role claims/proposals kept CANDIDATE | No architecture change |
 | Read cross-track expected handoffs | Two dated GitHub paths | Both 404; track work UNKNOWN | No assumptions about other tracks |
-| Created today's Mermaid and handoff | `2026-12-30-sources.mmd`, `2026-12-30-sources-HANDOFF.md` | Creation and read-back required | Coordination documentation only |
+| Created today's Mermaid and handoff | `2026-12-30-sources.mmd` commit `b63adf5b0d12dbcd6cbb52c748a5279fd5be6255`; handoff commit `a732d34142d4efdb66b1636de9a50e59a47658d5` | Both fetched back; blob contents byte-identical to submitted text | Coordination documentation only |
 
 ## 5. Tomorrow — 2026-12-31
 
@@ -118,4 +118,4 @@ Needed because missing exact target identities block site page-tree inspection, 
 No authoritative token counter is available. Estimated work for this run: approximately 4,000–5,500 tokens.
 
 [HANDOFF: READY]
-[BOARD UPDATE: BLOCKED — awaiting board pointer update and read-back]
+[BOARD UPDATE: VERIFIED — pointer added to `COORDINATION/SEMANTIC180_MESSAGE_BOARD.md`; blob `c70f3d29555211419f0d3b0b5af92db174c0681a` fetched back and pointer verified]
