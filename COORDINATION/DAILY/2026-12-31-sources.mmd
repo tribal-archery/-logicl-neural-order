@@ -1,0 +1,48 @@
+%% Checked 2026-12-31 08:07 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact identity remains UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e.wix-site-host.com"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com"]
+    LOOKUP["GetSiteContext exact URL lookup: no context returned for all five"]
+    SEARCH["Exact public-domain searches: no indexed results for all five"]
+    P --> LOOKUP
+    A --> LOOKUP
+    C --> LOOKUP
+    D --> LOOKUP
+    M --> LOOKUP
+    P --> SEARCH
+    A --> SEARCH
+    C --> SEARCH
+    D --> SEARCH
+    M --> SEARCH
+  end
+  subgraph WIX["Connected Wix account — read-only inventory"]
+    INV["ListWixSites: 72 records; hasNext=false"]
+    SEM["NameSearch Semantic: 2 records"]
+    ARCH["NameSearch Architecture: 1 record"]
+    INV --> SEM
+    INV --> ARCH
+    SEM -. "CANDIDATE only; not matched by supplied hostname" .-> P
+    ARCH -. "CANDIDATE only; not matched by supplied hostname" .-> A
+  end
+  subgraph SOURCES["Repository source evidence"]
+    CSV["300-slot CSV: 300 rows; 300 unique Page IDs; 30 distinct module files"]
+    M01["docs/atlas/01-foundation.md — Research architecture proposal"]
+    M02["docs/atlas/02-source-registry.md — Research architecture proposal"]
+    M22["docs/atlas/22-case-makom.md — Research proposal; validation pending"]
+    M30["docs/atlas/30-agi-roadmap.md — Research proposal; validation pending"]
+    CSV --> M01
+    CSV --> M02
+    CSV --> M22
+    CSV --> M30
+    REPORT["SEMANTIC180_PORTAL_REPORT.md — document-level role claims"]
+    MAPS["SEMANTIC180_ARCHITECTURE_MAPS.md — proposed maps, not operational proof"]
+    REPORT -. "CANDIDATE role evidence" .-> TARGETS
+    MAPS -. "proposed organization only" .-> TARGETS
+  end
+  EPI["2026-12-31 epistemic handoff: NOT FOUND; work UNKNOWN"]
+  DEPTH["2026-12-31 depth-sites handoff: NOT FOUND; work UNKNOWN"]
+  OUT["No exact target identity, page tree, live role, or verified five-site relationship established"]
