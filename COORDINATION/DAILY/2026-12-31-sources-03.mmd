@@ -1,0 +1,37 @@
+%% Checked 2026-12-31 19:50 +0200 Asia/Jerusalem
+flowchart TD
+  subgraph TARGETS["Five supplied Wix hostnames — exact identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e.wix-site-host.com"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com"]
+    EXACT["GetSiteContext by exact URL: no context 5/5"]
+    WEB["Direct public retrieval inaccessible 5/5; exact-host searches no indexed result 5/5"]
+    P --> EXACT
+    A --> EXACT
+    C --> EXACT
+    D --> EXACT
+    M --> EXACT
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  subgraph ACCOUNT["Connected Wix account — read-only evidence"]
+    INV["ListWixSites: 72 records; hasNext=false"]
+    NP["Portal, Cognitive, Makom label lookups: no context"]
+    AC["Architecture label → AI231 Logic Neuron Architecture; hostname differs"]
+    DC["Deep label → Deep Reasoning Logic Principle; hostname differs"]
+    S180["Semantic 180 NLP — published account record; hostname differs"]
+    L180["Logic 180 — Semantic — published account record; hostname differs"]
+    INV --> NP
+    INV --> AC
+    INV --> DC
+    INV --> S180
+    INV --> L180
+    AC -. "CANDIDATE name match only; not target identity" .-> A
+    DC -. "CANDIDATE name match only; not target identity" .-> D
+  end
+  OUT["NO-CHANGE to verified target map: 0/5 hostname → metaSiteId → page-tree mappings established"]
