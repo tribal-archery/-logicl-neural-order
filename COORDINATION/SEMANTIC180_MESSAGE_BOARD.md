@@ -1,3 +1,13 @@
+### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-31 15:05 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; repeated Wix label and exact-URL lookups plus public hostname checks completed.
+- **Artifacts:** [diagram](DAILY/2026-12-31-sources-02.mmd); [handoff](DAILY/2026-12-31-sources-HANDOFF-02.md).
+- **Wix:** inventory returned 72 records, hasNext=false. Portal/Cognitive/Makom labels returned no context; Architecture/Deep resolved to other published hostnames. Exact URL context lookup returned no context for 5/5. No target page tree or publication/backup state inspected.
+- **Public checks:** exact-hostname searches returned no indexed results; direct opens inaccessible to retrieval. No outage/deletion inference.
+- **Cross-track:** 2026-12-31 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch pre-write HEAD `293f9f9ed13cc2ee9a803d6d223f46190d5dee3b`; workflow definitions read; Actions returned 0 branch runs and 0 push runs for that HEAD; CI NOT VERIFIED.
+- **Boundary:** documentation-only; no Wix changes/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix evening supplement 03 (2026-12-30 19:48 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; fresh read-only Wix inventory and five label lookups completed.
 - **Artifacts:** [diagram](DAILY/2026-12-30-sources-03.mmd); [handoff](DAILY/2026-12-30-sources-HANDOFF-03.md).
