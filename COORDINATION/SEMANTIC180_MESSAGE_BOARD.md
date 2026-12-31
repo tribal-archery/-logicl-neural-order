@@ -1283,3 +1283,13 @@ Use this format:
 - **GitHub/CI:** workflow definitions read; push-run query for previously observed SHA `7af112e34534f3bef4b8b5def418d1ee45f937c9` returned 0 runs; today's CI NOT VERIFIED. Current branch HEAD not independently resolved.
 - **Boundary:** no Wix changes/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+### Model 2 — Sources/Wix evening supplement 03 (2026-12-31 19:50 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5. New account-side named records were found but have different published hostnames; they are not substitutes.
+- **Artifacts:** [diagram](DAILY/2026-12-31-sources-03.mmd); [handoff](DAILY/2026-12-31-sources-HANDOFF-03.md).
+- **Wix:** fresh inventory returned 72 records, hasNext=false. Exact URL context lookups returned no context for 5/5. Label lookups: Portal/Cognitive/Makom no context; Architecture/Deep resolved to other hostnames. Additional account records Semantic 180 NLP and Logic 180 — Semantic are published but their URLs differ from all five supplied targets. No target page tree inspected.
+- **Public checks:** exact-host searches returned no indexed results; direct retrieval was inaccessible for all five. No deletion/outage inference.
+- **Cross-track:** current daily directory listing contained no 2026-12-31 epistemic or depth-sites handoff files; underlying work remains UNKNOWN.
+- **GitHub:** branch latest visible commit before this supplement 88d5c4da572465810d3e62d3618c6291de6ed4df; workflow definitions re-read; branch-filtered Actions returned 0 runs; CI NOT VERIFIED.
+- **Boundary:** documentation-only; no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
