@@ -1,0 +1,41 @@
+%% Checked 2026-12-31 15:05 +0200
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — exact identity remains UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e.wix-site-host.com"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com"]
+    CTX["Wix GetSiteContext by exact URL: no context for 5/5"]
+    P --> CTX
+    A --> CTX
+    C --> CTX
+    D --> CTX
+    M --> CTX
+  end
+  subgraph ACCOUNT["Connected Wix account — current read-only evidence"]
+    INV["ListWixSites: 72 records; hasNext=false"]
+    ARCH["AI231 Logic Neuron Architecture — resolved name; published URL differs"]
+    DEEP["Deep Reasoning Logic Principle — resolved name; published URL differs"]
+    NOP["Portal, Cognitive, Makom — no context by supplied label"]
+    INV --> ARCH
+    INV --> DEEP
+    INV --> NOP
+    ARCH -. "CANDIDATE non-match; not a substitute" .-> A
+    DEEP -. "CANDIDATE non-match; not a substitute" .-> D
+  end
+  subgraph PUBLIC["Public hostname checks — current run"]
+    SEARCH["Exact-hostname web searches: no indexed results for 5/5"]
+    OPEN["Direct opens: inaccessible to retrieval tool for 5/5"]
+    P --> SEARCH
+    A --> SEARCH
+    C --> SEARCH
+    D --> SEARCH
+    M --> SEARCH
+    P --> OPEN
+    A --> OPEN
+    C --> OPEN
+    D --> OPEN
+    M --> OPEN
+  end
+  OUT["NO-CHANGE: no exact target metaSiteId, page tree, role, or site-to-site relation verified"]
