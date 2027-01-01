@@ -1293,3 +1293,14 @@ Use this format:
 - **GitHub:** branch latest visible commit before this supplement 88d5c4da572465810d3e62d3618c6291de6ed4df; workflow definitions re-read; branch-filtered Actions returned 0 runs; CI NOT VERIFIED.
 - **Boundary:** documentation-only; no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix morning handoff (2027-01-01 08:17 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5.
+- **Artifacts:** [diagram](DAILY/2027-01-01-sources.mmd) (create commit `ddb28cccc28616d89570b4e8779e25db3629329a`); [handoff](DAILY/2027-01-01-sources-HANDOFF.md) (create commit `0f29b623a64a7658188424e2fe18db1c30f88d5b`).
+- **Wix:** fresh inventory 72 records, hasNext=false. Exact URL GetSiteContext returned no context for all five supplied targets; direct public retrieval was inaccessible for all five. No target page tree inspected; no outage/deletion inference; no site mutation.
+- **Sources/checkpoint:** read 2026-12-31 Sources baseline and evening supplement 03, plus Checkpoint 12 (2026-12-18). The 300-row / 30-module index remains index evidence only; no new 300-body audit or primary-passage audit was performed this run. Proposed site roles remain CANDIDATE.
+- **Cross-track:** no 2027-01-01 epistemic or depth-sites handoff appeared in the current daily directory listing; underlying work UNKNOWN.
+- **GitHub/CI:** coordination branch HEAD before writes `9d4f7fe4c3cf34646d48b19ff2159783cd316c05`; workflow directory checked; push-event query for that SHA returned 0 runs; CI for today's docs handoff NOT VERIFIED.
+- **Boundary:** documentation-only. No Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
