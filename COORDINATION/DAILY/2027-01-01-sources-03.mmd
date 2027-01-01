@@ -1,0 +1,34 @@
+%% Checked 2027-01-01 19:26 +0200 Asia/Jerusalem
+%% NO-CHANGE: no verified link from any supplied target to an account siteId or page tree was established.
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — exact identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e"]
+    LOOK["Exact URL GetSiteContext — no context 5/5"]
+    P --> LOOK
+    A --> LOOK
+    C --> LOOK
+    D --> LOOK
+    M --> LOOK
+  end
+  subgraph LABELS["Connected Wix name lookups — not target identity"]
+    LP["Portal / Cognitive / Makom labels — no context"]
+    LA["Architecture label — alternative hostname; CANDIDATE"]
+    LD["Deep label — alternative hostname; CANDIDATE"]
+  end
+  INVENTORY["Wix account inventory — 72 records; hasNext=false"]
+  ATLAS["300-slot CSV index — 300 rows, 300 unique IDs, 30 module paths"]
+  MODULES["Modules 01, 02, 22, 30 read — all Research architecture proposal / validation pending"]
+  UNKNOWN["UNKNOWN — exact hostname → metaSiteId → page-tree mapping: 0/5"]
+  NOCHANGE["NO-CHANGE — no verified site-to-site or site-to-source integration edge"]
+  LOOK --> UNKNOWN
+  LP -. "lookup result only" .-> UNKNOWN
+  LA -. "CANDIDATE; different URL" .-> UNKNOWN
+  LD -. "CANDIDATE; different URL" .-> UNKNOWN
+  INVENTORY --> UNKNOWN
+  ATLAS --> MODULES
+  MODULES -. "proposal evidence, not live-site mapping" .-> NOCHANGE
+  UNKNOWN --> NOCHANGE
