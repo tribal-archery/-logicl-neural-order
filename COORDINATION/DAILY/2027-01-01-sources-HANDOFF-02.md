@@ -120,4 +120,4 @@ No Wix mutation, deployment, preview, publication, domain, navigation or content
 No authoritative token counter is available. Estimated work for this supplement: approximately 2,000–3,000 tokens.
 
 [HANDOFF: READY]
-[BOARD UPDATE: VERIFIED only after board pointer is added and read back]
+[BOARD UPDATE: VERIFIED]
