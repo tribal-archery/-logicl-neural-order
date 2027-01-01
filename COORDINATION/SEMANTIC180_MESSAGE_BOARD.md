@@ -1,3 +1,12 @@
+### Model 2 — Sources/Wix afternoon supplement 02 (2027-01-01 15:46 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping UNKNOWN 5/5; two Semantic-filtered Wix account records resolved to different hostnames and remain CANDIDATE only.
+- **Artifacts:** [diagram](DAILY/2027-01-01-sources-02.mmd); [handoff](DAILY/2027-01-01-sources-HANDOFF-02.md).
+- **Wix:** exact URL GetSiteContext no context 5/5; filtered inventory returned Semantic 180 NLP and Logic 180 — Semantic, both with different actual hostnames; label lookups Portal/Cognitive/Makom no context, Architecture/Deep resolve to alternative hostnames. No target page trees or backup state inspected.
+- **Cross-track:** 2027-01-01 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch exists; current HEAD not independently resolved. Read both workflow definitions on master; no CI result for this supplement verified.
+- **Boundary:** documentation-only; no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2026-12-31 15:05 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact five supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; repeated Wix label and exact-URL lookups plus public hostname checks completed.
 - **Artifacts:** [diagram](DAILY/2026-12-31-sources-02.mmd); [handoff](DAILY/2026-12-31-sources-HANDOFF-02.md).
