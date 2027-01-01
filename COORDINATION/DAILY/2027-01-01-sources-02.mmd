@@ -1,0 +1,30 @@
+%% Checked 2027-01-01 15:46 +0200 Asia/Jerusalem
+%% Current-run evidence only. Exact five target mappings remain UNKNOWN.
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact account identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e.wix-site-host.com"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com"]
+    LOOKUP["Wix GetSiteContext using exact URL: no context 5/5"]
+    P --> LOOKUP
+    A --> LOOKUP
+    C --> LOOKUP
+    D --> LOOKUP
+    M --> LOOKUP
+  end
+  subgraph ACCOUNT["Connected Wix account — filtered inventory"]
+    S1["Semantic 180 NLP — ID 09b78352…"]
+    S2["Logic 180 — Semantic — ID b1873fa9…"]
+    U1["Resolved URL: headless-xodcleepvjy-beywolf5-1408.wix-site-host.com"]
+    U2["Resolved URL: headless-uiqmktuzhfx-beywolf5-1408.wix-site-host.com"]
+    S1 --> U1
+    S2 --> U2
+  end
+  CAND["CANDIDATE only — account records are not any of the five supplied hostnames"]
+  S1 -. "CANDIDATE; hostname differs" .-> CAND
+  S2 -. "CANDIDATE; hostname differs" .-> CAND
+  UNKNOWN["UNKNOWN — verified supplied hostname → metaSiteId → page-tree mappings: 0/5"]
+  LOOKUP --> UNKNOWN
+  CAND --> UNKNOWN
