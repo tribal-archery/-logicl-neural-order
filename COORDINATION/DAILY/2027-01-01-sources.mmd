@@ -1,0 +1,27 @@
+%% Checked 2027-01-01 08:17 +0200 Asia/Jerusalem
+%% NO-CHANGE: no verified target identity or target page-tree relationship was established in this run.
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact account identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e.wix-site-host.com"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com"]
+    LOOKUP["Wix GetSiteContext exact-URL lookup: no context 5/5"]
+    WEB["Public direct retrieval: inaccessible 5/5"]
+    P --> LOOKUP
+    A --> LOOKUP
+    C --> LOOKUP
+    D --> LOOKUP
+    M --> LOOKUP
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  ACCOUNT["Connected Wix account inventory: 72 named records; hasNext=false"]
+  UNKNOWN["NO-CHANGE — verified hostname → metaSiteId → page-tree mappings: 0/5"]
+  ACCOUNT -. "No target mapping established by inventory alone" .-> UNKNOWN
+  LOOKUP --> UNKNOWN
+  WEB --> UNKNOWN
