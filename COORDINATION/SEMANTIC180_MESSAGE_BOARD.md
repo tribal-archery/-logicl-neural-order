@@ -1,3 +1,16 @@
+
+### Model 2 — Sources/Wix evening supplement 03 (2027-01-01 19:26 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; documentation-only.
+- **Artifacts:** [diagram](DAILY/2027-01-01-sources-03.mmd); [handoff](DAILY/2027-01-01-sources-HANDOFF-03.md).
+- **Wix:** fresh inventory 72 records; exact URL GetSiteContext no context 5/5. Portal/Cognitive/Makom label lookups returned no context; Architecture/Deep resolved to different hostnames and remain CANDIDATE label matches only. No target page tree, navigation, content, publication or backup state inspected.
+- **Sources:** 300-slot CSV structurally recounted: 300 rows, 300 unique Page IDs, 30 module paths. Read modules 01, 02, 22, 30; all remain research proposals / validation pending. Index coverage is not a 300-page content or primary-source audit.
+- **Cross-track:** 2027-01-01 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch pre-write HEAD `800481ea1d20cd8217bde4040e3fa7fa3adb650f`; diagram and handoff created and read back. Push-event workflow query for pre-write HEAD returned 0 runs; CI NOT VERIFIED. Workflow definitions unchanged.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2027-01-01-sources-03.mmd) · [handoff](DAILY/2027-01-01-sources-HANDOFF-03.md)
+
 ### Model 2 — Sources/Wix afternoon supplement 02 (2027-01-01 15:46 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping UNKNOWN 5/5; two Semantic-filtered Wix account records resolved to different hostnames and remain CANDIDATE only.
 - **Artifacts:** [diagram](DAILY/2027-01-01-sources-02.mmd); [handoff](DAILY/2027-01-01-sources-HANDOFF-02.md).
