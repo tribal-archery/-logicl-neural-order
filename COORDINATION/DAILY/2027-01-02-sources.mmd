@@ -1,0 +1,39 @@
+%% Checked 2027-01-02 08:44 +0200 Asia/Jerusalem
+%% NO-CHANGE: no verified mapping from any of the five supplied hostnames to a connected Wix metaSiteId or page tree.
+flowchart TD
+  subgraph TARGETS["Five user-supplied Wix targets — exact identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e"]
+    LOOK["Wix GetSiteContext exact URL: no context 5/5"]
+    WEB["Public retrieval: inaccessible 5/5"]
+    P --> LOOK
+    A --> LOOK
+    C --> LOOK
+    D --> LOOK
+    M --> LOOK
+    P --> WEB
+    A --> WEB
+    C --> WEB
+    D --> WEB
+    M --> WEB
+  end
+  ACCOUNT["Connected Wix account inventory: 72 records; hasNext=false"]
+  CAND_A["AI231 Logic Neuron Architecture — different hostname; CANDIDATE label match only"]
+  CAND_D["Deep Reasoning Logic Principle — different hostname; CANDIDATE label match only"]
+  NO_LABEL["Portal / Cognitive / Makom name searches: no exact account result"]
+  SRC1["docs/atlas/01-foundation.md — Research architecture proposal"]
+  SRC2["docs/atlas/02-source-registry.md — Research architecture proposal"]
+  UNKNOWN["UNKNOWN — supplied hostname → metaSiteId → page tree: 0/5"]
+  NOCHANGE["NO-CHANGE — no verified target-site/source or inter-site relation"]
+  ACCOUNT -. "inventory alone does not map hostname" .-> UNKNOWN
+  LOOK --> UNKNOWN
+  WEB --> UNKNOWN
+  CAND_A -. "different URL; do not substitute" .-> UNKNOWN
+  CAND_D -. "different URL; do not substitute" .-> UNKNOWN
+  NO_LABEL --> UNKNOWN
+  SRC1 --> NOCHANGE
+  SRC2 --> NOCHANGE
+  UNKNOWN --> NOCHANGE
