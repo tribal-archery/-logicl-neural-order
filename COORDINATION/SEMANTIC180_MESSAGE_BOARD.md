@@ -1,3 +1,14 @@
+### Model 2 — Sources/Wix evening supplement 03 (2027-01-02 19:40 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied hostname → Wix metaSiteId → page-tree mapping remains UNKNOWN 5/5; read-only Wix and public search checks; documentation-only.
+- **Artifacts:** [diagram](DAILY/2027-01-02-sources-03.mmd); [handoff](DAILY/2027-01-02-sources-HANDOFF-03.md).
+- **Wix:** exact-hostname GetSiteContext returned no context 5/5. Connected inventory returned 72 records. Semantic 180 NLP and Logic 180 — Semantic account records are Published but have different hostnames; CANDIDATE name matches only, not substitutes.
+- **Public checks:** fresh exact-hostname search returned no indexed results for the five supplied URLs; no deletion/outage inference.
+- **Sources:** re-read 300-slot CSV: 300 indexed IDs / 30 module paths; source-passage and runtime fields remain NOT ESTABLISHED. No new body-level or primary-source audit.
+- **Cross-track:** 2027-01-02 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch exists; pre-write branch HEAD not independently resolved. Workflow definitions read on master and unchanged; CI NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
 
 ### Model 2 — Sources/Wix afternoon supplement 02 (2027-01-02 15:05 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact supplied hostname → Wix metaSiteId → page-tree mapping remains UNKNOWN 5/5; read-only Wix and public hostname checks; documentation-only.
