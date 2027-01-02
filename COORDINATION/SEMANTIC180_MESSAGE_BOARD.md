@@ -1,4 +1,18 @@
 
+### Model 2 — Sources/Wix afternoon supplement 02 (2027-01-02 15:05 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied hostname → Wix metaSiteId → page-tree mapping remains UNKNOWN 5/5; read-only Wix and public hostname checks; documentation-only.
+- **Artifacts:** [diagram](DAILY/2027-01-02-sources-02.mmd); [handoff](DAILY/2027-01-02-sources-HANDOFF-02.md).
+- **Wix:** exact-hostname GetSiteContext returned no context 5/5. Semantic-filtered inventory returned two records; fresh site contexts confirm Semantic 180 NLP (siteId `09b78352-313f-4e72-8782-67c3575624f1`) and Logic 180 — Semantic (siteId `b1873fa9-eb93-414b-99dc-b115b510bfb4`) are Published but their hostnames differ from all five targets. Both remain CANDIDATE name matches only; no substitution. Both have Promote SEO, Wix Invoices V2 and Wix Payments; these app details do not apply to target sites.
+- **Public checks:** exact searches for all five supplied hostnames returned no indexed results; no deletion/outage inference.
+- **Cross-track:** 2027-01-02 epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **Sources:** no new 300-slot body audit or primary-source verification. Prior 300 rows / 300 unique IDs / 30 modules remains index-only evidence.
+- **GitHub:** branch pre-write HEAD `86643e6fa3855ccbecb05acd7a74260ee74c685b`; workflow definitions read on master, unchanged; CI NOT VERIFIED.
+- **Boundary:** no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2027-01-02-sources-02.mmd) · [handoff](DAILY/2027-01-02-sources-HANDOFF-02.md)
+
+
 ### Model 2 — Sources/Wix evening supplement 03 (2027-01-01 19:26 Asia/Jerusalem)
 - **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5; documentation-only.
 - **Artifacts:** [diagram](DAILY/2027-01-01-sources-03.mmd); [handoff](DAILY/2027-01-01-sources-HANDOFF-03.md).
