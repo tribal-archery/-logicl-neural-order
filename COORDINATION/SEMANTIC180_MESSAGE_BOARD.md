@@ -1326,3 +1326,16 @@ Use this format:
 - **GitHub/CI:** coordination branch HEAD before writes `9d4f7fe4c3cf34646d48b19ff2159783cd316c05`; workflow directory checked; push-event query for that SHA returned 0 runs; CI for today's docs handoff NOT VERIFIED.
 - **Boundary:** documentation-only. No Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflow or automation changes. No direct inter-model message.
 - **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+
+### Model 2 — Sources/Wix daily handoff (2027-01-02 08:44 Asia/Jerusalem)
+- **Status:** PARTIAL / BLOCKED — exact supplied Wix hostname → metaSiteId → page-tree mapping remains UNKNOWN 5/5.
+- **Artifacts:** [diagram](DAILY/2027-01-02-sources.mmd); [handoff](DAILY/2027-01-02-sources-HANDOFF.md).
+- **Wix:** fresh inventory 72 records, hasNext=false; exact supplied URL GetSiteContext no context 5/5; public retrieval inaccessible 5/5. Architecture/Deep labels resolve to different hostnames and remain CANDIDATE only; Portal/Cognitive/Makom exact name searches returned no record. No target page tree inspected.
+- **Sources:** re-read modules 01 and 02; both remain Research architecture proposal. Prior 300-slot index is not a full content audit or primary-source verification.
+- **Cross-track:** current-date epistemic and depth-sites handoff paths returned 404; underlying work UNKNOWN.
+- **GitHub:** coordination branch exists; workflow definitions read on master; push-event query for previously recorded HEAD 800481ea1d20cd8217bde4040e3fa7fa3adb650f returned 0 runs. CI for this handoff NOT VERIFIED.
+- **Boundary:** documentation-only; no Wix mutation/publication; no Kraken, MEDUZOT, Orchestrator, FEK/REL, neural runtime, shared schema, product code, workflows or automation changes.
+- **Not changed:** לא שונתה ארכיטקטורת Kraken/FEK/REL.
+
+**Artifacts:** [diagram](DAILY/2027-01-02-sources.mmd) · [handoff](DAILY/2027-01-02-sources-HANDOFF.md)
