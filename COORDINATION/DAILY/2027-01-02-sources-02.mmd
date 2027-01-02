@@ -1,0 +1,30 @@
+%% Checked 2027-01-02 15:05 +0200 Asia/Jerusalem
+%% NO-CHANGE: exact target hostnames still do not resolve to connected Wix site contexts.
+flowchart TD
+  subgraph TARGETS["Five supplied Wix targets — identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e"]
+    LOOK["Exact-hostname Wix GetSiteContext — no context 5/5"]
+    P --> LOOK
+    A --> LOOK
+    C --> LOOK
+    D --> LOOK
+    M --> LOOK
+  end
+  subgraph ACCOUNT["Connected Wix account — named records, not target matches"]
+    S180["Semantic 180 NLP — Published; siteId 09b78352…; different hostname"]
+    L180["Logic 180 — Semantic — Published; siteId b1873fa9…; different hostname"]
+    S180 -. "CANDIDATE only; URL mismatch" .-> UNKNOWN
+    L180 -. "CANDIDATE only; URL mismatch" .-> UNKNOWN
+  end
+  UNKNOWN["UNKNOWN — supplied hostname → metaSiteId → page tree: 0/5"]
+  SEARCH["Exact public hostname searches — no indexed results"]
+  TRACKS["Epistemic and depth-sites dated handoff paths — 404; work status UNKNOWN"]
+  NOCHANGE["NO-CHANGE — no verified target-site, inter-site, source or Kraken integration edge"]
+  LOOK --> UNKNOWN
+  SEARCH --> UNKNOWN
+  TRACKS --> NOCHANGE
+  UNKNOWN --> NOCHANGE
