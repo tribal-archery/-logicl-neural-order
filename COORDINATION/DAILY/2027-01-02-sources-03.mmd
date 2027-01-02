@@ -1,0 +1,38 @@
+%% Checked 2027-01-02 19:40 +0200 Asia/Jerusalem
+%% NO-CHANGE: exact target hostname -> Wix metaSiteId/page-tree mapping remains UNKNOWN 5/5.
+flowchart TD
+  subgraph TARGETS["User-supplied Wix targets — exact account identity UNKNOWN"]
+    P["Portal — headless-wyonleurfce-artsemcontract-140e"]
+    A["Architecture — headless-sftzcjfbeqf-artsemcontract-140e"]
+    C["Cognitive — headless-vnhwnrbkdkx-artsemcontract-140e"]
+    D["Deep — headless-eupdkpbdxje-artsemcontract-140e"]
+    M["Makom — headless-tgutaeonmvt-artsemcontract-140e"]
+  end
+  LOOK["Wix GetSiteContext exact URL: no context 5/5"]
+  WEB["Public exact-hostname search: no indexed results"]
+  INVENTORY["Connected Wix inventory: 72 records; hasNext=false"]
+  NLP["Semantic 180 NLP — metaSiteId 09b78352-313f-4e72-8782-67c3575624f1; different hostname"]
+  LOGIC["Logic 180 — Semantic — metaSiteId b1873fa9-eb93-414b-99dc-b115b510bfb4; different hostname"]
+  CAND["CANDIDATE: name-related account records only; not target substitutes"]
+  UNKNOWN["UNKNOWN: target hostname → metaSiteId → page tree, 0/5 verified"]
+  INDEX["300-slot CSV — 300 indexed IDs / 30 module paths; index evidence only"]
+  NOCHANGE["NO-CHANGE: no verified target-site identity, page tree, or site/source integration edge"]
+  P --> LOOK
+  A --> LOOK
+  C --> LOOK
+  D --> LOOK
+  M --> LOOK
+  P --> WEB
+  A --> WEB
+  C --> WEB
+  D --> WEB
+  M --> WEB
+  LOOK --> UNKNOWN
+  WEB --> UNKNOWN
+  INVENTORY --> NLP
+  INVENTORY --> LOGIC
+  NLP -. "different hostname" .-> CAND
+  LOGIC -. "different hostname" .-> CAND
+  CAND -. "not mapped to targets" .-> UNKNOWN
+  INDEX --> NOCHANGE
+  UNKNOWN --> NOCHANGE
